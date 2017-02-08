@@ -1,4 +1,4 @@
-### Dynamically discovered channels will not have any Electronic Program Guide (EPG) data
+### Dynamically discovered channels will not have any Electronic Program Guide (EPG) data until Kodi is restarted
 
 The PVR Client regularly scans the available HDHomeRun devices for channel lineup changes.  When a new channel is discovered it will be added to the Kodi channel list and have an entry in the Electronic Program Guide (EPG), but there will be no data available in the EPG.  This situation also applies during Kodi startup, if new channels are discovered they will not have any EPG data (A workaround was put in place to specifically deal with the first time the PVR is started and the database is empty, however). There may also be a number of errors in the Kodi log along the lines of "invalid channel or channel doesn't have an EPG".
 
