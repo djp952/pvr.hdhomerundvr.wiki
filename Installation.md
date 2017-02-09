@@ -2,15 +2,32 @@ _This is an unofficial Kodi PVR addon that must be installed by downloading th
 
 # Kodi 16.1 "Jarvis"
 
-* TODO: Download the appropriate .zip file here
-
 * Start Kodi
 * Navigate to SYSTEM/Settings/Add-ons
 * Select "Install from zip file"
 * Browse to the location of the downloaded .zip file and select it
-* You should receive a pop-up indicating "HDHomeRun DVR PVR Client / Add-on installed"
+* You should receive a pop-up indicating "HDHomeRun DVR PVR Client / Add-on enabled"
 * Navigate back to SYSTEM/Settings/TV
-* Under "General", ensure that "Enabled" has been ticked on
-
+* Under "General", ensure that "Enabled" has been ticked on
+* Navigate Home
+* The TV menu option should now be present
+* Installation is complete
 
 # Kodi 17.0 "Krypton"
+
+* Start Kodi
+* Navigate to Settings/System Settings
+* Under "Add-ons" ensure that "Unknown sources" has been ticked on
+* Navigate Home
+* Navigate to Add-ons/Enter Add-on Browser
+* Select "Install from zip file"
+* Browse to the location of the downloaded .zip file and select it
+* After a few moments, you should receive a pop-up indicating "HDHomeRun DVR PVR Client / Add-on enabled"
+* Navigate Home
+* The TV menu option should now be active
+* Installation is complete
+
+
+
+
+
