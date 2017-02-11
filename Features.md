@@ -1,1 +1,16 @@
-placeholder
+###Live TV
+
+###Channels and Channel Groups
+The Kodi Channel Lineup is driven by the HDHomeRun tuner device configuration, which can be set by navigating to [my.hdhomerun.com](https://my.hdhomerun.com) and selecting the tuner device(s) listed under "HDHomeRun Hardware". (NOTE: Windows 10 users may have to use Internet Explorer rather than Edge to perform this operation).  Channels disabled (red X) through this interface will not appear in Kodi.
+
+Two Kodi Channel Groups are provided by the PVR Client
+* Favorite Channels - Channels marked as favorite (starred) in the HDHomeRun tuner device configuration
+* HD Channels - Channels reported as HD by the HDHomeRun tuner devices
+
+###Electronic Program Guide (EPG)
+The Electronic Program Guide data is retrieved from the HDHomeRun DVR backend service.  While it is advertised that the HDHomeRun DVR service provides subscribers up to 2 weeks of EPG data this PVR Client accesses the bulk channel lineup Guide data, which only contains around 4 hours worth of programming information at a time.  I believe the '2 weeks of data' statement applies to the ability to retrieve individual series episode information, which is accessed and used for Timers (see below).
+
+###Recordings
+
+###Timers and Timer Rules
+Please see the [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules) page
