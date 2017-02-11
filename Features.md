@@ -15,4 +15,4 @@ The Electronic Program Guide data is retrieved from the HDHomeRun DVR backend se
 Recordings on the local network HDHomeRun RECORD storage device are listed in folders by series (similar to how Windows Media Center displays recordings) and include the date/time, synopsis and series thumbnail images.  "Delete and re-record" support is provided via the right-click "Client Actions" menu option in Kodi.
 
 ###Timers and Timer Rules
-Please see the [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules) page
+Big topic. Please see the [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules) page
