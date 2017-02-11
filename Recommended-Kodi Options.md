@@ -5,7 +5,7 @@ _(Requires "Advanced" or "Expert" settings level in Kodi)_
 * Kodi 16.1 "Jarvis": SYSTEM/Settings/TV/General/**Use channel numbers from backend**
 * Kodi 17.0 "Krypton": Settings/PVR & Live TV/General/**Use channel numbers from backend**
 
-Setting this option will replace the internal Kodi channel numbers displayed in the Channel list as well as the Electronic Program Guide (EPG) with the channel numbers reported by this PVR Client.  Note that if you have more than one PVR Client installed, this option has no effect and Kodi will continue to use it's internal channel numbers.  Also see "TODO: LINK TO PREPEND CHANNEL NUMBERS OPTION HERE".
+Setting this option will replace the internal Kodi channel numbers displayed in the Channel list as well as the Electronic Program Guide (EPG) with the channel numbers reported by this PVR Client.  Note that if you have more than one PVR Client installed, this option has no effect and Kodi will continue to use it's internal channel numbers.  Also see the PVR Client option [Prepend channel numbers to channel names](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options#prepend-channel-numbers-to-channel-names).
 
 ### Set Electronic Program Guide (EPG) update interval to 30 minutes
 _(Requires "Advanced" or "Expert" settings level in Kodi)_
