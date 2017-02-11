@@ -7,5 +7,15 @@ All DVR Service Recording Rules **must** be associated with a specific series; t
 
 The DVR Service is able to provide information about an individual series, up to 2 weeks into the future, that lists all episodes of the series that will be aired and flags which episodes match an existing Recording Rule.  The DVR Service does not, however, normalize those flags against the rules that will be applied by the HDHomeRun RECORD storage engine.  As an example if the RECORD engine has already recorded an episode of a series by default it will not record it again.  There is currently no way for a client application like Kodi to discern what the RECORD engine actually intends to do.  This limitation is frustrating as the front end can only report on episodes that **might** be recorded.
 
-###How Recording Rules are mapped into Kodi
-This PVR Client maps the DVR Service Recording Rules into Kodi by splitting them 
+###Existing Recording Rules
+This PVR Client exposes existing DVR Service Recording Rules as Kodi Timer Rules.  There are two types of Timer Rules:
+
+* Record Series Rule - Timer Rule based on a DVR Service Series Rule
+* Record Once Rule - Timer Rule based on a DVR Service Date/Time Only Rule
+
+Record Series Rules are editable; you can set a specific channel, set if only new or recent episodes should record, and apply start and end padding time to each recording.  You can also delete Record Series Rules.
+
+Record Once Rules cannot be edited or deleted, they can only be viewed.  This is primarily due to a limitation in Kodi (TODO: explain that).
+
+
+
