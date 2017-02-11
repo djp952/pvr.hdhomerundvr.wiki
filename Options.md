@@ -27,4 +27,7 @@ Sets the interval at which the Electronic Program Guide data is retrieved from t
 Sets the interval at which the HDHomeRun RECORD engine is polled to retrieve the list of available recordings.
 
 ###Recording Rules
+Sets the interval at which the Recording Rule (Kodi: Timer Rule) information is retrieved from the HDHomeRun DVR backend services.  If multiple devices or software will be manipulating the Recording Rules, for example another Kodi instance or the HDHomeRun VIEW application, it is recommended to lower this value to allow the PVR Client to report accurate information.
+
 ###Recording Rule Episodes
+Sets the interval at which the Recording Rule Episode (Kodi: Timer) information is retrieved from the HDHomeRun DVR backend services.  This information is used to create the individual Kodi Timers that reflect what episode(s) of a series may be recorded by the HDHomeRun RECORD engine.  Please see [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules) for more information.  It is recommended to set this to the same interval as the Recording Rule discovery.
