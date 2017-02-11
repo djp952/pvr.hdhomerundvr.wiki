@@ -1,3 +1,8 @@
+### DRM Protected Channels will not appear in the Channel list or Electronic Program Guide (EPG)
+(Won't Fix)
+
+The PVR Client intentionally omits channels flagged as DRM Protected by the HDHomeRun DVR Service backend.  This is by design as those channels cannot be accessed via Kodi.  Please use the official HDHomeRun VIEW application provided by SiliconDust on platforms that support Protected Media Path to access DRM Protected content.
+
 ### Dynamically discovered channels will not have any Electronic Program Guide (EPG) data until Kodi is restarted
 (Workaround Available)
 
