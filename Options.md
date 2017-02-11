@@ -15,10 +15,16 @@ This PVR Client automatically deletes expired date/time only recording rules af
    
 ##Discovery Intervals
 ###Devices
-Sets the interval at which the HDHomeRun devices on the local network are detected. It is recommended to leave this interval at the lowest acceptable value; accurate information about the available devices is critical for retrieval of data only accessible via the HDHomeRun DVR Service (Electronic Program Guide, Recording Rules, etc)
+Sets the interval at which the HDHomeRun devices on the local network are detected. It is recommended to leave this interval at the lowest acceptable value; accurate information about the available devices is critical for retrieval of data only accessible via the HDHomeRun DVR Service (Electronic Program Guide, Recording Rules, etc).
    
 ###Channel Lineups
+Sets the interval at which the discovered tuner devices are polled to retrieve an updated channel lineup.  If a change is made to the HDHomeRun tuner's lineup it may take up to this long for the PVR Client to reflect that change.
+
 ###Electronic Program Guide (EPG)
+Sets the interval at which the Electronic Program Guide data is retrieved from the HDHomeRun DVR backend services.  The DVR service only provides a few hours worth of information for each channel, so it is recommended to leave this interval set relatively low to avoid gaps in the EPG data.
+
 ###Recordings
+Sets the interval at which the HDHomeRun RECORD engine is polled to retrieve the list of available recordings.
+
 ###Recording Rules
 ###Recording Rule Episodes
