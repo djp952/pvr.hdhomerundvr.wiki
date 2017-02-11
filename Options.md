@@ -1,15 +1,22 @@
 _The PVR Client options listed below are accessible via the Kodi add-on management interface:_   
    
-_Kodi 16.1 "Jarvis": SYSTEM/Settings/Add-ons/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_   
-_Kodi 17.0 "Krypton": Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_   
+* _Kodi 16.1 "Jarvis": SYSTEM/Settings/Add-ons/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_    
+* _Kodi 17.0 "Krypton": Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_   
 
 ##General
 ###Pause discovery while streaming Live TV channels
-###Prepend channel numbers to channel names
-###Delete expired date/time recording rules after
+Enabling this option prevents all discovery tasks from executing while the PVR Client is streaming a Live TV channel.  Systems with limited local network bandwidth or processing power constraints may benefit from enabling this option.   
    
+###Prepend channel numbers to channel names
+Enabling this option will prepend the channel number to the channel name reported in the Kodi Channels list as well as the Electronic Program Guide (EPG). When multiple PVR clients are installed, the Kodi option "Use channel numbers from backend" is disabled and the internal Kodi channel numbers will always be displayed.  This option can be used to enable an easier visual mapping between the internal Kodi channel numbers and the actual channel numbers. 
+   
+###Delete expired date/time recording rules after
+This PVR Client automatically deletes expired date/time only recording rules after the specified interval. If you would prefer to not have this action occur set this option to "Never".
+   
 ##Discovery Intervals
 ###Devices
+Sets the interval at which the HDHomeRun devices on the local network are detected. It is recommended to leave this interval at the lowest acceptable value; accurate information about the available devices is critical for retrieval of data only accessible via the HDHomeRun DVR Service (Electronic Program Guide, Recording Rules, etc)
+   
 ###Channel Lineups
 ###Electronic Program Guide (EPG)
 ###Recordings
