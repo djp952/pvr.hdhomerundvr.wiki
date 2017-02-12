@@ -6,3 +6,7 @@ As noted in [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr
 
 ###Mark a recorded episode to re-record
 The HDHomeRun RECORD device has the ability to mark a recording as "re-record" on delete, meaning that the same episode will be recorded again if possible.  To access this feature, right-click on the recording you wish to delete and record again and choose "Client Actions" rather than "Delete".  Choose the "Delete and re-record episode" option in the pop-up window.
+
+###Schedule a recording on a specific channel at a specific date and time
+This PVR Client does not support this action. All specific date/time or single episode recordings must be scheduled via the Electronic Program Guide (EPG). Please see [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules) for more information.
+
