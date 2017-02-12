@@ -15,6 +15,8 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 
 &nbsp;&nbsp;&nbsp;&nbsp;[__Installation__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation)
 
+&nbsp;&nbsp;&nbsp;&nbsp;[__How-To__](https://github.com/djp952/pvr.hdhomerundvr/wiki/How-To)
+
 &nbsp;&nbsp;&nbsp;&nbsp;[__Timers and Timer Rules__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules)
 
 &nbsp;&nbsp;&nbsp;&nbsp;[__Known Issues and Limitations__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Known-Issues-and-Limitations)
