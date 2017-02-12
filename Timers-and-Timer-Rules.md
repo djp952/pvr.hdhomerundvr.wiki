@@ -16,3 +16,5 @@ This PVR Client exposes existing DVR Service Recording Rules as Kodi Timer Rule
 Record Series Rules are editable; you can set a specific channel, set if only new or recent episodes should record, and apply start and end padding time to each recording.  You can also delete Record Series Rules.
 
 Record Once Rules **cannot be edited or directly deleted**, they can only be viewed.  To remove a Record Once rule, the scheduled episode must be deleted instead.  This limitation is partially due to how Kodi handles Timer Rules in that there is no means to display a date/time selector but also due to the DVR service requirement that a series be associated with all Recording Rules -- even if Kodi allowed the date/time selector there would still need to be a way to associate the updated date/time with a series.
+
+TODO: THIS PAGE IS INCOMPLETE
