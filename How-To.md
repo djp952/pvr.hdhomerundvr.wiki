@@ -10,3 +10,5 @@ The HDHomeRun RECORD device has the ability to mark a recording as "re-record" o
 ###Schedule a recording on a specific channel at a specific date and time
 This PVR Client does not support this action. All specific date/time or single episode recordings must be scheduled via the Electronic Program Guide (EPG). Please see [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules) for more information.
 
+###Schedule a series to record that isn't in the current Electronic Program Guide (EPG)
+To schedule a Record Series Rule for a series that isn't present in the EPG, a title match operation can be performed.  Navigate to the Timers view and select "Add Timer...".  In the pop-up window, set the text for "Search For" to the title of the series you want to record. Set the "Channel", "Prevent Duplicate Episodes", "Start Padding" and "End Padding" to whatever values you want.  Note that other than capitalization, this must be an **exact** match with the name of the series.  As an example "Law and Order" will not work whereas "Law & Order" will.  
