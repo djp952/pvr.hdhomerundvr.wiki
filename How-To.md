@@ -2,3 +2,6 @@
 
 ###Delete a scheduled Record Once Timer Rule
 As noted in [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules), this PVR Client does not allow direct deletion of a Record Once Rule.  To delete a scheduled Record Once Timer Rule, delete the corresponding Timer either from the Kodi Timers view or by right-clicking on the entry in the Electronic Program Guide (EPG) and choosing "Delete Timer".  If the Timer has already completed and has been removed from the Timers view and the EPG, the Record Once Rule will be automatically deleted after the interval specified in the [Delete expired date/time recording rules after](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options#delete-expired-datetime-recording-rules-after) setting.
+
+###Mark a recorded episode to re-record
+The HDHomeRun RECORD device has the ability to mark a recording as "re-record" on delete, meaning that the same episode will be recorded again if possible.  To access this feature, right-click on the recording you wish to delete and record again and choose "Client Actions" rather than "Delete".  Choose the "Delete and re-record episode" option in the pop-up window.
