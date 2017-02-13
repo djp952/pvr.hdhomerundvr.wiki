@@ -7,6 +7,13 @@ As noted in [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr
 ###Mark a recorded episode to re-record
 The HDHomeRun RECORD device has the ability to mark a recording as "re-record" on delete, meaning that the same episode will be recorded again if possible.  To access this feature, right-click on the recording you wish to delete and record again and choose "Client Actions" rather than "Delete".  Choose the "Delete and re-record episode" option in the pop-up window.
 
+###Record a single episode of a series using the EPG
+A single episode of a series can be recorded by adding a Timer from the Electronic Program Guide (EPG).  Right-click on the episode you want to record and either select "Record" or "Add Timer".  "Record" will add a Record Once Timer Rule for the episode.  "Add Timer" allows you to choose either a Record Series Rule or a Record Once Rule (NOTE: Default is "Record Series").  Use the Record Once Rule to only record the single episode.
+
+###Record all episodes of a series using the EPG
+An entire series can be recorded by adding a Timer from the Electronic Program Guide (EPG). Right-click on any episode of the series and select "Add Timer".  The default Timer type will be Record Series.  You can change the channel to another channel or "Any Channel", set whether only new or recent episodes should be recorded, and adjust the start/end recording padding.  To add a Record Series Rule without the EPG, please see [Schedule a series to record that isn't in the current Electronic Program Guide (EPG)
+]() below.
+
 ###Schedule a recording on a specific channel at a specific date and time
 This PVR Client does not support this action. All specific date/time or single episode recordings must be scheduled via the Electronic Program Guide (EPG). Please see [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules) for more information.
 
