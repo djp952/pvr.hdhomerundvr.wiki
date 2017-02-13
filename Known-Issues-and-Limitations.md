@@ -23,13 +23,6 @@ In order to fully resolve this concern, I think that the HDHomeRun RECORD engine
 
 When adding a Record Series Rule by title search (see [How-To](https://github.com/djp952/pvr.hdhomerundvr/wiki/How-To#schedule-a-series-to-record-that-isntin-the-current-electronic-program-guide-epg)) an "Unexpected error occurred" message may be returned.  This means that the provided title could not be matched to a series, preventing the Timer Rule from being added.  An appropriate message will be written into the Kodi log file, but there is currently no way to tell Kodi "Can't do that" rather than "A bad thing happened", which is what causes the pop-up message.
 
-###Occasional minor audio pops or pixilation when starting a Live TV stream
-(Mitigated)
-
-There is an occasional concern I noticed when starting a Live TV stream where there may be some minor audio pops or pixilation that lasts for a couple seconds.  The underlying problem is that the internal PVR Client stream buffer becomes exhausted and cannot fully satisfy a read request from Kodi.  To combat this, when starting a new Live TV stream I delay returning any data to Kodi until after the first chunk of data has actually been received from the HDHomeRun RECORD engine.  This causes Kodi to briefly show the "wait" spinner, but seems to have generally alleviated the problem.
-
-If you run into this often enough for it to be a concern, let me know -- I can add an optional setting to indicate either an additional delay or require a certain amount of buffering to occur when starting a new stream.  My concern with this approach is that if the local network or the HDHomeRun RECORD engine (or this code) is incapable of delivering the data fast enough to maintain the stream buffer now, I don't think adding a little delay is going to do much good.
-
 ###CPVRTimerType errors in Kodi log
 (Won't Fix)
 
