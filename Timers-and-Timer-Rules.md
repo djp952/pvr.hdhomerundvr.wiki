@@ -1,3 +1,5 @@
+_This page makes an attempt at explaining how this PVR Client deals with the differences between the HDHomeRun DVR service's concept of Recording Rules and Kodi's concept of Timers._
+
 ###HDHomeRun DVR Service Recording Rules and Limitations
 The HDHomeRun DVR Service provides DVR functionality via a mechanism called Recording Rules.  There are two basic types of Recording Rules:   
 * Series Rules - Flag a specific series to be recorded   
@@ -22,4 +24,13 @@ This PVR Client exposes the individual episodes associated with a Recording Rule
 
 In order to provide contextual information about a Timer, such as the Plot/Synopsis, this PVR Client inserts EPG entries for every episode that might be recorded, up to 2 weeks worth.  Kodi does not allow for adding this contextual data to the Timer itself, it reads it from the Electronic Program Guide (EPG).  As a result, you may see data in the EPG that goes much farther into the future, but only for channel(s) that may be used to execute a Timer Rule.
 
-TODO: THIS PAGE IS INCOMPLETE
+###New Recording Rules
+Kodi timers have to be converted into HDHomeRun DVR service Recording Rules.  Not all the Kodi timer types can be implemented, specifically there is no concept of a "Manual Timer" in the HDHomeRun DVR service -- all Recording Rules require a series to operate against; you cannot add a Recording Rule based on just a date/time and a channel number.
+
+When adding a timer through Kodi, the timer is mapped to either a Series Rule or a Date/Time Only Rule on the backend, and then subsequently mapped into a Kodi Timer Rule after it has been created.  Upon creation, the episode information for the associated series will be downloaded and added to the Electronic Program Guide (EPG) in order to display contextual information (see above).  The [How-To](https://github.com/djp952/pvr.hdhomerundvr/wiki/How-To) section of this wiki does a decent job of explaining how to add Timer Rules and Timers in Kodi.
+
+When a "one shot" Timer is added through Kodi, typically as a result of right-clicking on an EPG entry, a new Date/Time Only Recording Rule is added to the backend, and will be mapped as a "Record Once Rule".  When a "repeating" Timer is added through Kodi, a new Series Recording Rule is added to the backend and will be mapped as a "Record Series Rule".
+
+This PVR Client takes advantage of the HDHomeRun DVR service's ability to indicate a specific channel on which to record, applying additional start and end padding to the recording time(s) and indicating that only new or "recent" (current season?) episodes should be recorded if the request will be mapped to a Series Recording Rule.
+
+TODO: Likely needs yet more explanation, but I'm getting bored with documenting code that may or may not be used by anyone.  Come back to this ...
