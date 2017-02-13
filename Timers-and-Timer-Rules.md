@@ -17,4 +17,7 @@ Record Series Rules are editable; you can set a specific channel, set if only
 
 Record Once Rules **cannot be edited or directly deleted**, they can only be viewed.  To remove a Record Once rule, the scheduled episode must be deleted instead.  This limitation is partially due to how Kodi handles Timer Rules in that there is no means to display a date/time selector but also due to the DVR service requirement that a series be associated with all Recording Rules -- even if Kodi allowed the date/time selector there would still need to be a way to associate the updated date/time with a series.
 
+###Existing Recording Rule Episodes
+This PVR Client exposes the individual episodes associated with a Recording Rule as Kodi Timers.  Individual Timers cannot be edited, but Record Once Episode (Date/Time Only) timers can be deleted -- the associated Record Once Rule will be deleted instead.  
+
 TODO: THIS PAGE IS INCOMPLETE
