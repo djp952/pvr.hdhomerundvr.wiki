@@ -6,8 +6,8 @@
 | 16.1 "Jarvis" | Linux i686 (32 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-i686-jarvis-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.1/zuki.pvr.hdhomerundvr-i686-jarvis-1.0.1.6255.zip) |
 | 16.1 "Jarvis" | Linux x86_64 (64 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-x86_64-jarvis-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.1/zuki.pvr.hdhomerundvr-x86_64-jarvis-1.0.1.6255.zip) |
 | 17.0 "Krypton" | Windows <sup>2</sup><br>Windows Store | 1.0.1 | [zuki.pvr.hdhomerundvr-win32-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-win32-krypton-1.0.1.6255.zip) |
-| 17.0 "Krypton" | Linux i686 (32 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-i686-krypton-1.0.0.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-i686-krypton-1.0.1.6255.zip) |
-| 17.0 "Krypton" | Linux x86_64 (64 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.0.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.1.6255.zip) |
+| 17.0 "Krypton" | Linux i686 (32 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-i686-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-i686-krypton-1.0.1.6255.zip) |
+| 17.0 "Krypton" | Linux x86_64 (64 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.1.6255.zip) |
    
    
 ###Release History
