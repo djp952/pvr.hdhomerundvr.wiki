@@ -2,16 +2,32 @@
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
-| 16.1 "Jarvis" | Windows <sup>2</sup> | 1.0.1 | [zuki.pvr.hdhomerundvr-win32-jarvis-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.1/zuki.pvr.hdhomerundvr-win32-jarvis-1.0.1.6255.zip) |
-| 16.1 "Jarvis" | Linux i686 (32 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-i686-jarvis-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.1/zuki.pvr.hdhomerundvr-i686-jarvis-1.0.1.6255.zip) |
-| 16.1 "Jarvis" | Linux x86_64 (64 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-x86_64-jarvis-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.1/zuki.pvr.hdhomerundvr-x86_64-jarvis-1.0.1.6255.zip) |
-| 17.0 "Krypton" | Windows <sup>2</sup><br>Windows Store | 1.0.1 | [zuki.pvr.hdhomerundvr-win32-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-win32-krypton-1.0.1.6255.zip) |
-| 17.0 "Krypton" | Linux i686 (32 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-i686-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-i686-krypton-1.0.1.6255.zip) |
-| 17.0 "Krypton" | Linux x86_64 (64 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.1.6255.zip) |
+| 16.1 "Jarvis" | Windows <sup>2</sup> | 1.0.2 | [zuki.pvr.hdhomerundvr-win32-jarvis-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.2/zuki.pvr.hdhomerundvr-win32-jarvis-1.0.2.6266.zip) |
+| 16.1 "Jarvis" | Linux i686 (32 bit) | 1.0.2 | [zuki.pvr.hdhomerundvr-linux-i686-jarvis-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.2/zuki.pvr.hdhomerundvr-linux-i686-jarvis-1.0.2.6266.zip) |
+| 16.1 "Jarvis" | Linux x86_64 (64 bit) | 1.0.2 | [zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.2/zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-1.0.2.6266.zip) |
+| 16.1 "Jarvis" | Android ARM (Experimental) | 1.0.2 | [zuki.pvr.hdhomerundvr-android-arm-jarvis-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.2/zuki.pvr.hdhomerundvr-android-arm-jarvis-1.0.2.6266.zip) |
+| 16.1 "Jarvis" | Android x86 (Experimental) | 1.0.2 | [zuki.pvr.hdhomerundvr-android-x86-jarvis-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.2/zuki.pvr.hdhomerundvr-android-x86-jarvis-1.0.2.6266.zip) |
+| 17.x "Krypton" | Windows <sup>2</sup><br>Windows Store | 1.0.1 | [zuki.pvr.hdhomerundvr-win32-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-win32-krypton-1.0.1.6255.zip) |
+| 17.x "Krypton" | Linux i686 (32 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-i686-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-i686-krypton-1.0.1.6255.zip) |
+| 17.x "Krypton" | Linux x86_64 (64 bit) | 1.0.1 | [zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.1.6255.zip) |
    
    
 ###Release History
-1.0.1 (2017.02.15)
+**1.0.2 (2017.02.26)**
+* Add option to enable discovery of extended (8 hour) Electronic Program Guide data
+* Update SQLite database engine to v3.17.0
+* (Linux) Switch to statically linked OpenSSL (1.0.2k) and zlib (1.2.8) libraries for better system compatibility
+* (Android) Initial release for Android ARM, ARM64 (Krypton only) and x86 devices. Experimental with known issues.
+
+| Kodi Version | Platform | Build <sup>1</sup> | Download |
+| :--- | :--- | :--- | :--- |
+| 16.1 "Jarvis" | Windows <sup>2</sup> | 6266 | [zuki.pvr.hdhomerundvr-win32-jarvis-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.2/zuki.pvr.hdhomerundvr-win32-jarvis-1.0.2.6266.zip) |
+| 16.1 "Jarvis" | Linux i686 (32 bit) | 6266 | [zuki.pvr.hdhomerundvr-linux-i686-jarvis-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.2/zuki.pvr.hdhomerundvr-linux-i686-jarvis-1.0.2.6266.zip) |
+| 16.1 "Jarvis" | Linux x86_64 (64 bit) | 6266 | [zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.2/zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-1.0.2.6266.zip) |
+| 16.1 "Jarvis" | Android ARM (Experimental) | 6266 | [zuki.pvr.hdhomerundvr-android-arm-jarvis-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.2/zuki.pvr.hdhomerundvr-android-arm-jarvis-1.0.2.6266.zip) |
+| 16.1 "Jarvis" | Android x86 (Experimental) | 6266 | [zuki.pvr.hdhomerundvr-android-x86-jarvis-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.2/zuki.pvr.hdhomerundvr-android-x86-jarvis-1.0.2.6266.zip) |
+
+**1.0.1 (2017.02.15)**
 * Fix minor problem with one database table not being truncated at startup
 * (Linux) Use older GNU C++ Compiler (g++ 4.9) for better system compatibility
 
@@ -24,7 +40,7 @@
 | 17.0 "Krypton" | Linux i686 (32 bit) | 6255 | [zuki.pvr.hdhomerundvr-i686-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-i686-krypton-1.0.1.6255.zip) |
 | 17.0 "Krypton" | Linux x86_64 (64 bit) | 6255 | [zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.1.6255.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.1/zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.1.6255.zip) |
 
-1.0.0 (2017.02.10)
+**1.0.0 (2017.02.10)**
 * Initial Release for Windows, Linux i686 and Linux x86_64
 
 | Kodi Version | Platform | Build <sup>1</sup> | Download |
