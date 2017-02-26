@@ -1,4 +1,6 @@
-CAUTION: Android support is currently considered experimental and requires a rooted device/system to apply a workaround.  If you are not comfortable rooting your device/system please do not continue.  I will not be providing instructions on how to root any Android devices, you are on your own there.
+**CAUTION:** Android support is currently considered experimental and requires a rooted device/system to apply a workaround.  If you are not comfortable rooting your device/system please do not continue.  I will not be providing instructions on how to root any Android devices, you are on your own there.
+
+I will be looking into what other installation methods are possible that don't require root access to the device.  It may come down to needing to be an official Kodi addon that is compiled with the application, or providing a branch of Kodi that includes this PVR.
 
 # Requirements
 
@@ -12,7 +14,7 @@ adb push {zipfile} /sdcard/
 ```
 
 ## Install the Add-on through Kodi
-Use the normal steps to install a side-loaded add-on through Kodi, including allowing "Unknown Sources" if using Kodi 17.x "Krypton".  The installation itself should succeed, but the addon **will not be loaded correctly**.  This is expected. Close Kodi after installation.
+Use the normal steps to install a side-loaded add-on through Kodi, including allowing "Unknown Sources" if using Kodi 17.x "Krypton".  The installation itself should succeed, but on Kodi "Krypton" or Kodi "Jarvis" with the TV option already enabled the addon **will not be loaded correctly** and you will receive an error pop-up from Kodi to that effect.  This is the expected behavior.  Close Kodi after installation.
 
 ## Manually copy the libhdhomerundvr.so file into Kodi's data directory
 The libhdhomerundvr.so file must be manually copied into Kodi's data directory in order for Android to allow it to be executed.  These steps require root access to the device/system.  Paths are "typical" and may vary per device/system.
@@ -32,4 +34,5 @@ chmod 0755 libhdhomerundvr.so
 ## Enable the PVR Client in Kodi
 Restart Kodi and make your way into the addon settings.  The "HDHomeRun DVR PVR Client" should be disabled.  Enable it.  On "Jarvis" you may also have to go into the TV settings and re-check the "Enabled" box.
 
-TODO: More later ... builds for Jarvis still aren't working ...
+## Removal
+If you managed to get it all working and want to uninstall the PVR Client, you should remove it through Kodi normally and then go into the Kodi data directory and manually delete the libhdhomerundvr.so file that was copied in. Uninstalling/reinstalling Kodi should also take of that step without necessarily clearing any of your user-specific data.
