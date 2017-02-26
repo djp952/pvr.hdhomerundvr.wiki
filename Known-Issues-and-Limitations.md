@@ -31,3 +31,8 @@ Viewing the Kodi log file will expose CPVRTimerType errors similar to the follow
 > CPVRTimerType::CreateFromAttributes unable to resolve timer type (0x1, 0xa, ...
 
 These are expected as this PVR Client does not implement all of the possible timer types available in Kodi. Specifically this PVR Client does not implement "Manual" (time-based) Kodi timer types, which is the root cause of the error message.  The way the HDHomeRun DVR backend service currently works prevents scheduling a timer based on nothing more than a date and time, which would be required to implement the missing Manual timer types.
+
+###Android installation requires root-level access to the device
+(Known Issue)
+
+Android support is considered experimental and currently requires root-level access to the device/system to make a manual file copy.  This is a problem because Kodi installs the addon into the Android user data (typically /sdcard/Android) area, which does not allow code execution.  In order to get the PVR Client to work, the .so file must be copied into the Kodi application's directory on the /data file system.  I will be looking into alternatives to allow the PVR Client to be side-loaded into Kodi on Android without this limitation.
