@@ -1,9 +1,12 @@
 _The PVR Client options listed below are accessible via the Kodi add-on management interface:_   
    
 * _Kodi 16.1 "Jarvis": SYSTEM/Settings/Add-ons/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_    
-* _Kodi 17.0 "Krypton": Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_   
+* _Kodi 17.x "Krypton": Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_   
 
 ##General
+###Electronic Program Guide Data (Version 1.0.2+)
+This option provides a toggle that controls the level of Electronic Program Guide (EPG) data the PVR Client will retrieve.  The default option "Basic (4 Hours)" accesses bulk guide data from the backend service, which provides approximately 4 hours of program information.  The option "Extended (8 Hours)" access the per-channel guide data from the backend service, which provides approximately 8 hours of program information.  Leaving this option at "Basic (4 Hours)" is recommended -- while more data is available with the "Extended (8 Hours)" option it needs to be retrieved with a backend request against every channel individually.  The time required to load the guide data increases exponentially while only acquiring twice as much usable information.
+
 ###Pause discovery while streaming Live TV channels
 Enabling this option prevents all discovery tasks from executing while the PVR Client is streaming a Live TV channel.  Systems with limited local network bandwidth or processing power constraints may benefit from enabling this option.   
    
