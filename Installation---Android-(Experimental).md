@@ -1,1 +1,0 @@
-CAUTION: Android support is considered experimental and requires a rooted device/system to apply a workaround.  If you are not comfortable rooting your device/system please do not continue.  I will not be providing instructions on how to root any Android devices, you are on your own there
