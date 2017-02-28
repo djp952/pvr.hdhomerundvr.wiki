@@ -11,7 +11,7 @@
 | 17.x "Krypton" | Linux i686 (32 bit) | 1.0.2 | [zuki.pvr.hdhomerundvr-linux-i686-krypton-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.2/zuki.pvr.hdhomerundvr-linux-i686-krypton-1.0.2.6266.zip) |
 | 17.x "Krypton" | Linux x86_64 (64 bit) | 1.0.2 | [zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.2/zuki.pvr.hdhomerundvr-x86_64-krypton-1.0.2.6266.zip) |
 | 17.x "Krypton" | Android ARM (Experimental) | 1.0.2 | [zuki.pvr.hdhomerundvr-android-arm-krypton-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.2/zuki.pvr.hdhomerundvr-android-arm-krypton-1.0.2.6266.zip) |
-| 17.x "Krypton" | Android ARM64 (Experimental) | N/A | N/A - Broken |
+| 17.x "Krypton" | Android ARM64 (Experimental) | 1.0.2 | [zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.2.6267.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.2/zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.2.6267.zip) |
 | 17.x "Krypton" | Android x86 (Experimental) | 1.0.2 | [zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.2/zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.2.6266.zip) |
    
 ###Release History
@@ -32,7 +32,7 @@
 | 17.x "Krypton" | Linux i686 (32 bit) | 6266 | [zuki.pvr.hdhomerundvr-linux-i686-krypton-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.2/zuki.pvr.hdhomerundvr-linux-i686-krypton-1.0.2.6266.zip) |
 | 17.x "Krypton" | Linux x86_64 (64 bit) | 6266 | [zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.2/zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.0.2.6266.zip) |
 | 17.x "Krypton" | Android ARM (Experimental) | 6266 | [zuki.pvr.hdhomerundvr-android-arm-krypton-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.2/zuki.pvr.hdhomerundvr-android-arm-krypton-1.0.2.6266.zip) |
-| 17.x "Krypton" | Android ARM64 (Experimental) | N/A | N/A - Broken |
+| 17.x "Krypton" | Android ARM64 (Experimental) | 6267 | [zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.2.6267.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.2/zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.2.6267.zip) |
 | 17.x "Krypton" | Android x86 (Experimental) | 6266 | [zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.2.6266.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.2/zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.2.6266.zip) |
 
 **1.0.1 (2017.02.15)**
