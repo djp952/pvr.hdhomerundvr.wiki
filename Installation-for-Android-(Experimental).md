@@ -34,5 +34,8 @@ chmod 0755 libhdhomerundvr.so
 ## Enable the PVR Client in Kodi
 Restart Kodi and make your way into the addon settings.  The "HDHomeRun DVR PVR Client" should be disabled.  Enable it.  On "Jarvis" you may also have to go into the TV settings and re-check the "Enabled" box.
 
+## Updating
+To update the version of this PVR Client on Android, you follow the same basic steps.  Install the updated addon through Kodi first, then close Kodi.  Manually replace the libhdhomerundvr.so file in the Kodi data directory with the updated version.  Unlike a new installation, Kodi will not error out if the library is not copied; it will continue to load and run the old version.
+
 ## Removal
 If you managed to get it all working and want to uninstall the PVR Client, you should remove it through Kodi normally and then go into the Kodi data directory and manually delete the libhdhomerundvr.so file that was copied in. Uninstalling/reinstalling Kodi should also take of that step without necessarily clearing any of your user-specific data.
