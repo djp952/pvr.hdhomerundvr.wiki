@@ -15,6 +15,27 @@
 | 17.x "Krypton" | Android x86 (Experimental) | 1.0.3 | [zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.3.6273.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.3/zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.3.6273.zip) |
    
 ### Release History
+**1.0.4 (2017.03.14)**
+* Add "Use network broadcast for device discovery" option
+* Fix problem with Record Series and Record Once timers that overlap on an episode only exposing the Record Series Episode timer
+* Fix problem where only one episode of a Record Series timer rule was being exposed as a timer
+* Cancel discovery of extended (8 hour) Electronic Program Guide data when Kodi is exiting or the system is entering a sleep state
+* Execute discovery tasks initiated through the PVR Client Specific settings asynchronously
+
+| Kodi Version | Platform | Build <sup>1</sup> | Download |
+| :--- | :--- | :--- | :--- |
+| 16.1 "Jarvis" | Windows <sup>2</sup> | 6282 | [zuki.pvr.hdhomerundvr-win32-jarvis-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.4/zuki.pvr.hdhomerundvr-win32-jarvis-1.0.4.6282.zip) |
+| 16.1 "Jarvis" | Linux i686 (32 bit) | 6282 | [zuki.pvr.hdhomerundvr-linux-i686-jarvis-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.4/zuki.pvr.hdhomerundvr-linux-i686-jarvis-1.0.4.6282.zip) |
+| 16.1 "Jarvis" | Linux x86_64 (64 bit) | 6282 | [zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.4/zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-1.0.4.6282.zip) |
+| 16.1 "Jarvis" | Android ARM (Experimental) | 6282 | [zuki.pvr.hdhomerundvr-android-arm-jarvis-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.4/zuki.pvr.hdhomerundvr-android-arm-jarvis-1.0.4.6282.zip) |
+| 16.1 "Jarvis" | Android x86 (Experimental) | 6282 | [zuki.pvr.hdhomerundvr-android-x86-jarvis-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.4/zuki.pvr.hdhomerundvr-android-x86-jarvis-1.0.4.6282.zip) |
+| 17.x "Krypton" | Windows <sup>2</sup> | 6282 | [zuki.pvr.hdhomerundvr-win32-krypton-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.4/zuki.pvr.hdhomerundvr-win32-krypton-1.0.4.6282.zip) |
+| 17.x "Krypton" | Linux i686 (32 bit) | 6282 | [zuki.pvr.hdhomerundvr-linux-i686-krypton-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.4/zuki.pvr.hdhomerundvr-linux-i686-krypton-1.0.4.6282.zip) |
+| 17.x "Krypton" | Linux x86_64 (64 bit) | 6282 | [zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.4/zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.0.4.6282.zip) |
+| 17.x "Krypton" | Android ARM (Experimental) | 6282 | [zuki.pvr.hdhomerundvr-android-arm-krypton-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.4/zuki.pvr.hdhomerundvr-android-arm-krypton-1.0.4.6282.zip) |
+| 17.x "Krypton" | Android ARM64 (Experimental) | 6282 | [zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.4/zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.4.6282.zip) |
+| 17.x "Krypton" | Android x86 (Experimental) | 6282 | [zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.4/zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.4.6282.zip) |
+
 **1.0.3 (2017.03.05)**
 * Add "SD Channels" channel group
 * Use IPv4 specific backend discovery URLs (ipv4.my.hdhomerun.com)
