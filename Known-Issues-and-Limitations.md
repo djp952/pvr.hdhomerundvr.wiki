@@ -1,4 +1,4 @@
-###Dynamically discovered channels will not have any Electronic Program Guide (EPG) data until Kodi is restarted
+### Dynamically discovered channels will not have any Electronic Program Guide (EPG) data until Kodi is restarted
 (Workaround Available)
 
 The PVR Client regularly scans the available HDHomeRun devices for channel lineup changes.  When a new channel is discovered it will be added to the Kodi channel list and have an entry in the Electronic Program Guide (EPG), but there will be no data available in the EPG.  This situation also applies during Kodi startup, if new channels are discovered they will not have any EPG data (A workaround was put in place to specifically deal with the first time the PVR is started and the database is empty, however). There may also be a number of errors in the Kodi log along the lines of "invalid channel or channel doesn't have an EPG".
@@ -9,7 +9,7 @@ To work around this issue, please shut down and restart Kodi after the new chan
 
 I looked into a number of different ways to fix the problem so that I could propose a change for the Kodi Team, but was unable to find any method that would have been low enough impact or be free of potential side-effects for them to consider for Kodi "Krypton".
 
-###Recently added channels may not be available for Live TV streaming
+### Recently added channels may not be available for Live TV streaming
 (Workaround Available)
 
 When a new channel has been discovered by the PVR Client, it may not be possible to access that channel for Live TV streaming right away.  This situation arises as a result of the HDHomeRun RECORD storage engine not knowing about the new channel yet.  All Live TV streams are routed through the HDHomeRun RECORD storage engine to provide the timeshifting and tuner device scheduling/sharing capabilities.
@@ -18,12 +18,12 @@ To work around this issue, just wait longer -- the HDHomeRun RECORD engine will 
 
 In order to fully resolve this concern, I think that the HDHomeRun RECORD engine should make available its channel list rather than having the application discover the channels from the tuner devices directly, then there can be no discrepancies.  An alternative approach that I have considered is to completely drop channel lineup discovery and rely solely upon the channel information in the EPG data instead, but I have not looked into if the same discrepancy can occur.
 
-###Message "An unexpected error occurred" when adding a Record Series Rule by name search
+### Message "An unexpected error occurred" when adding a Record Series Rule by name search
 (Known Issue)
 
 When adding a Record Series Rule by title search (see [How-To](https://github.com/djp952/pvr.hdhomerundvr/wiki/How-To#schedule-a-series-to-record-that-isntin-the-current-electronic-program-guide-epg)) an "Unexpected error occurred" message may be returned.  This means that the provided title could not be matched to a series, preventing the Timer Rule from being added.  An appropriate message will be written into the Kodi log file, but there is currently no way to tell Kodi "Can't do that" rather than "A bad thing happened", which is what causes the pop-up message.
 
-###CPVRTimerType errors in Kodi log
+### CPVRTimerType errors in Kodi log
 (Won't Fix)
 
 Viewing the Kodi log file will expose CPVRTimerType errors similar to the following:
@@ -32,7 +32,7 @@ Viewing the Kodi log file will expose CPVRTimerType errors similar to the follow
 
 These are expected as this PVR Client does not implement all of the possible timer types available in Kodi. Specifically this PVR Client does not implement "Manual" (time-based) Kodi timer types, which is the root cause of the error message.  The way the HDHomeRun DVR backend service currently works prevents scheduling a timer based on nothing more than a date and time, which would be required to implement the missing Manual timer types.
 
-###Android installation requires root-level access to the device
+### Android installation requires root-level access to the device
 (Known Issue)
 
 Android support is considered experimental and currently requires root-level access to the device/system to make a manual file copy.  This is a problem because Kodi installs the addon into the Android user data (typically /sdcard/Android) area, which does not allow code execution.  In order to get the PVR Client to work, the .so file must be copied into the Kodi application's directory on the /data file system.  I will be looking into alternatives to allow the PVR Client to be side-loaded into Kodi on Android without this limitation.
