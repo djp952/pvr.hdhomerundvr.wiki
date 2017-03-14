@@ -3,37 +3,37 @@ _The PVR Client options listed below are accessible via the Kodi add-on manageme
 * _Kodi 16.1 "Jarvis": SYSTEM/Settings/Add-ons/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_    
 * _Kodi 17.x "Krypton": Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_   
 
-##General
-###Electronic Program Guide Data (Version 1.0.2+)
+## General
+### Electronic Program Guide Data (Version 1.0.2+)
 This option provides a toggle that controls the level of Electronic Program Guide (EPG) data the PVR Client will retrieve.  The default option "Basic (4 Hours)" accesses bulk guide data from the backend service, which provides approximately 4 hours of program information.  The option "Extended (8 Hours)" access the per-channel guide data from the backend service, which provides approximately 8 hours of program information.  Leaving this option at "Basic (4 Hours)" is recommended -- while more data is available with the "Extended (8 Hours)" option it needs to be retrieved with a backend request against every channel individually.  The time required to load the guide data increases exponentially while only acquiring twice as much usable information.
 
-###Use network broadcast for device discovery (Version 1.0.4+)
+### Use network broadcast for device discovery (Version 1.0.4+)
 This option provides a toggle that controls how the local network HDHomeRun devices are discovered.  When enabled, the PVR Client will use a UDP broadcast mechanism rather than requesting this information from the my.hdhomerun.com HTTP API.  If the information on the local devices seen at [my.hdhomerun.com](http://my.hdhomerun.com) is incorrect or incomplete, enable this option.
 
-###Pause discovery while streaming Live TV channels
+### Pause discovery while streaming Live TV channels
 Enabling this option prevents all discovery tasks from executing while the PVR Client is streaming a Live TV channel.  Systems with limited local network bandwidth or processing power constraints may benefit from enabling this option.   
    
-###Prepend channel numbers to channel names
+### Prepend channel numbers to channel names
 Enabling this option will prepend the channel number to the channel name reported in the Kodi Channels list as well as the Electronic Program Guide (EPG). When multiple PVR clients are installed, the Kodi option "Use channel numbers from backend" is disabled and the internal Kodi channel numbers will always be displayed.  This option can be used to enable an easier visual mapping between the internal Kodi channel numbers and the actual channel numbers. 
    
-###Delete expired date/time recording rules after
+### Delete expired date/time recording rules after
 This PVR Client automatically deletes expired date/time only recording rules after the specified interval. If you would prefer to not have this action occur set this option to "Never".
    
-##Discovery Intervals
-###Devices
+## Discovery Intervals
+### Devices
 Sets the interval at which the HDHomeRun devices on the local network are detected. It is recommended to leave this interval at the lowest acceptable value; accurate information about the available devices is critical for retrieval of data only accessible via the HDHomeRun DVR Service (Electronic Program Guide, Recording Rules, etc).
    
-###Channel Lineups
+### Channel Lineups
 Sets the interval at which the discovered tuner devices are polled to retrieve an updated channel lineup.  If a change is made to the HDHomeRun tuner's lineup it may take up to this long for the PVR Client to reflect that change.
 
-###Electronic Program Guide (EPG)
+### Electronic Program Guide (EPG)
 Sets the interval at which the Electronic Program Guide data is retrieved from the HDHomeRun DVR backend services.  The DVR service only provides a few hours worth of information for each channel, so it is recommended to leave this interval set relatively low to avoid gaps in the EPG data.
 
-###Recordings
+### Recordings
 Sets the interval at which the HDHomeRun RECORD engine is polled to retrieve the list of available recordings.
 
-###Recording Rules
+### Recording Rules
 Sets the interval at which the Recording Rule (Kodi: Timer Rule) information is retrieved from the HDHomeRun DVR backend services.  If multiple devices or software will be manipulating the Recording Rules, for example another Kodi instance or the HDHomeRun VIEW application, it is recommended to lower this value to allow the PVR Client to report accurate information.
 
-###Recording Rule Episodes
+### Recording Rule Episodes
 Sets the interval at which the Recording Rule Episode (Kodi: Timer) information is retrieved from the HDHomeRun DVR backend services.  This information is used to create the individual Kodi Timers that reflect what episode(s) of a series may be recorded by the HDHomeRun RECORD engine.  Please see [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules) for more information.  It is recommended to set this to the same interval as the Recording Rule discovery.
