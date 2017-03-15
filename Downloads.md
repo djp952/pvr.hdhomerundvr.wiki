@@ -1,4 +1,5 @@
 ### Latest Versions
+Please note that there are **two** sets of downloads listed below, the first set is for Kodi 16.1 "Jarvis", the second set is for Kodi 17.x "Krypton".  Attempting to install the Jarvis version into Krypton, or vice-versa, will cause Kodi to raise an error along the lines of "the dependency on xbmc.pvr version x.x.x could not be satisfied" when trying to install the add-on.
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
