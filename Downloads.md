@@ -1,6 +1,10 @@
 ### Latest Versions
 Please note that there are **two** sets of downloads listed below, the first set is for Kodi 16.1 "Jarvis", the second set is for Kodi 17.x "Krypton".  Attempting to install the Jarvis version into Krypton, or vice-versa, will cause Kodi to raise an error along the lines of "the dependency on xbmc.pvr version x.x.x could not be satisfied" when trying to install the add-on.
 
+[](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_windows)
+[](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_gnu_linux)
+[](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_windows)
+
 ## Kodi for Windows
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
@@ -9,7 +13,7 @@ Please note that there are **two** sets of downloads listed below, the first set
 | 17.x "Krypton" | Windows Store | 1.0.5 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip) |
 
 ## Kodi for GNU Linux (Intel)
-Please see [All Platforms](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads/all-platforms) below for ARM-based builds
+Please see [All Platforms](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#all-platforms) below for ARM-based builds
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
