@@ -1,9 +1,11 @@
-### Latest Versions
-Please note that there are **two** sets of downloads listed below, the first set is for Kodi 16.1 "Jarvis", the second set is for Kodi 17.x "Krypton".  Attempting to install the Jarvis version into Krypton, or vice-versa, will cause Kodi to raise an error along the lines of "the dependency on xbmc.pvr version x.x.x could not be satisfied" when trying to install the add-on.
+There are typically **two** sets of downloads listed below for any given platform. The first set will typically be for Kodi 16.1 "Jarvis", the second set will be for Kodi 17.x "Krypton".  Attempting to install the Jarvis version into Krypton, or vice-versa, will cause Kodi to raise an error similar to "the dependency on xbmc.pvr version x.x.x could not be satisfied" when trying to install the add-on.
 
-[](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_windows)
-[](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_gnu_linux)
-[](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_windows)
+[Kodi for Windows](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_windows)   
+[Kodi for GNU Linux (Intel)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_gnu_linux_intel)   
+[Kodi for Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_android)   
+[DSPlayer for Windows](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#dsplayer-for-windows)   
+[OSMC for Raspberry Pi 2/3](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#osmc-for-raspberry-pi-23)   
+[All Platforms](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#all-platforms)   
 
 ## Kodi for Windows
 | Kodi Version | Platform | Version | Download |
