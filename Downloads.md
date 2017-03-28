@@ -1,5 +1,31 @@
 ### Latest Versions
 Please note that there are **two** sets of downloads listed below, the first set is for Kodi 16.1 "Jarvis", the second set is for Kodi 17.x "Krypton".  Attempting to install the Jarvis version into Krypton, or vice-versa, will cause Kodi to raise an error along the lines of "the dependency on xbmc.pvr version x.x.x could not be satisfied" when trying to install the add-on.
+
+## Kodi for Windows
+| Kodi Version | Platform | Version | Download |
+| :--- | :--- | :--- | :--- |
+| 16.1 "Jarvis" | Windows Win32 | 1.0.5 | [zuki.pvr.hdhomerundvr-windows-win32-jarvis-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.5/zuki.pvr.hdhomerundvr-windows-win32-jarvis-1.0.5.6295.zip) |
+| 17.x "Krypton" | Windows Win32 | 1.0.5 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip) |
+| 17.x "Krypton" | Windows Store | 1.0.5 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip) |
+
+## Kodi for GNU Linux
+
+## Kodi for Android
+NOTE: Installation on Android currently requires root access to the device.  Please see [Installation for Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation-for-Android-(root))
+
+## DSPlayer for Windows
+NOTE: Requires option [Stream Live TV channels directly from tuner device(s)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options#stream-live-tv-channels-directly-from-tuner-devices-version-105) to be enabled for proper LiveTV operation
+
+| Kodi Version | Platform | Version | Download |
+| :--- | :--- | :--- | :--- |
+| 17.x "Krypton" | Windows Win32 | 1.0.5 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip) |
+| 17.x "Krypton" | Windows x64 | 1.0.5 | [zuki.pvr.hdhomerundvr-windows-x64-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-windows-x64-krypton-1.0.5.6295.zip) |
+
+## OSMC for Raspberry Pi 2/3
+| Kodi Version | Platform | Version | Download |
+| :--- | :--- | :--- | :--- |
+| 16.1 "Jarvis" | Linux armhf | 1.0.5 | [zuki.pvr.hdhomerundvr-linux-armhf-jarvis-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.5/zuki.pvr.hdhomerundvr-linux-armhf-jarvis-1.0.5.6295.zip) |
+| 17.x "Krypton" | Linux armhf | 1.0.5 | [zuki.pvr.hdhomerundvr-linux-armhf-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-linux-armhf-krypton-1.0.5.6295.zip) |
    
 ## All Platforms
 | Kodi Version | Platform | Version | Download |
