@@ -8,10 +8,26 @@ Please note that there are **two** sets of downloads listed below, the first set
 | 17.x "Krypton" | Windows Win32 | 1.0.5 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip) |
 | 17.x "Krypton" | Windows Store | 1.0.5 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.5.6295.zip) |
 
-## Kodi for GNU Linux
+## Kodi for GNU Linux (Intel)
+Please see [All Platforms](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads/all-platforms) below for ARM-based builds
+
+| Kodi Version | Platform | Version | Download |
+| :--- | :--- | :--- | :--- |
+| 16.1 "Jarvis" | Linux i686 | 1.0.5 | [zuki.pvr.hdhomerundvr-linux-i686-jarvis-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.5/zuki.pvr.hdhomerundvr-linux-i686-jarvis-1.0.5.6295.zip) |
+| 16.1 "Jarvis" | Linux x86_64 | 1.0.5 | [zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.5/zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-1.0.5.6295.zip) |
+| 17.x "Krypton" | Linux i686 | 1.0.5 | [zuki.pvr.hdhomerundvr-linux-i686-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-linux-i686-krypton-1.0.5.6295.zip) |
+| 17.x "Krypton" | Linux x86_64 | 1.0.5 | [zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.0.5.6295.zip) |
 
 ## Kodi for Android
 NOTE: Installation on Android currently requires root access to the device.  Please see [Installation for Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation-for-Android-(root))
+
+| Kodi Version | Platform | Version | Download |
+| :--- | :--- | :--- | :--- |
+| 16.1 "Jarvis" | Android ARM | 1.0.5 | [zuki.pvr.hdhomerundvr-android-arm-jarvis-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.5/zuki.pvr.hdhomerundvr-android-arm-jarvis-1.0.5.6295.zip) |
+| 16.1 "Jarvis" | Android x86 | 1.0.5 | [zuki.pvr.hdhomerundvr-android-x86-jarvis-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.5/zuki.pvr.hdhomerundvr-android-x86-jarvis-1.0.5.6295.zip) |
+| 17.x "Krypton" | Android ARM | 1.0.5 | [zuki.pvr.hdhomerundvr-android-arm-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-android-arm-krypton-1.0.5.6295.zip) |
+| 17.x "Krypton" | Android ARM64 | 1.0.5 | [zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.5.6295.zip) |
+| 17.x "Krypton" | Android x86 | 1.0.5 | [zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.5.6295.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.5/zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.5.6295.zip) |
 
 ## DSPlayer for Windows
 NOTE: Requires option [Stream Live TV channels directly from tuner device(s)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options#stream-live-tv-channels-directly-from-tuner-devices-version-105) to be enabled for proper LiveTV operation
