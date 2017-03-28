@@ -37,3 +37,7 @@ Sets the interval at which the Recording Rule (Kodi: Timer Rule) information is 
 
 ### Recording Rule Episodes
 Sets the interval at which the Recording Rule Episode (Kodi: Timer) information is retrieved from the HDHomeRun DVR backend services.  This information is used to create the individual Kodi Timers that reflect what episode(s) of a series may be recorded by the HDHomeRun RECORD engine.  Please see [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules) for more information.  It is recommended to set this to the same interval as the Recording Rule discovery.
+
+## Advanced
+### Stream Live TV channels directly from tuner device(s)
+TODO: Placeholder
