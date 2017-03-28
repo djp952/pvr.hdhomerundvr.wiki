@@ -15,4 +15,4 @@ Please note that there are **two** sets of downloads listed below, the first set
 | 17.x "Krypton" | Android ARM64 (Experimental) | 1.0.4 | [zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.4/zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.4.6282.zip) |
 | 17.x "Krypton" | Android x86 (Experimental) | 1.0.4 | [zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.4.6282.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.4/zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.4.6282.zip) |
    
-[__Release History__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Release-History)
+
