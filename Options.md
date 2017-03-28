@@ -40,4 +40,5 @@ Sets the interval at which the Recording Rule Episode (Kodi: Timer) information
 
 ## Advanced
 ### Stream Live TV channels directly from tuner device(s) (Version 1.0.5+)
+_Changing this option requires Kodi to be restarted to take effect_
 TODO: Placeholder
