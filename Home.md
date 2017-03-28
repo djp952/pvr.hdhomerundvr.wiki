@@ -5,8 +5,8 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 
 ### Supported Platforms
 NOTE: Android support currently requires root access to the device. See [Installation for Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation-for-Android-(root))
-* Kodi v16.1 "Jarvis" for Windows, Linux i686, Linux x86_64, Android ARM and Android x86
-* Kodi v17.x "Krypton" for Windows, Windows Store, Linux i686, Linux x86_64, Android ARM, Android ARM64 and Android x86
+* Kodi v16.1 "Jarvis" for Windows, Linux i686, Linux x86_64, Linux ARM, Linux ARM64, Android ARM and Android x86
+* Kodi v17.x "Krypton" for Windows, Windows Store, Linux i686, Linux x86_64, Linux ARM, Linux ARM64, Android ARM, Android ARM64 and Android x86
 
 ### Installation Packages
 &nbsp;&nbsp;&nbsp;&nbsp;[__Downloads__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads)   
