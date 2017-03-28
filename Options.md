@@ -40,5 +40,6 @@ Sets the interval at which the Recording Rule Episode (Kodi: Timer) information
 
 ## Advanced
 ### Stream Live TV channels directly from tuner device(s) (Version 1.0.5+)
-_Changing this option requires Kodi to be restarted to take effect_
-TODO: Placeholder
+_Changing this option requires Kodi to be restarted to take effect_   
+   
+When this option is disabled (default), the PVR Client uses the HDHomeRun RECORD engine in conjunction with an internal stream buffer mechanism for Live TV.  The HDHomeRun RECORD engine performs all tuner selection and pooling operations, and buffers the live stream so that it can be timeshifted (allows for seek in Kodi to work).  When this option is enabled, the PVR Client will select an available HDHomeRun device/tuner on its own and provide a direct stream URL to Kodi, bypassing the HDHomeRun RECORD engine and the internal stream buffer mechanism.  The main disadvantage to enabling this option is the loss of timeshifting (seek) capabilities for Live TV.  This option was added specifically to support the "DSPlayer" Kodi fork on Windows; typically there will be no need to enable this option.
