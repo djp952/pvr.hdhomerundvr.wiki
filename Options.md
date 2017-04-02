@@ -16,6 +16,9 @@ Enabling this option prevents all discovery tasks from executing while the PVR C
 ### Prepend channel numbers to channel names
 Enabling this option will prepend the channel number to the channel name reported in the Kodi Channels list as well as the Electronic Program Guide (EPG). When multiple PVR clients are installed, the Kodi option "Use channel numbers from backend" is disabled and the internal Kodi channel numbers will always be displayed.  This option can be used to enable an easier visual mapping between the internal Kodi channel numbers and the actual channel numbers. 
    
+### Use season/episode number as title for recordings (Version 1.0.6+)
+Enabling this option will replace the series title with the season/episode number for all recordings when this information is available from the backend DVR service.  This may provide a more usable experience as the series title is redundant when recordings are organized into directories based on the series title.  For example, the default (off) setting would indicate a recording such as "My Program / My Program (Best Episode Ever)" whereas enabling this option on would indicate the same recording as "My Program / S04E12 (Best Episode Ever)".  The actual season/episode designation displayed is provided as-is from the backend DVR service, it is not reformatted.
+   
 ### Delete expired date/time recording rules after
 This PVR Client automatically deletes expired date/time only recording rules after the specified interval. If you would prefer to not have this action occur set this option to "Never".
    
