@@ -1,6 +1,4 @@
-**CAUTION:** Android support is currently considered experimental and requires a rooted device/system to apply a workaround.  If you are not comfortable rooting your device/system please do not continue.  I will not be providing instructions on how to root any Android devices, you are on your own there.
-
-I will be looking into what other installation methods are possible that don't require root access to the device.  It may come down to needing to be an official Kodi addon that is compiled with the application, or providing a branch of Kodi that includes this PVR.
+Manual installation of the PVR Client on Android requires root access to the device.  I recommend using the APK version(s) of this PVR Client if possible, they can be side-loaded on any compatible Android device without requiring root access.
 
 # Requirements
 
