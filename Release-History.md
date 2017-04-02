@@ -1,5 +1,14 @@
 ## Release History
 
+**1.0.6 (2017.04.01)**
+* Add "Use season/episode number as title for recordings" option
+* (Android) Initial release of modified Kodi APKs for Android ARM, ARM64 and x86 devices
+         
+[1.0.6 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.6)   
+[1.0.6 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.6)   
+
+## Release History
+
 **1.0.5 (2017.03.27)**
 * Fix problem with legacy devices detected through HTTP discovery adding a phantom channel and skewing the lineups
 * Add "Stream LiveTV channels directly from tuner device(s)" advanced option
