@@ -37,7 +37,7 @@ These are modified versions of the official Kodi APKs for Android.  Any previous
 | 17.1 "Krypton" | Android x86 (APK) | 1.0.6 | [kodi-17.1-zuki.pvr.hdhomerundvr-x86-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/kodi-17.1-zuki.pvr.hdhomerundvr-x86-1.0.6.6300.apk) |
 
 ## Kodi for Android (Manual Installation)
-Manual installation on Android requires root access to the device.  Please see [Manual Installation on Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Manual-Installation-on-Android)
+Manual installation on Android requires root access to the device.  Please see [Installation (Android)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation-(Android))
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
