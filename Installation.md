@@ -1,9 +1,9 @@
-_This is an unofficial Kodi PVR addon that must be installed by downloading the appropriate .zip file and side-loading it into Kodi. Please use caution and do not download or install Kodi addons from untrustworthy sources.  Use your available anti-virus or security software to scan and verify the .zip files when possible._
+_This is an unofficial Kodi PVR addon that must be installed by downloading the appropriate .zip/.apk file and side-loading it on your device. Please use caution and do not download or install Kodi addons from untrustworthy sources.  Use your available anti-virus or security software to scan and verify the .zip files when possible._
 
-**FOR ANDROID INSTALLATION SEE**: [Installation for Android (root)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation-for-Android-(root))   
-(Android builds currently require root access to the device)
+**FOR MANUAL (.ZIP) ANDROID INSTALLATION SEE**: [Manual Installation on Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Manual-Installation-on-Android)   
+(Manual installation on Android requires root access to the device)
 
-## Kodi 16.1 "Jarvis"
+## Kodi 16.1 "Jarvis" (Windows / Linux)
 
 * Start Kodi
 * Navigate to SYSTEM/Settings/Add-ons
@@ -16,7 +16,7 @@ _This is an unofficial Kodi PVR addon that must be installed by downloading th
 * The TV menu option should now be present
 * Installation is complete
 
-## Kodi 17.x "Krypton"
+## Kodi 17.x "Krypton" (Windows / Linux)
 
 * Start Kodi
 * Navigate to Settings/System Settings
