@@ -1,6 +1,10 @@
 _This is an unofficial Kodi PVR addon that must be installed by downloading the appropriate .zip/.apk file and side-loading it on your device. Please use caution and do not download or install Kodi addons from untrustworthy sources.  Use your available anti-virus or security software to scan and verify the .zip/.apk files when possible._
 
-[MANUAL (.ZIP FILE) INSTALLATION ON ANDROID](https://github.com/djp952/pvr.hdhomerundvr/wiki/Manual-Installation-on-Android) (requires root access)   
+[Kodi 16.1 "Jarvis" (Windows/Linux)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation#kodi-161-jarvis-windows--linux)   
+[Kodi 16.1 "Jarvis (Android)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation#kodi-161-jarvis-android)   
+[Kodi 17.x "Krypton" (Windows/Linux)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation#kodi-17x-krypton-windows--linux)   
+[Kodi 17.1 "Krypton" (Android)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation#kodi-171-krypton-android)   
+[Manual (.zip file) Installation on Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Manual-Installation-on-Android)     
 
 ## Kodi 16.1 "Jarvis" (Windows / Linux)
 
