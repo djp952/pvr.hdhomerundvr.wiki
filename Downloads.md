@@ -22,20 +22,22 @@ There are typically **two** sets of downloads listed below for any given platfor
 | :--- | :--- | :--- | :--- |
 | 16.1 "Jarvis" | Linux i686 | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-i686-jarvis-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/zuki.pvr.hdhomerundvr-linux-i686-jarvis-1.0.6.6300.zip) |
 | 16.1 "Jarvis" | Linux x86_64 | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-1.0.6.6300.zip) |
-| 16.1 "Jarvis" | Linux armel | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-armel-jarvis-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/zuki.pvr.hdhomerundvr-linux-armel-jarvis-1.0.6.6300.zip) |
-| 16.1 "Jarvis" | Linux armhf | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-armhf-jarvis-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/zuki.pvr.hdhomerundvr-linux-armhf-jarvis-1.0.6.6300.zip) |
-| 16.1 "Jarvis" | Linux aarch64 | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-aarch64-jarvis-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/zuki.pvr.hdhomerundvr-linux-aarch64-jarvis-1.0.6.6300.zip) |
 | 17.x "Krypton" | Linux i686 | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-i686-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-linux-i686-krypton-1.0.6.6300.zip) |
 | 17.x "Krypton" | Linux x86_64 | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.0.6.6300.zip) |
-| 17.x "Krypton" | Linux armel | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-armel-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-linux-armel-krypton-1.0.6.6300.zip) |
-| 17.x "Krypton" | Linux armhf | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-armhf-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-linux-armhf-krypton-1.0.6.6300.zip) |
-| 17.x "Krypton" | Linux aarch64 | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-aarch64-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-linux-aarch64-krypton-1.0.6.6300.zip) |
 
 ## Kodi for Android (APK)
-NOTE: Any other fork of Kodi, including the official one provided by Team Kodi, must be uninstalled before these modified APKs can be installed
+These are modified versions of the official Kodi APKs for Android.  Any previously installed forks of Kodi, including the official Team Kodi ones, must be uninstalled before the modified APKs can be installed successfully.
 
-## Kodi for Android (Manual)
-Manual installation on Android requires root access to the device.  Please see [Installation for Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation-for-Android-(root))
+| Kodi Version | Platform | Version | Download |
+| :--- | :--- | :--- | :--- |
+| 16.1 "Jarvis" | Android ARM APK | 1.0.6 | [kodi-16.1-zuki.pvr.hdhomerundvr-arm-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/kodi-16.1-zuki.pvr.hdhomerundvr-arm-1.0.6.6300.apk) |
+| 16.1 "Jarvis" | Android x86 APK | 1.0.6 | [kodi-16.1-zuki.pvr.hdhomerundvr-x86-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/kodi-16.1-zuki.pvr.hdhomerundvr-x86-1.0.6.6300.apk) |
+| 17.1 "Krypton" | Android ARM APK | 1.0.6 | [kodi-17.1-zuki.pvr.hdhomerundvr-aarch64-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/kodi-17.1-zuki.pvr.hdhomerundvr-aarch64-1.0.6.6300.apk) |
+| 17.1 "Krypton" | Android ARM64 APK | 1.0.6 | [kodi-17.1-zuki.pvr.hdhomerundvr-arm-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/kodi-17.1-zuki.pvr.hdhomerundvr-arm-1.0.6.6300.apk) |
+| 17.1 "Krypton" | Android x86 APK | 1.0.6 | [kodi-17.1-zuki.pvr.hdhomerundvr-x86-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/kodi-17.1-zuki.pvr.hdhomerundvr-x86-1.0.6.6300.apk) |
+
+## Kodi for Android (Manual Installation)
+Manual installation on Android requires root access to the device.  Please see [Manual Installation on Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Manual-Installation-on-Android)
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
@@ -46,7 +48,7 @@ Manual installation on Android requires root access to the device.  Please see [
 | 17.x "Krypton" | Android x86 | 1.0.6 | [zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.6.6300.zip) |
 
 ## DSPlayer for Windows
-NOTE: Requires option [Stream Live TV channels directly from tuner device(s)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options#stream-live-tv-channels-directly-from-tuner-devices-version-105) to be enabled for proper LiveTV operation
+Requires option [Stream Live TV channels directly from tuner device(s)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options#stream-live-tv-channels-directly-from-tuner-devices-version-105) to be enabled for proper LiveTV operation
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
@@ -68,6 +70,8 @@ NOTE: Requires option [Stream Live TV channels directly from tuner device(s)](ht
 | 16.1 "Jarvis" | Linux armel | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-armel-jarvis-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/zuki.pvr.hdhomerundvr-linux-armel-jarvis-1.0.6.6300.zip) |
 | 16.1 "Jarvis" | Linux armhf | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-armhf-jarvis-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/zuki.pvr.hdhomerundvr-linux-armhf-jarvis-1.0.6.6300.zip) |
 | 16.1 "Jarvis" | Linux aarch64 | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-aarch64-jarvis-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/zuki.pvr.hdhomerundvr-linux-aarch64-jarvis-1.0.6.6300.zip) |
+| 16.1 "Jarvis" | Android ARM (APK) | 1.0.6 | [kodi-16.1-zuki.pvr.hdhomerundvr-arm-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/kodi-16.1-zuki.pvr.hdhomerundvr-arm-1.0.6.6300.apk) |
+| 16.1 "Jarvis" | Android x86 (APK) | 1.0.6 | [kodi-16.1-zuki.pvr.hdhomerundvr-x86-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/kodi-16.1-zuki.pvr.hdhomerundvr-x86-1.0.6.6300.apk) |
 | 16.1 "Jarvis" | Android ARM | 1.0.6 | [zuki.pvr.hdhomerundvr-android-arm-jarvis-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/zuki.pvr.hdhomerundvr-android-arm-jarvis-1.0.6.6300.zip) |
 | 16.1 "Jarvis" | Android x86 | 1.0.6 | [zuki.pvr.hdhomerundvr-android-x86-jarvis-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.0.6/zuki.pvr.hdhomerundvr-android-x86-jarvis-1.0.6.6300.zip) |
 | 17.x "Krypton" | Windows Win32 | 1.0.6 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.0.6.6300.zip) |
@@ -77,6 +81,9 @@ NOTE: Requires option [Stream Live TV channels directly from tuner device(s)](ht
 | 17.x "Krypton" | Linux armel | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-armel-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-linux-armel-krypton-1.0.6.6300.zip) |
 | 17.x "Krypton" | Linux armhf | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-armhf-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-linux-armhf-krypton-1.0.6.6300.zip) |
 | 17.x "Krypton" | Linux aarch64 | 1.0.6 | [zuki.pvr.hdhomerundvr-linux-aarch64-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-linux-aarch64-krypton-1.0.6.6300.zip) |
+| 17.1 "Krypton" | Android ARM (APK) | 1.0.6 | [kodi-17.1-zuki.pvr.hdhomerundvr-aarch64-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/kodi-17.1-zuki.pvr.hdhomerundvr-aarch64-1.0.6.6300.apk) |
+| 17.1 "Krypton" | Android ARM64 (APK) | 1.0.6 | [kodi-17.1-zuki.pvr.hdhomerundvr-arm-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/kodi-17.1-zuki.pvr.hdhomerundvr-arm-1.0.6.6300.apk) |
+| 17.1 "Krypton" | Android x86 (APK) | 1.0.6 | [kodi-17.1-zuki.pvr.hdhomerundvr-x86-1.0.6.6300.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/kodi-17.1-zuki.pvr.hdhomerundvr-x86-1.0.6.6300.apk) |
 | 17.x "Krypton" | Android ARM | 1.0.6 | [zuki.pvr.hdhomerundvr-android-arm-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-android-arm-krypton-1.0.6.6300.zip) |
 | 17.x "Krypton" | Android ARM64 | 1.0.6 | [zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.0.6.6300.zip) |
 | 17.x "Krypton" | Android x86 | 1.0.6 | [zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.6.6300.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.0.6/zuki.pvr.hdhomerundvr-android-x86-krypton-1.0.6.6300.zip) |
