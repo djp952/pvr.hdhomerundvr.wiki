@@ -1,7 +1,7 @@
-_The PVR Client options listed below are accessible via the Kodi add-on management interface:_   
+The PVR Client options listed below are accessible via the Kodi add-on management interface:    
    
-* _Kodi 16.1 "Jarvis": SYSTEM/Settings/Add-ons/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_    
-* _Kodi 17.x "Krypton": Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure_   
+* Kodi 16.1 "Jarvis": SYSTEM/Settings/Add-ons/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure    
+* Kodi 17.x "Krypton": Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure   
 
 ## General
 ### Electronic Program Guide Data (Version 1.0.2+)
