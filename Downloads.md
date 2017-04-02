@@ -1,7 +1,7 @@
 There are typically **two** sets of downloads listed below for any given platform. The first set will be for Kodi 16.1 "Jarvis", the second set will be for Kodi 17.x "Krypton".  Attempting to install the Jarvis version into Krypton, or vice-versa, will cause Kodi to raise an error similar to "the dependency on xbmc.pvr version x.x.x could not be satisfied" when trying to install the add-on.
    
 [Kodi for Windows](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_windows)   
-[Kodi for GNU Linux (Intel)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_gnu_linux_intel)   
+[Kodi for GNU Linux](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi-for-gnu-linux)   
 [Kodi for Android (APK)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi-for-android-apk)   
 [Kodi for Android (Manual)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#kodi_for_android-manual)   
 [DSPlayer for Windows](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads#dsplayer-for-windows)   
