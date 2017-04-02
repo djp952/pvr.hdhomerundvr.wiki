@@ -1,4 +1,4 @@
-Manual installation of the PVR Client on Android requires root access to the device.  I recommend using the APK version(s) of this PVR Client if possible, they can be side-loaded on any compatible Android device without requiring root access.
+Manual installation of the PVR Client on Android requires root access to the device.  I recommend using the modified Kodi APK version(s) of this PVR Client if possible, they can be side-loaded on any compatible Android device without requiring root access.
 
 # Requirements
 
