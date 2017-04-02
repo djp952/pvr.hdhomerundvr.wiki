@@ -1,7 +1,6 @@
-_This is an unofficial Kodi PVR addon that must be installed by downloading the appropriate .zip/.apk file and side-loading it on your device. Please use caution and do not download or install Kodi addons from untrustworthy sources.  Use your available anti-virus or security software to scan and verify the .zip files when possible._
+_This is an unofficial Kodi PVR addon that must be installed by downloading the appropriate .zip/.apk file and side-loading it on your device. Please use caution and do not download or install Kodi addons from untrustworthy sources.  Use your available anti-virus or security software to scan and verify the .zip/.apk files when possible._
 
-**FOR MANUAL (.ZIP) ANDROID INSTALLATION SEE**: [Manual Installation on Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Manual-Installation-on-Android)   
-(Manual installation on Android requires root access to the device)
+[MANUAL (.ZIP FILE) INSTALLATION ON ANDROID](https://github.com/djp952/pvr.hdhomerundvr/wiki/Manual-Installation-on-Android) (requires root access)   
 
 ## Kodi 16.1 "Jarvis" (Windows / Linux)
 
@@ -15,6 +14,12 @@ _This is an unofficial Kodi PVR addon that must be installed by downloading th
 * Navigate Home
 * The TV menu option should now be present
 * Installation is complete
+
+## Kodi 16.1 "Jarvis" (Android)
+
+* Uninstall any existing fork of Kodi, including the official version from Team Kodi
+* [Download](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads) the appropriate APK for your device
+* Side-load the APK into Android using whatever means you see fit
 
 ## Kodi 17.x "Krypton" (Windows / Linux)
 
@@ -30,7 +35,10 @@ _This is an unofficial Kodi PVR addon that must be installed by downloading th
 * The TV menu option should now be active
 * Installation is complete
 
+## Kodi 17.1 "Krypton" (Android)
 
-
+* Uninstall any existing fork of Kodi, including the official version from Team Kodi
+* [Download](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads) the appropriate APK for your device
+* Side-load the APK into Android using whatever means you see fit
 
 
