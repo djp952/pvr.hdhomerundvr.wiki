@@ -24,6 +24,12 @@ _This is an unofficial Kodi PVR addon that must be installed by downloading th
 * Uninstall any existing fork of Kodi, including the official version from Team Kodi
 * [Download](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads) the appropriate APK for your device
 * Side-load the APK into Android using whatever means you see fit
+* Enable the "HDHomeRun DVR PVR Client" add-on (todo: document how)
+* Navigate to SYSTEM/Settings/TV
+* Under "General", ensure that "Enabled" has been ticked on
+* Navigate Home
+* The TV menu option should now be present
+* Installation is complete
 
 ## Kodi 17.x "Krypton" (Windows / Linux)
 
@@ -44,5 +50,5 @@ _This is an unofficial Kodi PVR addon that must be installed by downloading th
 * Uninstall any existing fork of Kodi, including the official version from Team Kodi
 * [Download](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads) the appropriate APK for your device
 * Side-load the APK into Android using whatever means you see fit
-
+* Enable the "HDHomeRun DVR PVR Client" add-on (todo: document how)
 
