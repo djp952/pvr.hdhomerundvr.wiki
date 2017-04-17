@@ -35,7 +35,7 @@ These are expected as this PVR Client does not implement all of the possible tim
 ### PVR Client will not load on Ubuntu 14.04 LTS
 (Workaround Available)
 
-When installing the PVR Client on Kodi for Ubuntu 14.04 LTS (Jarvis or Krypton) the addon will fail to load.  Examination of the Kodi log file will indicate the following error:
+When installing the PVR Client on Kodi for Ubuntu 14.04 LTS (Jarvis or Krypton) the addon will fail to load.  Examination of the Kodi log file will indicate an error similar to the following:
 
 > ERROR: Unable to load ... pvr.hdhomerundvr/zuki.pvr.hdhomerundvr.so, reason: /usr/lib/x86_64-linux-gnu/libstdc++.so.6: version `CXXABI_1.3.8' not found (required by ... pvr.hdhomerundvr/zuki.pvr.hdhomerundvr.so)
 
