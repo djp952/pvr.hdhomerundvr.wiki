@@ -32,3 +32,19 @@ Viewing the Kodi log file will expose CPVRTimerType errors similar to the follow
 
 These are expected as this PVR Client does not implement all of the possible timer types available in Kodi. Specifically this PVR Client does not implement "Manual" (time-based) Kodi timer types, which is the root cause of the error message.  The way the HDHomeRun DVR backend service currently works prevents scheduling a timer based on nothing more than a date and time, which would be required to implement the missing Manual timer types.
 
+### PVR Client will not load on Ubuntu 14.04 LTS
+(Workaround Available)
+
+When installing the PVR Client on Kodi for Ubuntu 14.04 LTS (Jarvis or Krypton) the addon will fail to load.  Examination of the Kodi log file will indicate the following error:
+
+> ERROR: Unable to load ... pvr.hdhomerundvr/zuki.pvr.hdhomerundvr.so, reason: /usr/lib/x86_64-linux-gnu/libstdc++.so.6: version `CXXABI_1.3.8' not found (required by ... pvr.hdhomerundvr/zuki.pvr.hdhomerundvr.so)
+
+Ubuntu 14.04 LTS does not automatically update the GNU C/C++ runtime libraries beyond a revision that is older than required by this PVR Client.  To resolve this issue, you will need to install the updated libraries and restart Kodi (root access required).  Once updated, the addon can be enabled and used normally:
+
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install g++-4.9
+```
+
+
