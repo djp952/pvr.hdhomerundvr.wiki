@@ -10,6 +10,8 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 ### Installation Packages
 &nbsp;&nbsp;&nbsp;&nbsp;[__Downloads__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads)   
 
+&nbsp;&nbsp;&nbsp;&nbsp;[__Release History__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Release-History)
+
 ### Documentation
 &nbsp;&nbsp;&nbsp;&nbsp;[__Features__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Features)
 
