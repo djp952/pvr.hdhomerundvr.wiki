@@ -1,5 +1,11 @@
 ## Release History
 
+**1.0.8 (2017.05.22)**
+* Filter out DRM channels from Channel Groups; resolves PVRTransferChannelGroupMember errors in log
+         
+[1.0.8 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.8)   
+[1.0.8 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.8)   
+
 **1.0.7 (2017.04.02)**
 * Fix problem introduced in v1.0.4 causing all discovery tasks to be cancelled if devices/lineups change or certain settings are changed
          
