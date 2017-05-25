@@ -1,5 +1,10 @@
 ## Release History
 
+**1.0.8a (2017.05.25)**
+* Update Krypton Android APKs to Kodi 17.3 (5/25/2017)
+         
+[1.0.8a for Kodi 17.3 "Krypton" Android platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.8a)   
+
 **1.0.8 (2017.05.22)**
 * Filter out DRM channels from Channel Groups; resolves PVRTransferChannelGroupMember errors in log
          
