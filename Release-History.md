@@ -1,5 +1,20 @@
 ## Release History
 
+**1.0.9 (2017.06.02)**
+* Update SQLite database engine to version 3.19.2
+* Update cURL library to version 7.54.0
+* Perform immediate discovery of all local network resources (devices, lineups, recordings) during addon startup
+* Clear pending scheduled discovery tasks during addon stop and destroy operations
+* Prevent PVR triggers from being signaled by background discovery tasks still running during addon stop and destroy operations
+* Filter out DRM channels from Electronic Program Guide discovery change triggers; resolves CEpgContainer errors in log
+* Fix internal exception handling and return values returned from menu hooks
+* Reduce database contention during operations that transfer data back to Kodi via callback functions
+* Reduce SQLite busy handler wait period from 30 seconds to 5 seconds
+* Add "Reset discovery database" PVR Client Specific setting
+  
+[1.0.9 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.9)   
+[1.0.9 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.9)   
+
 **1.0.8a (2017.05.25)**
 * Update Krypton Android APKs to Kodi 17.3 (5/25/2017)
          
@@ -72,4 +87,3 @@
    
 [1.0.0 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.0)   
 [1.0.0 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.0)   
-
