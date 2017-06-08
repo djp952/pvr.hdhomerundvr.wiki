@@ -1,5 +1,15 @@
 ## Release History
 
+**1.0.10 (2017.06.07)**
+* Reduce number of Kodi callbacks generated during initial discovery tasks
+* Delay initial discovery tasks a configurable number of seconds to work around Kodi deadlock condition
+* Add "Startup discovery task delay (seconds)" advanced option
+* Remove unnecessary 1 second delays when manually triggering discoveries via PVR Client Specific settings
+* Remove unnecessary electronic program guide update when channel lineup changes are detected
+
+[1.0.10 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.10)   
+[1.0.10 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.10)   
+
 **1.0.9 (2017.06.02)**
 * Update SQLite database engine to version 3.19.2
 * Update cURL library to version 7.54.0
