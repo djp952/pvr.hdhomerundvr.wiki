@@ -47,7 +47,7 @@ sudo apt-get install g++-4.9
 
 This is a defect in Kodi "Krypton" versions 17.1-17.3.  A change was submitted to and accepted by Team Kodi to resolve this issue moving forward.  There is no harm in selecting this option when it appears in the "Add Timer" EPG context menu, but it will execute a title search for the selected series as if it was selected from the generic "Add Timer" PVR menu rather than automatically selecting the series from the EPG.  It is recommended that only the "Record Series" and "Record Once" timer types be selected when using the EPG.
 
-### "Add Timer" appears to lock up or crashes Kodi on the first day of a month
+### (Windows) "Add Timer" appears to lock up or crashes Kodi on the first day of a month
 (Won't fix - Kodi defect)
 
-This is a defect in Kodi.  A change was submitted to Team Kodi to resolve this issue moving forward.  When "Add Timer" is executed on the first day of a month, an invalid date calculation takes place that attempts to subtract one from the current day, resulting in a value of zero and ultimately causing Kodi to loop and attempt to add thousands of years to the Timer Settings dialog(s) which is bad.  To work around this issue, wait until the second day of the month to add new Timers.  This defect affects all currently supported versions of Kodi (16.1-17.3).
+This is a defect in Kodi for Windows.  A change was submitted and accepted by Team Kodi to resolve this issue moving forward.  When "Add Timer" is executed on the first day of a month, an invalid date calculation takes place that attempts to subtract one from the current day, resulting in a value of zero and ultimately causing Kodi to loop and attempt to add thousands of years to the Timer Settings dialog(s) which is bad.  To work around this issue, wait until the second day of the month to add new Timers.  This defect affects all currently supported versions of Kodi (16.1-17.3).
