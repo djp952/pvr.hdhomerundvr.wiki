@@ -1,5 +1,18 @@
 ## Release History
 
+**1.1.0 (2017.06.30)**
+* Update SQLite database engine to version 3.19.3
+* Update cURL library to version 7.54.1
+* New Electronic Program Guide (EPG) implementation
+* Fix demuxer format hint for Live TV streams
+* Use GUI dialog boxes to indicate errors that occur when adding timers rather than throwing an exception
+* Add a selection dialog box when adding Record Series Rule timers to allow user to choose from matching titles
+* Apply the "Startup discovery task delay" to the discovery executed on wake from sleep
+* (Linux/Android) Prevent cURL from raising signals on name resolution failures or data transfer time-outs
+
+[1.1.0 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.1.0)   
+[1.1.0 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.1.0)   
+
 **1.0.10 (2017.06.07)**
 * Reduce number of Kodi callbacks generated during initial discovery tasks
 * Delay initial discovery tasks a configurable number of seconds to work around Kodi deadlock condition
