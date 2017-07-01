@@ -42,4 +42,7 @@ sudo apt-get update
 sudo apt-get install g++-4.9
 ```
 
+### "Record Series Rule" appears as an option when selecting "Add Timer" from the EPG
+(Won't fix)
 
+This is a defect in Kodi "Krypton" versions 17.1-17.3.  A change was submitted to and accepted by Team Kodi to resolve this issue moving forward.  There is no harm in selecting this option when it appears in the "Add Timer" EPG context menu, but it will execute a title search for the selected series as if it was selected from the generic "Add Timer" PVR menu rather than automatically selecting the series from the EPG.  It is recommended that only the "Record Series" and "Record Once" timer types be selected when using the EPG.
