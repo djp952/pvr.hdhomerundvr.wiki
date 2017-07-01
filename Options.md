@@ -4,8 +4,6 @@ The PVR Client options listed below are accessible via the Kodi add-on managemen
 * Kodi 17.x "Krypton": Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure   
 
 ## General
-### Electronic Program Guide Data (Version 1.0.2+)
-This option provides a toggle that controls the level of Electronic Program Guide (EPG) data the PVR Client will retrieve.  The default option "Basic (4 Hours)" accesses bulk guide data from the backend service, which provides approximately 4 hours of program information.  The option "Extended (8 Hours)" access the per-channel guide data from the backend service, which provides approximately 8 hours of program information.  Leaving this option at "Basic (4 Hours)" is recommended -- while more data is available with the "Extended (8 Hours)" option it needs to be retrieved with a backend request against every channel individually.  The time required to load the guide data increases exponentially while only acquiring twice as much usable information.
 
 ### Use network broadcast for device discovery (Version 1.0.4+)
 This option provides a toggle that controls how the local network HDHomeRun devices are discovered.  When enabled, the PVR Client will use a UDP broadcast mechanism rather than requesting this information from the my.hdhomerun.com HTTP API.  If the information on the local devices seen at [my.hdhomerun.com](http://my.hdhomerun.com) is incorrect or incomplete, enable this option.
@@ -29,8 +27,8 @@ Sets the interval at which the HDHomeRun devices on the local network are dete
 ### Channel Lineups
 Sets the interval at which the discovered tuner devices are polled to retrieve an updated channel lineup.  If a change is made to the HDHomeRun tuner's lineup it may take up to this long for the PVR Client to reflect that change.
 
-### Electronic Program Guide (EPG)
-Sets the interval at which the Electronic Program Guide data is retrieved from the HDHomeRun DVR backend services.  The DVR service only provides a few hours worth of information for each channel, so it is recommended to leave this interval set relatively low to avoid gaps in the EPG data.
+### Electronic Program Guide (EPG) Metadata
+Sets the interval at which the Electronic Program Guide metadata (channel names, channel logos, etc.) is retrieved from the HDHomeRun DVR backend services.
 
 ### Recordings
 Sets the interval at which the HDHomeRun RECORD engine is polled to retrieve the list of available recordings.
@@ -48,4 +46,4 @@ _Changing this option requires Kodi to be restarted to take effect_
 When this option is disabled (default), the PVR Client uses the HDHomeRun RECORD engine in conjunction with an internal stream buffer mechanism for Live TV.  The HDHomeRun RECORD engine performs all tuner selection and pooling operations, and buffers the live stream so that it can be timeshifted (allows for seek in Kodi to work).  When this option is enabled, the PVR Client will select an available HDHomeRun device/tuner on its own and provide a direct stream URL to Kodi, bypassing the HDHomeRun RECORD engine and the internal stream buffer mechanism.  The main disadvantage to enabling this option is the loss of timeshifting (seek) capabilities for Live TV.  This option was added specifically to support the "DSPlayer" Kodi fork on Windows; typically there will be no need to enable this option.
 
 ### Startup discovery task delay (seconds) (Version 1.0.10+)
-Sets the amount of delay between PVR Client startup and execution of the initial HDHomeRun discovery tasks.  This option was added as a workaround for a deadlock condition in Kodi that can occur if PVR channel information is updated while the Electronic Program Guide is being created.  Slower systems may need to increase this delay if the Kodi User Interface is locking up during startup.  Adding this delay has had other positive effects, especially on slower Windows-based systems, it is recommended not to reduce it below the default value of 3 seconds.
+Sets the amount of delay between PVR Client startup and execution of the initial HDHomeRun discovery tasks.  This option was added as a workaround for a deadlock condition in Kodi that can occur if PVR channel information is updated while the Electronic Program Guide is being created.  Slower systems may need to increase this delay if the Kodi User Interface is locking up during startup.  Adding this delay has had other positive effects, especially on slower Windows-based systems, it is recommended not to reduce it below the default value of 3 seconds.  As of version 1.1.0, this value is also used to delay discovery when Kodi has been waked from a sleep state.
