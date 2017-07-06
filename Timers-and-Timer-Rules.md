@@ -22,8 +22,6 @@ Record Once Rules **cannot be edited or directly deleted**, they can only be vie
 ### Existing Recording Rule Episodes
 This PVR Client exposes the individual episodes associated with a Recording Rule as Kodi Timers.  Individual Timers cannot be edited, but Record Once Episode (Date/Time Only) timers can be deleted -- the associated Record Once Rule will be deleted instead.
 
-In order to provide contextual information about a Timer, such as the Plot/Synopsis, this PVR Client inserts EPG entries for every episode that might be recorded, up to 2 weeks worth.  Kodi does not allow for adding this contextual data to the Timer itself, it reads it from the Electronic Program Guide (EPG).  As a result, you may see data in the EPG that goes much farther into the future, but only for channel(s) that may be used to execute a Timer Rule.
-
 ### New Recording Rules
 Kodi timers have to be converted into HDHomeRun DVR service Recording Rules.  Not all the Kodi timer types can be implemented, specifically there is no concept of a "Manual Timer" in the HDHomeRun DVR service -- all Recording Rules require a series to operate against; you cannot add a Recording Rule based on just a date/time and a channel number.
 
