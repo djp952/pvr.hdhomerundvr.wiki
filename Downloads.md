@@ -52,6 +52,8 @@ Manual installation on Android requires root access to the device.  Please see [
 ## DSPlayer for Windows
 Requires option [Stream Live TV channels directly from tuner device(s)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options#stream-live-tv-channels-directly-from-tuner-devices-version-105) to be enabled for proper LiveTV operation
 
+NOTE: Version 1.1.1 is the last version of the PVR Client that will work properly with DSPlayer.  DSPlayer requires use of a deprecated Kodi feature that will be removed in Kodi 18 "Leia".  To prepare for Kodi 18 "Leia" and keep the basic functionality the same across all platforms, use of this deprecated feature will be removed.
+
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
 | 17.x "Krypton" | Windows Win32 | 1.1.0 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.1.0.6391.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.1.0/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.1.0.6391.zip) |
