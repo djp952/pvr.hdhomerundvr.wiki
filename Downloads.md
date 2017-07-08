@@ -52,7 +52,7 @@ Manual installation on Android requires root access to the device.  Please see [
 ## DSPlayer for Windows
 Requires option [Stream Live TV channels directly from tuner device(s)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options#stream-live-tv-channels-directly-from-tuner-devices-version-105) to be enabled for proper LiveTV operation
 
-NOTE: Version 1.1.1 is the last version of the PVR Client that will work properly with DSPlayer.  DSPlayer requires use of a deprecated Kodi feature that will be removed in Kodi 18 "Leia".  To prepare for Kodi 18 "Leia" and keep the basic functionality the same across all platforms, use of this deprecated feature will be removed.
+NOTE: Version 1.1.1 is the last version of the PVR Client that will work properly with DSPlayer.  DSPlayer requires use of a deprecated Kodi feature that will be removed in Kodi 18 "Leia".  To prepare for Kodi 18 "Leia" and keep the basic functionality the same across all platforms, use of this deprecated feature is being phased out.
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
