@@ -9,6 +9,7 @@ Two custom Kodi Channel Groups are provided by the PVR Client
 * HD Channels - Channels reported as HD by the HDHomeRun tuner devices
 
 ### Electronic Program Guide (EPG)
+_NEEDS UPDATE - OUTDATED INFORMATION_
 The Electronic Program Guide data is retrieved from the HDHomeRun DVR backend service.  While it is advertised that the HDHomeRun DVR service provides subscribers up to 2 weeks of EPG data this PVR Client currently only accesses the bulk channel lineup Guide data (approx. 4 hours of information) or, as of version 1.0.2, optionally accesses the data on a per-channel basis providing slightly more data.  Please see the [Electronic Program Guide Data](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options/#electronic-program-guide-data-version-102) option description.
 
 ### Recordings
