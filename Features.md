@@ -1,3 +1,5 @@
+**THIS PAGE IS OUTDATED AND NEEDS TO BE REFRESHED**
+
 ### Live TV
 Live TV streaming and timeshifting services are provided via the local HDHomeRun RECORD storage engine.  The storage engine manages tuner pooling and selection automatically.  The PVR Client implements a custom live stream implementation that adheres to the HDHomeRun RECORD requirements, enabling support for bi-directional seek timeshifting operations via the standard Kodi FF/RW/Skip controls.  Transcoding of the Live TV stream is not currently supported.
 
@@ -10,7 +12,6 @@ Three custom Kodi Channel Groups are provided by the PVR Client
 * SD Channels - Channels reported as non-HD by the HDHomeRun tuner devices
 
 ### Electronic Program Guide (EPG)
-_NEEDS UPDATE - OUTDATED INFORMATION_
 The Electronic Program Guide data is retrieved from the HDHomeRun DVR backend service.  While it is advertised that the HDHomeRun DVR service provides subscribers up to 2 weeks of EPG data this PVR Client currently only accesses the bulk channel lineup Guide data (approx. 4 hours of information) or, as of version 1.0.2, optionally accesses the data on a per-channel basis providing slightly more data.  Please see the [Electronic Program Guide Data](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options/#electronic-program-guide-data-version-102) option description.
 
 ### Recordings
