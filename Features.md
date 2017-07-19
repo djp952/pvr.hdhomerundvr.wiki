@@ -4,9 +4,10 @@ Live TV streaming and timeshifting services are provided via the local HDHomeRun
 ### Channels and Channel Groups
 The Kodi Channel Lineup is driven by the HDHomeRun tuner device configuration, which can be set by navigating to [my.hdhomerun.com](https://my.hdhomerun.com) and selecting the tuner device(s) listed under "HDHomeRun Hardware". (NOTE: Windows 10 users may have to use Internet Explorer rather than Edge to perform this operation).  Channels disabled (red X) through this interface will not appear in Kodi.
 
-Two custom Kodi Channel Groups are provided by the PVR Client
+Three custom Kodi Channel Groups are provided by the PVR Client
 * Favorite Channels - Channels marked as favorite (starred) in the HDHomeRun tuner device configuration
 * HD Channels - Channels reported as HD by the HDHomeRun tuner devices
+* SD Channels - Channels reported as non-HD by the HDHomeRun tuner devices
 
 ### Electronic Program Guide (EPG)
 _NEEDS UPDATE - OUTDATED INFORMATION_
