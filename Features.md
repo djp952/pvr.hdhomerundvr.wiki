@@ -1,4 +1,4 @@
-**THIS PAGE IS OUTDATED AND NEEDS TO BE REFRESHED**
+**MB - THIS PAGE IS OUTDATED AND NEEDS TO BE REFRESHED**
 
 ### Live TV
 Live TV streaming and timeshifting services are provided via the local HDHomeRun RECORD storage engine.  The storage engine manages tuner pooling and selection automatically.  The PVR Client implements a custom live stream implementation that adheres to the HDHomeRun RECORD requirements, enabling support for bi-directional seek timeshifting operations via the standard Kodi FF/RW/Skip controls.  Transcoding of the Live TV stream is not currently supported.
