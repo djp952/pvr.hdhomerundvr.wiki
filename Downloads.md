@@ -28,7 +28,7 @@ Installation on Ubuntu 14.04 LTS requires additional packages. Please see [PVR C
 | 17.x "Krypton" | Linux x86_64 | 1.2.0 | [zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.2.0.6415.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.0/zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.2.0.6415.zip) |
 
 ## Kodi for Android (APK)
-These are modified versions of the official Kodi APKs for Android.  Any previously installed forks of Kodi, including the official Team Kodi ones, must be uninstalled before the modified APKs can be installed successfully.
+> These are modified versions of the official Kodi APKs for Android.  Any previously installed forks of Kodi, including the official Team Kodi ones, must be uninstalled before the modified APKs can be installed successfully.
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
@@ -39,7 +39,7 @@ These are modified versions of the official Kodi APKs for Android.  Any previous
 | 17.3 "Krypton" | Android x86 (APK) | 1.2.0 | [kodi-17.3-zuki.pvr.hdhomerundvr-x86-1.2.0.6415.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.0/kodi-17.3-zuki.pvr.hdhomerundvr-x86-1.2.0.6415.apk) |
 
 ## Kodi for Android (Manual Installation)
-Manual installation on Android requires root access to the device.  Please see [Manual Installation on Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Manual-Installation-on-Android)
+> Manual installation on Android requires root access to the device.  Please see [Manual Installation on Android](https://github.com/djp952/pvr.hdhomerundvr/wiki/Manual-Installation-on-Android)
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
@@ -50,8 +50,8 @@ Manual installation on Android requires root access to the device.  Please see [
 | 17.x "Krypton" | Android x86 | 1.2.0 | [zuki.pvr.hdhomerundvr-android-x86-krypton-1.2.0.6415.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.0/zuki.pvr.hdhomerundvr-android-x86-krypton-1.2.0.6415.zip) |
 
 ## DSPlayer for Windows
-Version 1.1.1 is the last version of the PVR Client that will work properly with DSPlayer.  DSPlayer requires use of a deprecated Kodi feature that has been removed as of version 1.2.0.   
-Requires option [Stream Live TV channels directly from tuner device(s)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options#stream-live-tv-channels-directly-from-tuner-devices-version-105) to be enabled for proper LiveTV operation
+> Version 1.1.1 is the last version of the PVR Client that will work properly with DSPlayer.  DSPlayer requires use of a deprecated Kodi feature that has been removed as of version 1.2.0.   
+> Requires option [Stream Live TV channels directly from tuner device(s)](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options#stream-live-tv-channels-directly-from-tuner-devices-version-105) to be enabled for proper LiveTV operation
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
@@ -65,7 +65,7 @@ Requires option [Stream Live TV channels directly from tuner device(s)](https://
 | 17.x "Krypton" | Linux armhf | 1.2.0 | [zuki.pvr.hdhomerundvr-linux-armhf-krypton-1.2.0.6415.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.0/zuki.pvr.hdhomerundvr-linux-armhf-krypton-1.2.0.6415.zip) |
    
 ## Raspbian JESSE for Raspberry Pi 2/3
-Requires video memory to be configured to 256MiB for proper operation
+> Requires video memory to be configured to 256MiB for proper operation
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
