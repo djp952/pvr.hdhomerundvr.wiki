@@ -18,7 +18,7 @@ There are typically **two** sets of downloads listed below for any given platfor
 | 17.x "Krypton" | Windows Store | 1.2.0 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.2.0.6415.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.0/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.2.0.6415.zip) |
 
 ## Kodi for GNU Linux
-Installation on Ubuntu 14.04 LTS requires additional packages. Please see [PVR Client will not load on Ubuntu 14.04 LTS](https://github.com/djp952/pvr.hdhomerundvr/wiki/Known-Issues-and-Limitations#pvr-client-will-not-load-on-ubuntu-1404-lts)
+> Installation on Ubuntu 14.04 LTS requires additional packages. Please see [PVR Client will not load on Ubuntu 14.04 LTS](https://github.com/djp952/pvr.hdhomerundvr/wiki/Known-Issues-and-Limitations#pvr-client-will-not-load-on-ubuntu-1404-lts)
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
