@@ -28,7 +28,7 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 &nbsp;&nbsp;&nbsp;&nbsp;[__Recommended Kodi Options__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Recommended-Kodi%C2%A0Options)
 
 ***
-DISCLAIMER: This project is neither affiliated with nor sponsored by [SiliconDust](https://www.silicondust.com/) or [Team Kodi](https://kodi.tv/). If it hurts your dog, starts a ground war, causes a reversal of the Earth's magnetic poles or just plain doesn't work, please don't bother them.
+DISCLAIMER: This project is neither affiliated with nor sponsored by [SiliconDust](https://www.silicondust.com/) or [Team Kodi](https://kodi.tv/).
 
 Copyright (C)2017 Michael G. Brehm    
 Source code licensed under the [MIT LICENSE](https://opensource.org/licenses/MIT) 
