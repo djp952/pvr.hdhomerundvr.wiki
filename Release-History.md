@@ -1,12 +1,25 @@
 ## Release History
 
+**1.2.0 (2017.07.26)**
+* Update libhdhomerun library to version 2017.06.12
+* (Jarvis) Fix disabling of seek for Live TV when "Stream LiveTV channels directly from tuner device(s)" is enabled
+* Remove custom addon callback implementations in favor of the standard ones provided in Kodi source code
+* Update MPEG-TS stream implementation to support Recorded TV as well as tuner-direct Live TV streams
+* Detect and remove MPEG-TS SCTE PIM (0xC0) table when inserted before the PMT (0x02) table in the same PSI packet
+* Add "DVR stream read operation timeout (milliseconds)" advanced option
+* Add "DVR stream read operation minimum size" advanced option
+* Add "DVR stream ring buffer size" advanced option
+
+[1.2.0 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.2.0)   
+[1.2.0 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.2.0)   
+
 **1.1.1 (2017.07.07)**
 * Allow for 30-second and 1-minute local network discovery intervals (devices, lineups, recordings)
 * Adapt to backend recording attribute change; use DisplayGroupTitle instead of Title for recording folder names
 * Detect special recording DisplayGroupTitle attributes 'movie' and 'sport' and convert to 'Movies'/'Sports' folders
 
-[1.1.1 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.1.1)   
-[1.1.1 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.1.1)   
+[1.1.1 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.1.1)   
+[1.1.1 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.1.1)   
 
 **1.1.0 (2017.07.01)**
 * Update SQLite database engine to version 3.19.3
@@ -18,8 +31,8 @@
 * Apply the "Startup discovery task delay" to the discovery executed on wake from sleep
 * (Linux/Android) Prevent cURL from raising signals on name resolution failures or data transfer time-outs
 
-[1.1.0 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.1.0)   
-[1.1.0 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.1.0)   
+[1.1.0 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.1.0)   
+[1.1.0 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.1.0)   
 
 **1.0.10 (2017.06.07)**
 * Reduce number of Kodi callbacks generated during initial discovery tasks
@@ -28,8 +41,8 @@
 * Remove unnecessary 1 second delays when manually triggering discoveries via PVR Client Specific settings
 * Remove unnecessary electronic program guide update when channel lineup changes are detected
 
-[1.0.10 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.10)   
-[1.0.10 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.10)   
+[1.0.10 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.10)   
+[1.0.10 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.10)   
 
 **1.0.9 (2017.06.02)**
 * Update SQLite database engine to version 3.19.2
@@ -43,8 +56,8 @@
 * Reduce SQLite busy handler wait period from 30 seconds to 5 seconds
 * Add "Reset discovery database" PVR Client Specific setting
   
-[1.0.9 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.9)   
-[1.0.9 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.9)   
+[1.0.9 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.9)   
+[1.0.9 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.9)   
 
 **1.0.8a (2017.05.25)**
 * Update Krypton Android APKs to Kodi 17.3 (5/25/2017)
@@ -54,21 +67,21 @@
 **1.0.8 (2017.05.22)**
 * Filter out DRM channels from Channel Groups; resolves PVRTransferChannelGroupMember errors in log
          
-[1.0.8 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.8)   
-[1.0.8 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.8)   
+[1.0.8 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.8)   
+[1.0.8 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.8)   
 
 **1.0.7 (2017.04.02)**
 * Fix problem introduced in v1.0.4 causing all discovery tasks to be cancelled if devices/lineups change or certain settings are changed
          
-[1.0.7 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.7)   
-[1.0.7 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.7)   
+[1.0.7 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.7)   
+[1.0.7 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.7)   
 
 **1.0.6 (2017.04.01)**
 * Add "Use season/episode number as title for recordings" option
 * (Android) Initial release of modified Kodi APKs for Android ARM, ARM64 and x86 devices
          
-[1.0.6 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.6)   
-[1.0.6 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.6)   
+[1.0.6 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.6)   
+[1.0.6 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.6)   
 
 **1.0.5 (2017.03.27)**
 * Fix problem with legacy devices detected through HTTP discovery adding a phantom channel and skewing the lineups
@@ -76,8 +89,8 @@
 * Remove Secure Sockets Layer (SSL) support -- unnecessary and potentially problematic for some Linux builds
 * (Linux) Restrict exported symbols to prevent name collisions with shared libraries
          
-[1.0.5 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.5)   
-[1.0.5 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.5)   
+[1.0.5 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.5)   
+[1.0.5 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.5)   
 
 **1.0.4 (2017.03.14)**
 * Add "Use network broadcast for device discovery" option
@@ -86,16 +99,16 @@
 * Cancel discovery of extended (8 hour) Electronic Program Guide data when Kodi is exiting or the system is entering a sleep state
 * Execute discovery tasks initiated through the PVR Client Specific settings asynchronously
       
-[1.0.4 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.4)   
-[1.0.4 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.4)   
+[1.0.4 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.4)   
+[1.0.4 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.4)   
 
 **1.0.3 (2017.03.05)**
 * Add "SD Channels" channel group
 * Use IPv4 specific backend discovery URLs (ipv4.my.hdhomerun.com)
 * Resolve issue with SQLite database being locked during initialization of a new connection
       
-[1.0.3 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.3)   
-[1.0.3 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.3)   
+[1.0.3 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.3)   
+[1.0.3 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.3)   
 
 **1.0.2 (2017.02.26)**
 * Add option to enable discovery of extended (8 hour) Electronic Program Guide data
@@ -103,18 +116,18 @@
 * (Linux) Switch to statically linked OpenSSL (1.0.2k) and zlib (1.2.8) libraries for better system compatibility
 * (Android) Initial release for Android ARM, ARM64 (Krypton only) and x86 devices. Experimental with known issues.
    
-[1.0.2 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.2)   
-[1.0.2 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.2)   
+[1.0.2 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.2)   
+[1.0.2 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.2)   
 
 **1.0.1 (2017.02.15)**
 * Fix minor problem with one database table not being truncated at startup
 * (Linux) Use older GNU C++ Compiler (g++ 4.9) for better system compatibility
    
-[1.0.1 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.1)   
-[1.0.1 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.1)   
+[1.0.1 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.1)   
+[1.0.1 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.1)   
 
 **1.0.0 (2017.02.10)**
 * Initial Release for Windows, Linux i686 and Linux x86_64
    
-[1.0.0 for Kodi 16.1 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.0)   
-[1.0.0 for Kodi 17.x "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.0)   
+[1.0.0 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.0)   
+[1.0.0 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.0.0)   
