@@ -1,7 +1,10 @@
 The PVR Client options listed below are accessible via the Kodi add-on management interface:    
    
-* Kodi 16.1 "Jarvis": SYSTEM/Settings/Add-ons/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure    
-* Kodi 17.x "Krypton": Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure   
+* Kodi 16 "Jarvis":   
+SYSTEM/Settings/Add-ons/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure   
+
+* Kodi 17 "Krypton" / Kodi 18 "Leia":   
+Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Configure   
 
 ## General
 
@@ -40,12 +43,10 @@ Sets the interval at which the Recording Rule (Kodi: Timer Rule) information is 
 Sets the interval at which the Recording Rule Episode (Kodi: Timer) information is retrieved from the HDHomeRun DVR backend services.  This information is used to create the individual Kodi Timers that reflect what episode(s) of a series may be recorded by the HDHomeRun RECORD engine.  Please see [Timers and Timer Rules](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules) for more information.  It is recommended to set this to the same interval as the Recording Rule discovery.
 
 ## Advanced
-### Stream Live TV channels directly from tuner device(s) (Version 1.0.5+)
-_Changing this option requires Kodi to be restarted to take effect_   
+### Stream Live TV channels directly from tuner device(s) (Version 1.0.5+) 
    
-When this option is disabled (default), the PVR Client uses the HDHomeRun RECORD engine in conjunction with an internal stream buffer mechanism for Live TV.  The HDHomeRun RECORD engine performs all tuner selection and pooling operations, and buffers the live stream so that it can be timeshifted (allows for seek in Kodi to work).  When this option is enabled, the PVR Client will select an available HDHomeRun device/tuner on its own and provide a direct stream URL to Kodi, bypassing the HDHomeRun RECORD engine and the internal stream buffer mechanism.  The main disadvantage to enabling this option is the loss of timeshifting (seek) capabilities for Live TV.  This option was added specifically to support the "DSPlayer" Kodi fork on Windows; typically there will be no need to enable this option.
-
-NOTE: This option, or the behavior of this option, will change in the future as the support for providing a stream URL to Kodi has been deprecated.
+When this option is disabled (default), the PVR Client uses the HDHomeRun RECORD engine for Live TV.  The HDHomeRun RECORD engine performs all tuner selection and pooling operations, and buffers the live stream so that it can be timeshifted. When this option is enabled, the PVR Client will select an available HDHomeRun device/tuner on its own, bypassing the HDHomeRun RECORD engine.  The main disadvantage to enabling this option is the loss of timeshifting (seek) capabilities for Live TV.
+> NOTE: There is a bug in Kodi 17 "Krypton" that prevents the client from disabling the seek buttons when this option is enabled, however attempts to seek will fail.  This bug was resolved for Kodi 18 "Leia"
 
 ### Startup discovery task delay (seconds) (Version 1.0.10+)
 Sets the amount of delay between PVR Client startup and execution of the initial HDHomeRun discovery tasks.  This option was added as a workaround for a deadlock condition in Kodi that can occur if PVR channel information is updated while the Electronic Program Guide is being created.  Slower systems may need to increase this delay if the Kodi User Interface is locking up during startup.  Adding this delay has had other positive effects, especially on slower Windows-based systems, it is recommended not to reduce it below the default value of 3 seconds.  As of version 1.1.0, this value is also used to delay discovery when Kodi has been waked from a sleep state.
