@@ -4,8 +4,8 @@ __zuki.pvr.hdhomerundvr__ is an unofficial Kodi PVR Client add-on that support
 This PVR Client requires an active HDHomeRun RECORD storage device on the local network as well as a valid subscription to the SiliconDust HDHomeRun DVR Service.  Legacy HDHomeRun tuners not supported by the HDHomeRun DVR Service will not be accessible through this PVR Client.  DRM Protected channels are not accessible through this PVR Client and will not appear in the Kodi Channel list or EPG.
 
 ### Supported Platforms
-* Kodi v16 "Jarvis" for Windows, Linux i686, Linux x86_64, Linux ARM, Linux ARM64, Raspbian ARM, Android ARM and Android x86
-* Kodi v17 "Krypton" for Windows, Windows Store, Linux i686, Linux x86_64, Linux ARM, Linux ARM64, Raspbian ARM, Android ARM, Android ARM64 and Android x86
+* Kodi 16 "Jarvis" for Windows, Linux i686, Linux x86_64, Linux ARM, Linux ARM64, Raspbian ARM, Android ARM and Android x86
+* Kodi 17 "Krypton" for Windows, Windows Store, Linux i686, Linux x86_64, Linux ARM, Linux ARM64, Raspbian ARM, Android ARM, Android ARM64 and Android x86
 
 ### Installation Packages
 &nbsp;&nbsp;&nbsp;&nbsp;[__Downloads__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads)   
