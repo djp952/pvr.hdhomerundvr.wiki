@@ -46,7 +46,16 @@ Sets the interval at which the Recording Rule Episode (Kodi: Timer) information
 ### Stream Live TV channels directly from tuner device(s) (Version 1.0.5+) 
    
 When this option is disabled (default), the PVR Client uses the HDHomeRun RECORD engine for Live TV.  The HDHomeRun RECORD engine performs all tuner selection and pooling operations, and buffers the live stream so that it can be timeshifted. When this option is enabled, the PVR Client will select an available HDHomeRun device/tuner on its own, bypassing the HDHomeRun RECORD engine.  The main disadvantage to enabling this option is the loss of timeshifting (seek) capabilities for Live TV.
-> NOTE: There is a bug in Kodi 17 "Krypton" that prevents the client from disabling the seek buttons when this option is enabled, however attempts to seek will fail.  This bug was resolved for Kodi 18 "Leia"
+> NOTE: There is a bug in Kodi 17 "Krypton" that prevents the client from disabling the seek buttons when this option is enabled, however attempts to seek will fail leaving the stream at the current position.  This bug was resolved in Kodi 18 "Leia"
 
 ### Startup discovery task delay (seconds) (Version 1.0.10+)
-Sets the amount of delay between PVR Client startup and execution of the initial HDHomeRun discovery tasks.  This option was added as a workaround for a deadlock condition in Kodi that can occur if PVR channel information is updated while the Electronic Program Guide is being created.  Slower systems may need to increase this delay if the Kodi User Interface is locking up during startup.  Adding this delay has had other positive effects, especially on slower Windows-based systems, it is recommended not to reduce it below the default value of 3 seconds.  As of version 1.1.0, this value is also used to delay discovery when Kodi has been waked from a sleep state.
+Sets the amount of delay between PVR Client startup and execution of the initial HDHomeRun discovery tasks.  This option was added as a workaround for a deadlock condition in Kodi that can occur if PVR channel information is updated while the Electronic Program Guide is being created.  Slower systems may need to increase this delay if the Kodi User Interface is locking up during startup. As of version 1.1.0, this value is also used to delay discovery when Kodi has been waked from a sleep state.
+
+### DVR stream read operation timeout (milliseconds) (Version 1.2.0+)
+Sets the amount of time the client will wait for stream data to be available before reporting to Kodi that there is no data.  Systems on slow or unreliable network connections may benefit from increasing this setting to prevent Kodi from stopping the stream as "stalled", but any failure to read data from the stream will be problematic and at minimum cause buffering in Kodi.  It is recommended to leave this setting at the default 2500ms (2.5 seconds).
+
+### DVR stream read operation minimum size (Version 1.2.0+)
+Sets the minimum amount of data to return from the DVR stream to Kodi. Systems encountering a condition where a Live channel starts up normally but then almost immediately buffers may benefit from increasing this setting.  Increasing this value too high will cause the start of new Live channel streams to be delayed.
+
+### DVR stream ring buffer size (Version 1.2.0+)
+Sets the size of the internal ring buffer used to cache DVR stream data.  The contents of the ring buffer can also be used to execute small seek operations without having to stop and restart the stream if the data has not yet been overwritten.  While it may be tempting to increase this value there is little benefit and the default value of 4 Megabytes should be sufficient for proper operation.
