@@ -1,5 +1,14 @@
 ## Release History
 
+**1.2.1 (2017.08.02)**
+* Add "Disable Channel", "Add to Favorite Channels" and "Remove from Favorite Channels" Client Actions to channel context menus
+* Adapt to new backend discovery URLs (api.hdhomerun.com)
+* Fall back to using a direct tuner stream for Live TV if a storage engine has not been discovered on the network
+* Add "List discovered devices" PVR Client Specific setting
+
+[1.2.1 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.2.1)   
+[1.2.1 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.2.1)   
+
 **1.2.0 (2017.07.26)**
 * Update libhdhomerun library to version 2017.06.12
 * (Jarvis) Fix disabling of seek for Live TV when "Stream LiveTV channels directly from tuner device(s)" is enabled
