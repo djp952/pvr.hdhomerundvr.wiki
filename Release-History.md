@@ -1,5 +1,11 @@
 ## Release History
 
+**1.2.2 (2017.08.02)**
+* Fix EPG update being aborted prematurely when requesting guide data from the past
+
+[1.2.2 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.2.2)   
+[1.2.2 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.2.2)   
+
 **1.2.1 (2017.08.02)**
 * Add "Disable Channel", "Add to Favorite Channels" and "Remove from Favorite Channels" Client Actions to channel context menus
 * Adapt to new backend discovery URLs (api.hdhomerun.com)
