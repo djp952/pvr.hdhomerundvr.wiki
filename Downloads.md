@@ -29,6 +29,7 @@ There are typically **two** sets of downloads listed below for any given platfor
 
 ## Kodi for Android (APK)
 > These are modified versions of the official Kodi APKs for Android.  Any previously installed forks of Kodi, including the official Team Kodi ones, must be uninstalled before the modified APKs can be installed successfully.
+> As of Kodi 17.4, Team Kodi has opted to not provide x86 APKs any longer; the 17.3 APK listed below is expected to be the final APK for that platform.
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
