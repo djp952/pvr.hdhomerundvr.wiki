@@ -34,8 +34,8 @@ There are typically **two** sets of downloads listed below for any given platfor
 | :--- | :--- | :--- | :--- |
 | 16.1 "Jarvis" | Android arm (APK) | 1.2.2 | [kodi-16.1-zuki.pvr.hdhomerundvr-arm-1.2.2.6423.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.2.2/kodi-16.1-zuki.pvr.hdhomerundvr-arm-1.2.2.6423.apk) |
 | 16.1 "Jarvis" | Android x86 (APK) | 1.2.2 | [kodi-16.1-zuki.pvr.hdhomerundvr-x86-1.2.2.6423.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.2.2/kodi-16.1-zuki.pvr.hdhomerundvr-x86-1.2.2.6423.apk) |
-| 17.3 "Krypton" | Android arm (APK) | 1.2.2 | [kodi-17.3-zuki.pvr.hdhomerundvr-arm-1.2.2.6423.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/kodi-17.3-zuki.pvr.hdhomerundvr-arm-1.2.2.6423.apk) |
-| 17.3 "Krypton" | Android aarch64 (APK) | 1.2.2 | [kodi-17.3-zuki.pvr.hdhomerundvr-aarch64-1.2.2.6423.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/kodi-17.3-zuki.pvr.hdhomerundvr-aarch64-1.2.2.6423.apk) |
+| 17.4 "Krypton" | Android arm (APK) | 1.2.2a | [kodi-17.4-zuki.pvr.hdhomerundvr-arm-1.2.2.6454.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2a/kodi-17.4-zuki.pvr.hdhomerundvr-arm-1.2.2.6454.apk) |
+| 17.4 "Krypton" | Android aarch64 (APK) | 1.2.2a | [kodi-17.4-zuki.pvr.hdhomerundvr-aarch64-1.2.2.6454.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2a/kodi-17.4-zuki.pvr.hdhomerundvr-aarch64-1.2.2.6454.apk) |
 | 17.3 "Krypton" | Android x86 (APK) | 1.2.2 | [kodi-17.3-zuki.pvr.hdhomerundvr-x86-1.2.2.6423.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/kodi-17.3-zuki.pvr.hdhomerundvr-x86-1.2.2.6423.apk) |
 
 ## Kodi for Android (Manual Installation)
@@ -93,8 +93,8 @@ There are typically **two** sets of downloads listed below for any given platfor
 | 17.x "Krypton" | Linux armhf | 1.2.2 | [zuki.pvr.hdhomerundvr-linux-armhf-krypton-1.2.2.6423.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/zuki.pvr.hdhomerundvr-linux-armhf-krypton-1.2.2.6423.zip) |
 | 17.x "Krypton" | Linux aarch64 | 1.2.2 | [zuki.pvr.hdhomerundvr-linux-aarch64-krypton-1.2.2.6423.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/zuki.pvr.hdhomerundvr-linux-aarch64-krypton-1.2.2.6423.zip) |
 | 17.x "Krypton" | Raspbian armhf | 1.2.2 | [zuki.pvr.hdhomerundvr-raspbian-armhf-krypton-1.2.2.6423.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/zuki.pvr.hdhomerundvr-raspbian-armhf-krypton-1.2.2.6423.zip) |
-| 17.3 "Krypton" | Android arm (APK) | 1.2.2 | [kodi-17.3-zuki.pvr.hdhomerundvr-arm-1.2.2.6423.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/kodi-17.3-zuki.pvr.hdhomerundvr-arm-1.2.2.6423.apk) |
-| 17.3 "Krypton" | Android aarch64 (APK) | 1.2.2 | [kodi-17.3-zuki.pvr.hdhomerundvr-aarch64-1.2.2.6423.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/kodi-17.3-zuki.pvr.hdhomerundvr-aarch64-1.2.2.6423.apk) |
+| 17.4 "Krypton" | Android arm (APK) | 1.2.2a | [kodi-17.4-zuki.pvr.hdhomerundvr-arm-1.2.2.6454.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2a/kodi-17.4-zuki.pvr.hdhomerundvr-arm-1.2.2.6454.apk) |
+| 17.4 "Krypton" | Android aarch64 (APK) | 1.2.2a | [kodi-17.4-zuki.pvr.hdhomerundvr-aarch64-1.2.2.6454.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2a/kodi-17.4-zuki.pvr.hdhomerundvr-aarch64-1.2.2.6454.apk) |
 | 17.3 "Krypton" | Android x86 (APK) | 1.2.2 | [kodi-17.3-zuki.pvr.hdhomerundvr-x86-1.2.2.6423.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/kodi-17.3-zuki.pvr.hdhomerundvr-x86-1.2.2.6423.apk) |
 | 17.x "Krypton" | Android arm | 1.2.2 | [zuki.pvr.hdhomerundvr-android-arm-krypton-1.2.2.6423.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/zuki.pvr.hdhomerundvr-android-arm-krypton-1.2.2.6423.zip) |
 | 17.x "Krypton" | Android aarch64 | 1.2.2 | [zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.2.2.6423.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/zuki.pvr.hdhomerundvr-android-aarch64-krypton-1.2.2.6423.zip) |
