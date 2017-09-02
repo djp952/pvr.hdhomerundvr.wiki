@@ -28,8 +28,7 @@ There are typically **two** sets of downloads listed below for any given platfor
 | 17.x "Krypton" | Linux x86_64 | 1.2.2 | [zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.2.2.6423.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.2.2/zuki.pvr.hdhomerundvr-linux-x86_64-krypton-1.2.2.6423.zip) |
 
 ## Kodi for Android (APK)
-> These are modified versions of the official Kodi APKs for Android.  Any previously installed forks of Kodi, including the official Team Kodi ones, must be uninstalled before the modified APKs can be installed successfully.
-> As of Kodi 17.4, Team Kodi has opted to not provide x86 APKs any longer; the 17.3 APK listed below is expected to be the final APK for that platform.
+> These are modified versions of the official Kodi APKs for Android.  Any previously installed forks of Kodi, including the official Team Kodi ones, must be uninstalled before the modified APKs can be installed successfully.   
 
 | Kodi Version | Platform | Version | Download |
 | :--- | :--- | :--- | :--- |
