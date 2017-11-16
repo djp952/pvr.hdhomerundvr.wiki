@@ -1,5 +1,14 @@
 ## Release History
 
+**1.2.3 (2017.11.15)**
+* Update SQLite database engine to v3.21.0
+* Update cURL library to version 7.56.1
+* Update libhdhomerun library to version 2017.08.16
+* (Krypton) Update Android APKs to Kodi version 17.6 (11/14/2017)
+
+[1.2.3 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.2.3)   
+[1.2.3 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.2.3)   
+
 **1.2.2 (2017.08.02)**
 * Fix EPG update being aborted prematurely when requesting guide data from the past
 
