@@ -1,5 +1,12 @@
 ## Release History
 
+**1.2.4 (2017.11.22)**
+* Fix bug preventing background discovery task scheduler from stopping properly
+* Remove forced MPEG-TS packet boundary alignment during stream seek and read operations
+
+[1.2.4 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.2.4)   
+[1.2.4 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.2.4)   
+
 **1.2.3 (2017.11.15)**
 * Update SQLite database engine to v3.21.0
 * Update cURL library to version 7.56.1
