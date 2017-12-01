@@ -1,5 +1,12 @@
 ## Release History
 
+**1.2.6 (2017.11.30)**
+* Fix forward seeking problems with Live TV streams
+* Fix playback problems with in-progress Recorded TV streams
+
+[1.2.6 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.2.6)   
+[1.2.6 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.2.6)   
+
 **1.2.5 (2017.11.28)**
 * Add "Use backend genre string(s) in Electronic Program Guide (EPG)" setting
 * Add "Show DRM protected channels in channel lineups" setting
