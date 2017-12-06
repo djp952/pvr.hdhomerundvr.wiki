@@ -1,5 +1,13 @@
 ## Release History
 
+**1.2.7 (2017.12.05)**
+* Improve handling of in-progress Recorded TV streams that have switched from a live to a recorded state
+* Add support for processing Recorded TV Edit Decision Lists (EDL)
+* Add "Trigger recording discovery immediately after playback" setting
+
+[1.2.7 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.2.7)   
+[1.2.7 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.2.7)   
+
 **1.2.6 (2017.11.30)**
 * Fix forward seeking problems with Live TV streams
 * Fix playback problems with in-progress Recorded TV streams
