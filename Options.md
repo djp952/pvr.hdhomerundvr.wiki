@@ -20,6 +20,9 @@ Enabling this option will prepend the channel number to the channel name report
 ### Use season/episode number as title for recordings (Version 1.0.6+)
 Enabling this option will replace the series title with the season/episode number for all recordings when this information is available from the backend DVR service.  This may provide a more usable experience as the series title is redundant when recordings are organized into directories based on the series title.  For example, the default (off) setting would indicate a recording such as "My Program / My Program (Best Episode Ever)" whereas enabling this option on would indicate the same recording as "My Program / S04E12 (Best Episode Ever)".  The actual season/episode designation displayed is provided as-is from the backend DVR service, it is not reformatted.
    
+### Trigger recording discovery immediately after playback (Version 1.2.7+)
+Enabling this option will trigger a refresh of the Recorded TV information as soon as playback of a Live TV channel or recording has ended rather than waiting for the next periodic refresh cycle to occur.
+
 ### Use backend genre string(s) in Electronic Program Guide (EPG) (Version 1.2.5+)
 Enabling this option will disable the built-in EPG genre mapping functionality of the PVR client and instead provide the program genre string(s) directly to Kodi from the HDHomeRun DVR back-end.  Enabling this option will also eliminate the ability for Kodi to color-code the EPG -- all programs will appear in the default generic color.
    
