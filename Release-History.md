@@ -1,5 +1,19 @@
 ## Release History
 
+**1.2.8 (2017.12.29)**
+* Update zlib library to version 1.2.11
+* Update cURL library to version 7.57.0
+* Add "Prepend season/episode number to episode name in EPG" setting
+* Add "Enable verbose data transfer logs" advanced setting
+* (Krypton) Add "Disable reporting of real-time MPEG-TS streams" advanced setting
+* Fix logging of HTTP request errors that occurred during multi-step database queries
+* Fix bug causing "Trigger recording discovery immediately after playback" to be applied to "Use network broadcast for device discovery" until restart
+* Fix bug causing stale Timers to appear in Kodi if a series with a valid recording rule has no episode information on the backend
+* (OSX) Initial release for Apple OSX x86_64
+
+[1.2.8 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.2.8)   
+[1.2.8 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.2.8)   
+
 **1.2.7 (2017.12.05)**
 * Improve handling of in-progress Recorded TV streams that have switched from a live to a recorded state
 * Add support for processing Recorded TV Edit Decision Lists (EDL)
