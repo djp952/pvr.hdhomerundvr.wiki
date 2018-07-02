@@ -1,5 +1,16 @@
 ## Release History
 
+**1.2.9 (2018.07.01)**
+* Correct format of SessionID passed to HDHomeRun RECORD engine for Live TV streams
+* (Windows) Build HTTP-only cURL from source instead of using prebuilt static library
+* (Linux/Android/OSX) Switch to HTTP-only prebuilt libcurl static library
+* Add User-Agent string to all HTTP requests in order to identify the PVR client to the backend services
+* Refresh device authorization code(s) immediately if attempt to access EPG data from backend services fails
+* Temporarily disable all EPG data requests if multiple failures accessing the backend services are detected
+
+[1.2.9 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.2.9)   
+[1.2.9 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.2.9)   
+
 **1.2.8 (2017.12.29)**
 * Update zlib library to version 1.2.11
 * Update cURL library to version 7.57.0
