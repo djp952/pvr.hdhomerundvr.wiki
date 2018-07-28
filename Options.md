@@ -11,8 +11,8 @@ Add-ons/Enter add-on browser/My add-ons/PVR clients/HDHomeRun DVR PVR Client/Con
 ### Use network broadcast for device discovery (Version 1.0.4+)
 This option provides a toggle that controls how the local network HDHomeRun devices are discovered.  When enabled, the PVR Client will use a UDP broadcast mechanism rather than requesting this information from the my.hdhomerun.com HTTP API.  If the information on the local devices seen at [my.hdhomerun.com](http://my.hdhomerun.com) is incorrect or incomplete, enable this option.
 
-### Pause discovery while streaming Live TV channels
-Enabling this option prevents all discovery tasks from executing while the PVR Client is streaming a Live TV channel.  Systems with limited local network bandwidth or processing power constraints may benefit from enabling this option.   
+### Pause discovery tasks while streaming (Version 1.2.10+)
+Enabling this option prevents all discovery tasks from executing while the PVR Client is streaming a Live TV channel or a Recorded TV program.  Systems with limited local network bandwidth or processing power constraints may benefit from enabling this option.   
    
 ### Prepend channel numbers to channel names
 Enabling this option will prepend the channel number to the channel name reported in the Kodi Channels list as well as the Electronic Program Guide (EPG). When multiple PVR clients are installed, the Kodi option "Use channel numbers from backend" is disabled and the internal Kodi channel numbers will always be displayed.  This option can be used to enable an easier visual mapping between the internal Kodi channel numbers and the actual channel numbers. 
