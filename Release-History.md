@@ -1,7 +1,6 @@
-
 ## Release History
 
-**1.3.0 2018.07.28**
+**1.3.0 2018.08.04**
 * Change internal channel identifier encoding to indicate tuner-direct only streams that cannot be accessed via an HDHomeRun RECORD engine
 * Fix bug causing "DVR stream read operation minimum size" to default to 1KiB instead of 4KiB if not explicitly set
 * Fix bug causing tuner-direct streams to improperly be reported to Kodi as zero length and not real-time
