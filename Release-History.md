@@ -1,5 +1,18 @@
- 
+
 ## Release History
+
+**1.3.0 2018.07.28**
+* Change internal channel identifier encoding to indicate tuner-direct only streams that cannot be accessed via an HDHomeRun RECORD engine
+* Fix bug causing "DVR stream read operation minimum size" to default to 1KiB instead of 4KiB if not explicitly set
+* Fix bug causing tuner-direct streams to improperly be reported to Kodi as zero length and not real-time
+* Display notification when a live stream seek operation fails and attempt to recover the stream at the last known position
+* Disable stream packet filtering when misalignment of MPEG-TS packets has been detected
+* Add support for Kodi Timeshifting display indicators when playing Live TV streams using first detected MPEG-TS stream with PCR values
+* (Krypton) Remove "Disable reporting of real-time MPEG-TS streams" advanced setting (performance concern)
+* Trigger a Kodi error notification when a Live TV or Recorded TV stream cannot be created successfully
+
+[1.3.0 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.0)   
+[1.3.0 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.0)   
 
 **1.2.10 2018.07.28**
 * Update SQLite database engine to version 3.24.0
