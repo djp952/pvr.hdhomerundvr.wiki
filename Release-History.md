@@ -1,5 +1,15 @@
 ## Release History
 
+**1.3.2 2018.08.13**
+* Update cURL library to version 7.61.0
+* Fix bug causing HTTP stream to remain in a paused state indefinitely if the ring buffer has been completely filled
+* Remove "DVR stream read operation timeout (milliseconds)" advanced option
+* (Krypton) Fix bug causing potential access violation when system is suspended during an active Live TV or Recorded TV stream
+* Apply workaround for SQLite database engine concern causing some HTTP queries to be executed multiple times
+
+[1.3.2 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.2)   
+[1.3.2 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.2)   
+
 **1.3.1 2018.08.05**
 * Revert new channel identifier encoding in favor of detecting tuner-direct only streams at the time of URL generation
 * Add logging of streaming requests for 'tuner only' channels stating that the RECORD engine, if available, will not be used
