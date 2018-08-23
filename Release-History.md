@@ -1,5 +1,13 @@
 ## Release History
 
+**1.3.3 2018.08.22**
+* Treat discovery errors generated during PVR startup as non-fatal and continue execution of remaining discovery tasks
+* Abort device discovery if no tuner devices were discovered; leave existing device and channel lineup information intact
+* Add "Demo Channels" channel group
+
+[1.3.3 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.3)   
+[1.3.3 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.3)   
+
 **1.3.2 2018.08.13**
 * Update cURL library to version 7.61.0
 * Fix bug causing HTTP stream to remain in a paused state indefinitely if the ring buffer has been completely filled
