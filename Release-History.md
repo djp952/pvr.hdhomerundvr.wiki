@@ -1,5 +1,15 @@
 ## Release History
 
+**1.3.4 2018.09.21**
+* Update SQLite database engine to version 3.25.1
+* Update cURL library to version 7.61.1
+* (Linux/Raspbian/OSX) Fix bug allowing internal debug assertions to be raised erroneously and terminating Kodi
+* Fix bug introduced in v1.2.10 causing default cURL progress meter to be written to stdout
+
+[1.3.4 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.4)   
+[1.3.4 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.4)   
+[1.3.4 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-1.3.4)   
+
 **1.3.3 2018.08.22**
 * Treat discovery errors generated during PVR startup as non-fatal and continue execution of remaining discovery tasks
 * Abort device discovery if no tuner devices were discovered; leave existing device and channel lineup information intact
