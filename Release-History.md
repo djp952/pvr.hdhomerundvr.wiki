@@ -5,6 +5,7 @@
 * Update cURL library to version 7.61.1
 * (Linux/Raspbian/OSX) Fix bug allowing internal debug assertions to be raised erroneously and terminating Kodi
 * Fix bug introduced in v1.2.10 causing default cURL progress meter to be written to stdout
+* (Jarvis)(Android) Target the proper Android API for Jarvis - API 17 (Jelly Bean)
 
 [1.3.4 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.4)   
 [1.3.4 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.4)   
