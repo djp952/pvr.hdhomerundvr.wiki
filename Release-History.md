@@ -1,6 +1,16 @@
 ## Release History
 
-**1.3.4 2018.09.21**
+**1.3.5 (2018.10.13)**
+* Update SQLite database engine to version 3.25.2
+* Automatically delete and recreate the PVR database if any exceptions occur opening it during startup
+* Fix bug causing internal exception when trying to poke the HDHomeRun RECORD engine after deleting a recording rule
+* Change EPG broadcast identifier values to be based on a hash of the channel and program start/end times
+
+[1.3.5 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.5)   
+[1.3.5 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.5)   
+[1.3.5 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-1.3.5)   
+
+**1.3.4 (2018.09.21)**
 * Update SQLite database engine to version 3.25.1
 * Update cURL library to version 7.61.1
 * (Linux/Raspbian/OSX) Fix bug allowing internal debug assertions to be raised erroneously and terminating Kodi
@@ -11,7 +21,7 @@
 [1.3.4 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.4)   
 [1.3.4 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-1.3.4)   
 
-**1.3.3 2018.08.22**
+**1.3.3 (2018.08.22)**
 * Treat discovery errors generated during PVR startup as non-fatal and continue execution of remaining discovery tasks
 * Abort device discovery if no tuner devices were discovered; leave existing device and channel lineup information intact
 * Add "Demo Channels" channel group
@@ -19,7 +29,7 @@
 [1.3.3 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.3)   
 [1.3.3 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.3)   
 
-**1.3.2 2018.08.13**
+**1.3.2 (2018.08.13)**
 * Update cURL library to version 7.61.0
 * Fix bug causing HTTP stream to remain in a paused state indefinitely if the ring buffer has been completely filled
 * Remove "DVR stream read operation timeout (milliseconds)" advanced option
@@ -29,14 +39,14 @@
 [1.3.2 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.2)   
 [1.3.2 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.2)   
 
-**1.3.1 2018.08.05**
+**1.3.1 (2018.08.05)**
 * Revert new channel identifier encoding in favor of detecting tuner-direct only streams at the time of URL generation
 * Add logging of streaming requests for 'tuner only' channels stating that the RECORD engine, if available, will not be used
 
 [1.3.1 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.1)   
 [1.3.1 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.1)   
 
-**1.3.0 2018.08.04**
+**1.3.0 (2018.08.04)**
 * Change internal channel identifier encoding to indicate tuner-direct only streams that cannot be accessed via an HDHomeRun RECORD engine
 * Fix bug causing "DVR stream read operation minimum size" to default to 1KiB instead of 4KiB if not explicitly set
 * Fix bug causing tuner-direct streams to improperly be reported to Kodi as zero length and not real-time
@@ -49,7 +59,7 @@
 [1.3.0 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.0)   
 [1.3.0 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.0)   
 
-**1.2.10 2018.07.28**
+**1.2.10 (2018.07.28)**
 * Update SQLite database engine to version 3.24.0
 * Refactor Live TV / Recorded TV stream implementation to eliminate use of the worker thread
 * Reduce default Live TV / Recorded TV stream ring buffer size to 1MiB
