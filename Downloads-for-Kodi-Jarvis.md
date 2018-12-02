@@ -1,4 +1,4 @@
-[[images/kodi-splash-leia.jpg]]
+[[images/kodi-splash-jarvis.png]]
 
 ## Windows
 | Platform | Version | Download |
