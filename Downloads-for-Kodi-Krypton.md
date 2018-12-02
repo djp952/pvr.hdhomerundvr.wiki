@@ -1,3 +1,5 @@
+[[images/kodi-splash-krypton.png]]
+
 ## Windows
 | Platform | Version | Download |
 | :--- | :--- | :--- |
