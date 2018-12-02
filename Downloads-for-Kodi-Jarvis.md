@@ -1,3 +1,5 @@
+[[images/kodi-splash-leia.jpg]]
+
 ## Windows
 | Platform | Version | Download |
 | :--- | :--- | :--- |
