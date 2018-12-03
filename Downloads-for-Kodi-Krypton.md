@@ -7,7 +7,7 @@
 | [[images/windows.svg]] | Windows Store | 1.3.6 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.3.6/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.3.6.6909.zip) |
 
 ## Android
-> .ZIP-based addon packages are also available (Requires root access to device) <sup>1</sup>   
+> .ZIP-based addon packages are also available <sup>1</sup>   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
