@@ -33,7 +33,9 @@
 | :---: | :---: | :---: | :--- |
 | [[images/macos.svg]] | x86_64 | 1.3.6 | [zuki.pvr.hdhomerundvr-osx-x86_64-jarvis-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.3.6/zuki.pvr.hdhomerundvr-osx-x86_64-jarvis-1.3.6.6909.zip) |
 
-## Raspberry Pi
+## Raspberry Pi 2/3
+> Requires Raspbian Jesse or Higher   
+
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/raspberrypi.svg]] | armhf | 1.3.6 | [zuki.pvr.hdhomerundvr-raspbian-armhf-jarvis-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.3.6/zuki.pvr.hdhomerundvr-raspbian-armhf-jarvis-1.3.6.6909.zip) |
