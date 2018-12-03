@@ -6,7 +6,7 @@
 | [[images/windows.svg]] | Win32 | 1.3.6 | [zuki.pvr.hdhomerundvr-windows-win32-jarvis-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.3.6/zuki.pvr.hdhomerundvr-windows-win32-jarvis-1.3.6.6909.zip) |
 
 ## Android
-> .ZIP-based addon packages are also available (Requires root access to device) <sup>1</sup>   
+> .ZIP-based addon packages are also available <sup>1</sup>   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
