@@ -7,6 +7,8 @@
 | [[images/windows.svg]] | Windows Store | 1.3.6 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.3.6/zuki.pvr.hdhomerundvr-windows-win32-krypton-1.3.6.6909.zip) |
 
 ## Android
+> .ZIP-based addon packages are also available (Requires root access to device) <sup>1</sup>   
+
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/android.svg]] | ARM | 1.3.6 | [kodi-17.6-zuki.pvr.hdhomerundvr-arm-1.3.6.6909.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.3.6/kodi-17.6-zuki.pvr.hdhomerundvr-arm-1.3.6.6909.apk) |
@@ -26,7 +28,15 @@
 | :---: | :---: | :---: | :--- |
 | [[images/macos.svg]] | x86_64 | 1.3.6 | [zuki.pvr.hdhomerundvr-osx-x86_64-krypton-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.3.6/zuki.pvr.hdhomerundvr-osx-x86_64-krypton-1.3.6.6909.zip) |
 
-## Raspberry Pi
+## Raspberry Pi 2/3
+> Raspbian Operating Systems only <sup>2</sup>   
+
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/raspberrypi.svg]] | armhf | 1.3.6 | [zuki.pvr.hdhomerundvr-raspbian-armhf-krypton-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-1.3.6/zuki.pvr.hdhomerundvr-raspbian-armhf-krypton-1.3.6.6909.zip) |
+
+***
+
+> <sup>1</sup> Kodi Jarvis on Android does not support automatic installation of binary addons via .ZIP-based addon package files. If root access to the device is available these packages can be installed manually. See [[Manual Installation on Android|Manual-Installation-On-Android]] for additional details.
+   
+> <sup>2</sup> This package is only valid for Raspbian Operating Systems (Jessie, Stretch, etc.).  For GNU Linux-based Kodi distributions on the Raspberry Pi such as LibreELEC or OSMC use an appropriate GNU Linux ARM package instead.  This will typically be the 'armhf' Architecture variant.
