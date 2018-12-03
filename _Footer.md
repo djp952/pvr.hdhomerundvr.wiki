@@ -1,1 +1,1 @@
-Copyright (C) 2017 Michael G. Brehm
+Copyright (C) 2018 Michael G. Brehm
