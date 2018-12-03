@@ -37,6 +37,6 @@
 
 ***
 
-> <sup>1</sup> Kodi Jarvis on Android does not support automatic installation of binary addons via .ZIP-based addon package files. If root access to the device is available these packages can be installed manually. See [[Manual Installation on Android|Manual-Installation-On-Android]] for additional details.
+> <sup>1</sup> Kodi Krypton on Android does not support automatic installation of binary addons via .ZIP-based addon package files. If root access to the device is available these packages can be installed manually. See [[Manual Installation on Android|Manual-Installation-On-Android]] for additional details.
    
 > <sup>2</sup> This package is only valid for Raspbian Operating Systems (Jessie, Stretch, etc.).  For GNU Linux-based Kodi distributions on the Raspberry Pi such as LibreELEC or OSMC use an appropriate GNU Linux ARM package instead.  This will typically be the 'armhf' Architecture variant.
