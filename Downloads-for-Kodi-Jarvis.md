@@ -1,14 +1,12 @@
 [[images/kodi-splash-jarvis.png]]
 
 ## Windows
-> Requires Windows 7 or Higher   
-
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/windows.svg]] | Win32 | 1.3.6 | [zuki.pvr.hdhomerundvr-windows-win32-jarvis-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.3.6/zuki.pvr.hdhomerundvr-windows-win32-jarvis-1.3.6.6909.zip) |
 
 ## Android
-> Requires Android Jelly Bean MR1 (4.2) or Higher   
+> .ZIP-based addon packages are also available (Requires root access to device) <sup>1</sup>   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
@@ -16,7 +14,7 @@
 | [[images/android.svg]] | x86 | 1.3.6 | [kodi-16.1-zuki.pvr.hdhomerundvr-x86-1.3.6.6909.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.3.6/kodi-16.1-zuki.pvr.hdhomerundvr-x86-1.3.6.6909.apk) |
 
 ## GNU Linux
-> Requires GCC 4.9   
+> Requires GCC 4.9 <sup>2</sup>   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
@@ -27,15 +25,26 @@
 | [[images/linux.svg]] | aarch64 | 1.3.6 | [zuki.pvr.hdhomerundvr-linux-aarch64-jarvis-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.3.6/zuki.pvr.hdhomerundvr-linux-aarch64-jarvis-1.3.6.6909.zip) |
 
 ## macOS
-> Requires OS X El Capitan (10.11) or Higher   
-
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/macos.svg]] | x86_64 | 1.3.6 | [zuki.pvr.hdhomerundvr-osx-x86_64-jarvis-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.3.6/zuki.pvr.hdhomerundvr-osx-x86_64-jarvis-1.3.6.6909.zip) |
 
 ## Raspberry Pi 2/3
-> Requires Raspbian Jesse or Higher   
+> Raspbian Operating Systems only <sup>3</sup>   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/raspberrypi.svg]] | armhf | 1.3.6 | [zuki.pvr.hdhomerundvr-raspbian-armhf-jarvis-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.3.6/zuki.pvr.hdhomerundvr-raspbian-armhf-jarvis-1.3.6.6909.zip) |
+
+***
+
+> <sup>1</sup> Kodi Jarvis on Android does not support automatic installation of binary addons via .ZIP-based addon package files. If root access to the device is available these packages can be installed manually. See [[Manual Installation on Android|Manual-Installation-On-Android]] for additional details.
+   
+> <sup>2</sup> Kodi Jarvis on GNU Linux requires GCC 4.8, this PVR has an additional requirement of GCC 4.9.  On Debian-based distributions like Ubuntu this support can be installed via the Advanced Package Tool (APT).  For example, on Ubuntu 14.04LTS the following commands can be used to install the GCC 4.9 package:   
+> ```
+> sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+> sudo apt-get update
+> sudo apt-get install g++-4.9
+> ```
+
+> <sup>3</sup> This package is only valid for Raspbian Operating Systems (Jessie, Stretch, etc.).  For GNU Linux-based Kodi distributions on the Raspberry Pi such as LibreELEC or OSMC use an appropriate GNU Linux ARM package instead.  This will typically be the 'armhf' Architecture variant.
