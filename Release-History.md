@@ -1,5 +1,12 @@
 ## Release History
 
+**1.3.6 (2018.12.01)**
+* Fix bug in DVR stream packet filter causing an access violation if a PSI packet with a table ID of 0xFF is encountered
+
+[1.3.6 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.6)   
+[1.3.6 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.6)   
+[1.3.6 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-1.3.6)   
+
 **1.3.5 (2018.10.13)**
 * Update SQLite database engine to version 3.25.2
 * Automatically delete and recreate the PVR database if any exceptions occur opening it during startup
