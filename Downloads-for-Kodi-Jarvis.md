@@ -1,7 +1,7 @@
 [[images/kodi-splash-jarvis.png]]
 
 ## Windows
-> Requires Windows 7 or higher   
+> Requires Windows 7 or Higher   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
