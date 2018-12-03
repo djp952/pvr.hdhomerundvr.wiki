@@ -2,7 +2,7 @@
 
 ## Windows
 | Platform | Arch | Version | Download |
-| :--- | :--- | :--- | :--- |
+| :---: | :---: | :---: | :--- |
 | [[images/windows.png]] | Win32 | 1.3.6 | [zuki.pvr.hdhomerundvr-windows-win32-leia-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/zuki.pvr.hdhomerundvr-windows-win32-leia-1.3.6.6909.zip) |
 | [[images/windows.png]] | x64 | 1.3.6 | [zuki.pvr.hdhomerundvr-windows-x64-leia-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/zuki.pvr.hdhomerundvr-windows-x64-leia-1.3.6.6909.zip) |
 
