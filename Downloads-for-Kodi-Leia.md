@@ -6,15 +6,6 @@
 | [[images/windows.svg]] | Win32 | 1.3.6 | [zuki.pvr.hdhomerundvr-windows-win32-leia-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/zuki.pvr.hdhomerundvr-windows-win32-leia-1.3.6.6909.zip) |
 | [[images/windows.svg]] | x64 | 1.3.6 | [zuki.pvr.hdhomerundvr-windows-x64-leia-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/zuki.pvr.hdhomerundvr-windows-x64-leia-1.3.6.6909.zip) |
 
-## Universal Windows Platform
-> .ZIP-based addon packages are also available <sup>1</sup>   
-
-| Platform | Arch | Version | Download |
-| :---: | :---: | :---: | :--- |
-| [[images/xbox.svg]] | Win32 | 1.3.6 | [kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.6.6909.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.6.6909.appx)<br>[kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.6.6909.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.6.6909.cer) |
-| [[images/xbox.svg]] | x64 | 1.3.6 | [kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.6.6909.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.6.6909.appx)<br>[kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.6.6909.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.6.6909.cer) |
-| [[images/xbox.svg]] | ARM | N/A <sup>2</sup> | N/A <sup>2</sup> |
-
 ## Android
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
@@ -42,6 +33,15 @@
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/raspberrypi.svg]] | armhf | 1.3.6 | [zuki.pvr.hdhomerundvr-raspbian-armhf-leia-1.3.6.6909.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/zuki.pvr.hdhomerundvr-raspbian-armhf-leia-1.3.6.6909.zip) |
+
+## Universal Windows Platform
+> .ZIP-based addon packages are also available <sup>1</sup>   
+
+| Platform | Arch | Version | Download |
+| :---: | :---: | :---: | :--- |
+| [[images/xbox.svg]] | Win32 | 1.3.6 | [kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.6.6909.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.6.6909.appx)<br>[kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.6.6909.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.6.6909.cer) |
+| [[images/xbox.svg]] | x64 | 1.3.6 | [kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.6.6909.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.6.6909.appx)<br>[kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.6.6909.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.6/kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.6.6909.cer) |
+| [[images/xbox.svg]] | ARM | N/A <sup>2</sup> | N/A <sup>2</sup> |
 
 ***
 
