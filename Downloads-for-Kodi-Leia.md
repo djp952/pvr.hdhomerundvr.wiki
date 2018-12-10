@@ -28,25 +28,25 @@
 | [[images/macos.svg]] | x86_64 | 1.3.7 | [zuki.pvr.hdhomerundvr-osx-x86_64-leia-1.3.7.6917.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.7/zuki.pvr.hdhomerundvr-osx-x86_64-leia-1.3.7.6917.zip) |
 
 ## Raspberry Pi 2/3
-> Raspbian Operating Systems only <sup>3</sup>   
+> Raspbian Operating Systems only <sup>1</sup>   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/raspberrypi.svg]] | armhf | 1.3.7 | [zuki.pvr.hdhomerundvr-raspbian-armhf-leia-1.3.7.6917.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.7/zuki.pvr.hdhomerundvr-raspbian-armhf-leia-1.3.7.6917.zip) |
 
 ## Universal Windows Platform
-> .ZIP-based addon packages are also available via [Releases page](https://github.com/djp952/pvr.hdhomerundvr/releases) <sup>1</sup>   
+> .ZIP-based addon packages are also available via [Releases page](https://github.com/djp952/pvr.hdhomerundvr/releases) <sup>2</sup>   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/xbox.svg]] | Win32 | 1.3.7 | [kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.7.6917.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.7/kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.7.6917.appx)<br>[kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.7.6917.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.7/kodi-18.0-zuki.pvr.hdhomerundvr-win32-1.3.7.6917.cer) |
 | [[images/xbox.svg]] | x64 | 1.3.7 | [kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.7.6917.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.7/kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.7.6917.appx)<br>[kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.7.6917.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.7/kodi-18.0-zuki.pvr.hdhomerundvr-x64-1.3.7.6917.cer) |
-| [[images/xbox.svg]] | ARM | N/A <sup>2</sup> | N/A <sup>2</sup> |
+| [[images/xbox.svg]] | ARM | N/A <sup>3</sup> | N/A <sup>3</sup> |
 
 ***
 
-> <sup>1</sup> Kodi Leia on Universal Windows Platform does not support installation of binary addons via .ZIP-based addon package files.
+> <sup>1</sup> This package is only valid for Raspbian Operating Systems (Jessie, Stretch, etc.).  For GNU Linux-based Kodi distributions on the Raspberry Pi such as LibreELEC or OSMC use an appropriate GNU Linux ARM package instead.  This will typically be the 'armhf' Architecture variant.
    
-> <sup>2</sup> Kodi Leia on Universal Windows Platform does not yet formally support the ARM architecture.
+> <sup>2</sup> Kodi Leia on Universal Windows Platform does not support installation of binary addons via .ZIP-based addon package files.
    
-> <sup>3</sup> This package is only valid for Raspbian Operating Systems (Jessie, Stretch, etc.).  For GNU Linux-based Kodi distributions on the Raspberry Pi such as LibreELEC or OSMC use an appropriate GNU Linux ARM package instead.  This will typically be the 'armhf' Architecture variant.
+> <sup>3</sup> Kodi Leia on Universal Windows Platform does not yet formally support the ARM architecture.
