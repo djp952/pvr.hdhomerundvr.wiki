@@ -45,7 +45,7 @@
 
 ***
 
-> <sup>1</sup> Kodi Leia on Universal Windows Platform does not support automatic installation of binary addons via .ZIP-based addon package files.
+> <sup>1</sup> Kodi Leia on Universal Windows Platform does not support installation of binary addons via .ZIP-based addon package files.
    
 > <sup>2</sup> Kodi Leia on Universal Windows Platform does not yet formally support the ARM architecture.
    
