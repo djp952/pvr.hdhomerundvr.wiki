@@ -1,1 +1,1 @@
-[[images/kodi-splash-leia.png]]
+[[images/kodi-splash-leia.jpg]]
