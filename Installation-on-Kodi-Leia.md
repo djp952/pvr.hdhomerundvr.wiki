@@ -3,7 +3,7 @@
 ## .ZIP ADDON PACKAGES
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]   
 
-| Navigate to `Settings` | [[images/install-leia/settings.png]] |
+| Navigate to `HOME` and select `Settings` | [[images/install-leia/settings.png]] |
 | :--- | :---: |
 | __Select `System`__ | [[images/install-leia/settings-system.png]] |
 | __Select `Add-ons`__ | [[images/install-leia/settings-system-addons.png]] |
