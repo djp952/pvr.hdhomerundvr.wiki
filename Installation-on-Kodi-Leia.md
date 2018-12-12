@@ -5,7 +5,7 @@
 
 | Navigate to `Settings` | [[images/install-leia/settings.png]] |
 | :--- | :---: |
-| __Select `System Settings`__ | [[images/install-leia/settings-system.png]] |
+| __Select `System`__ | [[images/install-leia/settings-system.png]] |
 | __On the `Settings / System` page select `Add-ons`__ | [[images/install-leia/settings-system-addons.png]] |
 | __Toggle `Unknown sources` to ON__ | [[images/install-leia/settings-system-addons-unknownsources.png]] |
 | __Navigate back to `HOME` and select `Add-ons`__ | [[images/install-leia/addons.png]] |
