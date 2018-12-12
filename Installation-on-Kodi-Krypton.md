@@ -3,7 +3,7 @@
 ## .ZIP ADDON PACKAGES
 [[images/windows-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]   
 
-| Navigate to `Settings` | [[images/install-krypton/settings.png]] |
+| Navigate to `HOME` and select `Settings` | [[images/install-krypton/settings.png]] |
 | :--- | :---: |
 | __Select `System Settings`__ | [[images/install-krypton/settings-system.png]] |
 | __Select `Add-ons`__ | [[images/install-krypton/settings-system-addons.png]] |
