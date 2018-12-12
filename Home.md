@@ -8,7 +8,7 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]] [[images/xbox-small.svg]]   
 
-&nbsp;&nbsp;&nbsp;&nbsp;**[[Installation Instructions|Installation for Kodi Leia]]**   
+&nbsp;&nbsp;&nbsp;&nbsp;**[[Installation Instructions|Installation on Kodi Leia]]**   
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Downloads|Downloads for Kodi Leia]]**   
 
 ## Addon for Kodi 17 "Krypton"
@@ -16,7 +16,7 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**[[Installation Instructions|Installation]]**   
+&nbsp;&nbsp;&nbsp;&nbsp;**[[Installation Instructions|Installation on Kodi Krypton]]**   
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Downloads|Downloads for Kodi Krypton]]**   
 
 ## Addon for Kodi 16 "Jarvis"
@@ -24,7 +24,7 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**[[Installation Instructions|Installation]]**   
+&nbsp;&nbsp;&nbsp;&nbsp;**[[Installation Instructions|Installation on Kodi Jarvis]]**   
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Downloads|Downloads for Kodi Jarvis]]**   
 
 ## Documentation
