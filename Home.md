@@ -3,7 +3,7 @@ __zuki.pvr.hdhomerundvr__ is an unofficial Kodi PVR Client add-on that supports 
 
 This PVR Client requires an active HDHomeRun RECORD storage device on the local network as well as a valid subscription to the SiliconDust HDHomeRun DVR Service for full operation.  Legacy HDHomeRun tuners not supported by the HDHomeRun DVR Service will not be accessible through this PVR Client.  DRM Protected channels are not accessible through this PVR Client and will not appear in the Kodi Channel list or EPG.
 
-## Addon for Kodi 18 "Leia"
+## PVR add-on for Kodi 18 "Leia"
 > Kodi Leia RC1 or higher required, RC2 or higher recommended  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]] [[images/xbox-small.svg]]   
@@ -11,7 +11,7 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Installation Instructions|Installation on Kodi Leia]]**   
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Downloads|Downloads for Kodi Leia]]**   
 
-## Addon for Kodi 17 "Krypton"
+## PVR add-on for Kodi 17 "Krypton"
 > Kodi Krypton 17.0 or higher required, 17.6 recommended  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
@@ -19,7 +19,7 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Installation Instructions|Installation on Kodi Krypton]]**   
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Downloads|Downloads for Kodi Krypton]]**   
 
-## Addon for Kodi 16 "Jarvis"
+## PVR add-on for Kodi 16 "Jarvis"
 > Kodi Jarvis 16.1 required  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
