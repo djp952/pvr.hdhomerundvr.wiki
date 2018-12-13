@@ -1,9 +1,12 @@
-### About
-__zuki.pvr.hdhomerundvr__ is an unofficial Kodi PVR Client add-on that supports the SiliconDust HDHomeRun DVR Service (https://www.silicondust.com/dvr-service).  This PVR Client supports streaming and timeshifting Live TV, Recordings, Electronic Program Guide (EPG), Timers and HDHomeRun Premium TV.
+## zuki.pvr.hdhomerundvr
+__zuki.pvr.hdhomerundvr__ is an unofficial open source Kodi PVR client add-on designed to compliment the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service). This PVR Client supports streaming and timeshifting of Live TV, Recordings Management, Electronic Program Guide (EPG), and Timer Management as well as the new HDHomeRun [Premium TV](https://www.silicondust.com/premium-tv/) service.
 
-This PVR Client requires an active HDHomeRun RECORD storage device on the local network as well as a valid subscription to the SiliconDust HDHomeRun DVR Service for full operation.  Legacy HDHomeRun tuners not supported by the HDHomeRun DVR Service will not be accessible through this PVR Client.  DRM Protected channels are not accessible through this PVR Client and will not appear in the Kodi Channel list or EPG.
+### System Requirements
+To access all of the features provided by this add-on, the user must have both a valid subscription to the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service) as well as an active HDHomeRun RECORD storage device on the local network.  Basic Live TV streaming support from supported HDHomeRun devices is available without meeting these requirements.
 
-## Add-on for Kodi 18 "Leia"
+Legacy HDHomeRun tuners not supported by the HDHomeRun DVR Service will not be accessible via this PVR client, even for the purpose of basic Live TV streaming.  DRM protected (encrypted) Live TV streams cannot be streamed via this PVR client, and will be filtered out of any Channel listings and/or Electronic Program Guide (EPG) listings by default.
+
+## PVR client add-on for Kodi 18 "Leia"
 > Kodi Leia RC1 or higher required, RC2 or higher recommended  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]] [[images/xbox-small.svg]]   
@@ -11,7 +14,7 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Installation Instructions|Installation on Kodi Leia]]**   
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Downloads|Downloads for Kodi Leia]]**   
 
-## Add-on for Kodi 17 "Krypton"
+## PVR client add-on for Kodi 17 "Krypton"
 > Kodi Krypton 17.0 or higher required, 17.6 recommended  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
@@ -19,7 +22,7 @@ This PVR Client requires an active HDHomeRun RECORD storage device on the local 
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Installation Instructions|Installation on Kodi Krypton]]**   
 &nbsp;&nbsp;&nbsp;&nbsp;**[[Downloads|Downloads for Kodi Krypton]]**   
 
-## Add-on for Kodi 16 "Jarvis"
+## PVR client add-on for Kodi 16 "Jarvis"
 > Kodi Jarvis 16.1 required  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
