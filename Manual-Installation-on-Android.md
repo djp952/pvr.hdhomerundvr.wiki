@@ -1,8 +1,10 @@
-Manual installation of the PVR Client on Android requires root access to the device.  I recommend using the modified Kodi APK version(s) of this PVR Client if possible, they can be side-loaded on any compatible Android device without requiring root access.
+**NOTE: These instructions do not apply to Kodi 18 "Leia" Android devices.  Kodi 18 now natively allows for installation of .zip file-based binary add-on packages.**
+
+Manual installation of the PVR Client on Android requires root access to the device.  I recommend using the repackaged Kodi APK version(s) of this PVR Client if possible, they can be side-loaded on any compatible Android device without requiring root access.
 
 # Requirements
 
-* Rooted Android device/system running Kodi 16.1 "Jarvis" or Kodi 17.x "Krypton"
+* Rooted Android device running Kodi 16.1 "Jarvis" or Kodi 17.x "Krypton"
 * Access to the device through the Android Debug Bridge (ADB)
 
 ## Push zip file to the device for installation via Kodi
