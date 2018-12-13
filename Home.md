@@ -1,10 +1,11 @@
 ## zuki.pvr.hdhomerundvr
-__zuki.pvr.hdhomerundvr__ is an unofficial open source Kodi PVR client add-on designed to compliment the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service). This PVR Client supports Live TV streaming and timeshifting, playback and management of Recordings, Electronic Program Guide (EPG) listings, management of Timers, and fully supports the new HDHomeRun [Premium TV](https://www.silicondust.com/premium-tv/) service.
+__zuki.pvr.hdhomerundvr__ is an unofficial open source Kodi PVR client add-on designed to compliment the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service). This PVR Client supports streaming and timeshifting of Live TV, playback and management of Recordings, Electronic Program Guide (EPG) listings, Timer management <sup>1</sup>, and the HDHomeRun [Premium TV](https://www.silicondust.com/premium-tv/) service.   
+> <sup>1</sup> Timer management capabilities vary by Kodi version   
 
 ### System Requirements
 To access all of the features provided by this add-on, the user must have both a valid subscription to the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service) as well as an active HDHomeRun RECORD storage device on the local network.  Basic support for Live TV streaming is available without meeting these requirements.
 
-Legacy HDHomeRun tuners not supported by the HDHomeRun DVR Service will not be accessible via this PVR client, even for the purpose of basic Live TV streaming.  [DRM](https://en.wikipedia.org/wiki/Digital_rights_management) protected Live TV streams cannot be viewed via this PVR client and will be filtered out of any Channel listings and/or Electronic Program Guide (EPG) listings by default.
+Legacy HDHomeRun tuners that do not support the HTTP API will not be accessible via this PVR client, even for the purpose of basic Live TV streaming.  [DRM](https://en.wikipedia.org/wiki/Digital_rights_management) protected Live TV streams cannot be viewed via this PVR client and will be filtered out of any Channel listings and/or Electronic Program Guide (EPG) listings in Kodi by default.
 
 ## PVR client add-on for Kodi 18 "Leia"
 > Kodi Leia RC1 or higher required, RC2 or higher recommended  
