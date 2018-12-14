@@ -1,6 +1,6 @@
 [[images/kodi-splash-leia.jpg]]
 
-## .ZIP ADDON PACKAGES
+## .ZIP ADD-ON PACKAGES
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]   
 
 | Navigate to `HOME` and select `Settings` | [[images/install-leia/settings.png]] |
@@ -14,5 +14,6 @@
 | __Navigate to the location of the `.zip` file and select it__ | [[images/install-leia/zipfile-select.png]] |
 | __Navigate back to `HOME` and verify that `TV` is now accessible__ | [[images/install-leia/tv-enabled.png]] |
 
-## .APPX ADDON PACKAGES
+## .APPX ADD-ON PACKAGES
 [[images/xbox-small.svg]]   
+TBD
