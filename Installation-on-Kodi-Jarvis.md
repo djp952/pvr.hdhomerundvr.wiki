@@ -20,3 +20,5 @@
 | :--- | :---: |
 | __Locate and enable `Allow installation of apps from unknown sources` <sup>\*</sup>__<br><br><sup>\*</sup> Location and description of this setting will vary among android versions | [[images/install-android-jarvis/allow-unknown-sources.png]] |
 | __Download the appropriate APK from the [Downloads for Kodi Jarvis](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads-for-Kodi-Jarvis) page__ | [[images/install-android-jarvis/download-apk.png]] |
+| __Install the downloaded APK__ | [[images/install-android-jarvis/install-apk.png]] |
+| __Launch `Kodi`__ | |
