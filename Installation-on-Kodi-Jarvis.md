@@ -15,3 +15,8 @@
 ## .APK ADD-ON PACKAGES
 [[images/android-small.svg]]   
 > DISCLAIMERS: The provided .APK add-on packages are repackaged versions of the official Kodi APK distributions with this PVR Client pre-installed. While no changes are made to Kodi, the packages are re-signed with a different private key and renamed to indicate that they should be considered as an unofficial fork of Kodi. These APKs are not eligible for updates via the Google Play Store and can only be updated by side-loading a newer version of the APK with the same private key and naming convention. There is no upgrade path from the provided .APK add-on packages to Kodi 18 "Leia".   
+
+| __Uninstall any existing versions of Kodi__ | { pending } |
+| :--- | :---: |
+| __Locate and enable `Allow installation of apps from unknown sources` <sup>\*</sup>__<br><br><sup>\*</sup> Location and description of this setting will vary among android versions | [[images/install-android-jarvis/allow-unknown-sources.png]] |
+| __Download the appropriate APK from the [Downloads for Kodi Jarvis](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads-for-Kodi-Jarvis) page__ | [[images/install-android-jarvis/download-apk.png]] |
