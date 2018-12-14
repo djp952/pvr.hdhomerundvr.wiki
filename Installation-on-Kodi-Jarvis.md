@@ -1,6 +1,6 @@
 [[images/kodi-splash-jarvis.png]]
 
-## .ZIP ADDON PACKAGES
+## .ZIP ADD-ON PACKAGES
 [[images/windows-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]   
 
 | Navigate to `HOME` and select `SYSTEM` / `Settings` | [[images/install-jarvis/system-settings.png]] |
@@ -12,5 +12,6 @@
 | __Toggle `General` / `Enabled` to ON__ | [[images/install-jarvis/tv-enabled.png]] |
 | __Navigate back to `HOME` and verify that `TV` is now accessible__ | [[images/install-jarvis/home-tv.png]] |
 
-## .APK ADDON PACKAGES
+## .APK ADD-ON PACKAGES
 [[images/android-small.svg]]   
+> DISCLAIMERS: The provided .APK add-on packages are repackaged versions of the official Kodi APK distributions with this PVR Client pre-installed. While no changes are made to Kodi, the packages are resigned with a different private key and renamed to indicate that they should be considered as an unofficial fork of Kodi. These APKs are not eligible for updates via the Google Play Store and can only be updated by side-loading a newer version of the APK with the same private key and naming convention. There is no upgrade path from the provided .APK add-on packages to Kodi 18 "Leia".   
