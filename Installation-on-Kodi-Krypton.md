@@ -20,5 +20,5 @@
 
 | __Uninstall any existing versions of Kodi__ | { pending } |
 | :--- | :---: |
-| __Locate and enable `Allow installation from apps from unknown sources` <sup>\*</sup>__<br><br><sup>\*</sup> Location and description of this setting will vary among android versions | [[images/install-android-jarvis/allow-unknown-sources.png]] |
-| __Download the appropriate APK from the [Downloads for Kodi Jarvis](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads-for-Kodi-Jarvis) page__ | [[images/install-android-jarvis/download-apk.png]] |
+| __Locate and enable `Allow installation of apps from unknown sources` <sup>\*</sup>__<br><br><sup>\*</sup> Location and description of this setting will vary among android versions | [[images/install-android-krypton/allow-unknown-sources.png]] |
+| __Download the appropriate APK from the [Downloads for Kodi Krypton](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads-for-Kodi-Krypton) page__ | [[images/install-android-krypton/download-apk.png]] |
