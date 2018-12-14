@@ -22,13 +22,13 @@
 | __Download the appropriate APK from the [Downloads for Kodi Jarvis](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads-for-Kodi-Jarvis) page__ | [[images/install-android-jarvis/download-apk.png]] |
 | __Install the downloaded APK__ | [[images/install-android-jarvis/install-apk.png]] |
 | __Launch `Kodi`__ | [[images/install-android-jarvis/launch-kodi.png]] |
-| __Navigate to `HOME` and select `SYSTEM` / `Settings`__ | [[images/install-android-jarvis/system-settings.png]] |
+| __Select `SYSTEM` / `Settings`__ | [[images/install-android-jarvis/system-settings.png]] |
 | __Select `Add-ons`__ | [[images/install-android-jarvis/settings-addon.png]] |
 | __Select `My add-ons`__ | [[images/install-android-jarvis/addons-myaddons.png]] |
 | __Select `PVR clients`__ | [[images/install-android-jarvis/addons-myaddons-pvr.png]] |
 | __Select `HDHomeRun DVR PVR Client`__ | [[images/install-android-jarvis/myaddons-zuki.png]] |
 | __Select `Enable`__ | [[images/install-android-jarvis/zuki-enable.png]] |
-| __Navigate back (BACKSPACE) to `Change your Settings` and select `TV`__ | |
-| __Toggle `General` / `Enabled` to ON__ | |
-| __Navigate back to `HOME` and verify that `TV` is now accessible__ | |
+| __Navigate back (BACKSPACE) to `Change your Settings` and select `TV`__ | [[images/install-android-jarvis/settings-tv.png]] |
+| __Toggle `General` / `Enabled` to ON__ | [[images/install-android-jarvis/tv-enabled.png]] |
+| __Navigate back to `HOME` and verify that `TV` is now accessible__ | [[images/install-android-jarvis/home-tv.png]] |
 
