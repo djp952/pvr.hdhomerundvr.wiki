@@ -29,4 +29,4 @@
 | __Select `PVR clients`__ | [[images/install-android-krypton/myaddons-pvr.png]] |
 | __Select `HDHomeRun DVR PVR Client`__ | [[images/install-android-krypton/myaddons-zuki.png]] |
 | __Select `Enable`__ | [[images/install-android-krypton/zuki-enable.png]] |
-| Navigate back to `HOME` and verify that `TV` is now accessible | [[images/install-android-krypton/home-tv.png]] |
+| __Navigate back to `HOME` and verify that `TV` is now accessible__ | [[images/install-android-krypton/home-tv.png]] |
