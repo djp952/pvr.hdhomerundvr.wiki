@@ -22,3 +22,11 @@
 | :--- | :---: |
 | __Locate and enable `Allow installation of apps from unknown sources` <sup>\*</sup>__<br><br><sup>\*</sup> Location and description of this setting will vary among android versions | [[images/install-android-krypton/allow-unknown-sources.png]] |
 | __Download the appropriate APK from the [Downloads for Kodi Krypton](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads-for-Kodi-Krypton) page__ | [[images/install-android-krypton/download-apk.png]] |
+| __Install the downloaded APK__ | [[images/install-android-krypton/install-apk.png]] |
+| __Launch `Kodi`__ | [[images/install-android-krypton/launch-kodi.png]] |
+| __Select `Settings`__ | [[images/install-android-krypton/home-settings.png]] |
+| __Select `My add-ons`__ | [[images/install-android-krypton/settings-myaddons.png]] |
+| __Select `PVR clients`__ | [[images/install-android-krypton/myaddons-pvr.png]] |
+| __Select `HDHomeRun DVR PVR Client`__ | [[images/install-android-krypton/myaddons-zuki.png]] |
+| __Select `Enable`__ | [[images/install-android-krypton/zuki-enable.png]] |
+| Navigate back to `HOME` and verify that `TV` is now accessible | [[images/install-android-krypton/home-tv.png]] |
