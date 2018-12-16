@@ -3,7 +3,7 @@
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
-| Use network broadcast for device discovery | Does stuff | __`OFF`__ |
+| Use network broadcast for device discovery | When set to __`ON`__ the PVR will use a UDP broadcast to discover devices on the local network instead of requesting the information from the cloud-based backend | __`OFF`__ |
 | Pause discovery tasks while streaming | Does stuff | __`OFF`__ |
 | Prepend channel numbers to channel names | Does stuff | __`OFF`__ |
 | Use season/episode number as title for recordings | Does stuff | __`OFF`__ |
