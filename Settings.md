@@ -11,7 +11,7 @@
 | Use backend genre string(s) in Electronic Program Guide (EPG) | Does stuff | __`OFF`__ |
 | Prepend season/episode number to episode name in EPG | Does stuff | __`OFF`__ |
 | Show DRM protected channels in channel lineups | Does stuff | __`OFF`__ |
-| Use channel names from tuner device(s) in channel lineups | Does stuff | __`OFF`__ |
+| Use channel names from tuner device(s) in channel lineups | When set to __`ON`__ the channel names reported to Kodi will be the names provided by the HDHomeRun tuner device(s) instead of the backend EPG data | __`OFF`__ |
 | Delete expired date/time recording rules after | Does stuff | __`1 Day`__ |
 
 ## Discovery Intervals
@@ -46,7 +46,7 @@
 | DVR stream read operation minimum size <sup>1</sup> | Does stuff | __`4 KiB`__ |
 | DVR stream read chunk size <sup>2</sup> | Does stuff | __`4 KiB`__ |
 | DVR stream ring buffer size | Does stuff | __`1 MiB`__ |
-| Disable discovery of HDHomeRun RECORD devices | Does stuff | __`OFF`__ |
+| Disable discovery of HDHomeRun RECORD devices | When set to __`ON`__ any HDHomeRun RECORD devices detected on the local network will not be used by the PVR | __`OFF`__ |
    
 > <sup>1</sup> Applicable to Kodi 16 "Jarvis" and Kodi 17 "Krypton" only   
    
