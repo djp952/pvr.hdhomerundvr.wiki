@@ -4,7 +4,7 @@
 | Setting | Description | Default |
 | :-- | :-- | :--: |
 | Use network broadcast for device discovery | When set to __`ON`__ the PVR will use a UDP broadcast to discover devices on the local network instead of requesting the information from the cloud-based backend | __`OFF`__ |
-| Pause discovery tasks while streaming | Does stuff | __`OFF`__ |
+| Pause discovery tasks while streaming | When set to __`ON`__ the PVR will disable all discovery tasks when a Live TV or Recorded TV stream is in progress | __`OFF`__ |
 | Prepend channel numbers to channel names | Does stuff | __`OFF`__ |
 | Use season/episode number as title for recordings | Does stuff | __`OFF`__ |
 | Trigger recording discovery immediately after playback | When set to __`ON`__ a Recording discovery will be initiated after any Live TV or Recorded TV stream has ended | __`OFF`__ |
@@ -19,7 +19,7 @@
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
-| Devices | Does stuff | __`5 Minutes`__ |
+| Devices | Specifies the interval between re-discovery of HDHomeRun tuner and HDHomeRun RECORD devices on the local network | __`5 Minutes`__ |
 | Channel Lineups | Does stuff | __`10 Minutes`__ |
 | Electronic Program Guide (EPG) Metadata | Does stuff | __`1 Hour`__ |
 | Recordings | Does stuff | __`10 Minutes`__ |
