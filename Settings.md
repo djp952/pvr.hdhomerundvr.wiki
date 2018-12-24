@@ -43,6 +43,11 @@
 | :-- | :-- | :--: |
 | Stream Live TV channels directly from tuner device(s) | Does stuff | __`OFF`__ |
 | Startup discovery task delay (seconds) | Does stuff | __`3`__ |
-| DVR stream read chunk size | Does stuff | __`4 KiB`__ |
+| DVR stream read operation minimum size <sup>1</sup> | Does stuff | __`4 KiB`__ |
+| DVR stream read chunk size <sup>2</sup> | Does stuff | __`4 KiB`__ |
 | DVR stream ring buffer size | Does stuff | __`1 MiB`__ |
 | Disable discovery of HDHomeRun RECORD devices | Does stuff | __`OFF`__ |
+   
+> <sup>1</sup> Applicable to Kodi 16 "Jarvis" and Kodi 17 "Krypton" only   
+   
+> <sup>2</sup> Applicable to Kodi 18 "Leia" only   
