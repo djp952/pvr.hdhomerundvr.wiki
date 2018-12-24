@@ -7,7 +7,7 @@
 | Pause discovery tasks while streaming | Does stuff | __`OFF`__ |
 | Prepend channel numbers to channel names | Does stuff | __`OFF`__ |
 | Use season/episode number as title for recordings | Does stuff | __`OFF`__ |
-| Trigger recording discovery immediately after playback | When set to __`ON`__ a Recording discovery will be initiated after any Live TV or Recorded TV stream has been closed | __`OFF`__ |
+| Trigger recording discovery immediately after playback | When set to __`ON`__ a Recording discovery will be initiated after any Live TV or Recorded TV stream has ended | __`OFF`__ |
 | Use backend genre string(s) in Electronic Program Guide (EPG) | Does stuff | __`OFF`__ |
 | Prepend season/episode number to episode name in EPG | Does stuff | __`OFF`__ |
 | Show DRM protected channels in channel lineups | When set to __`ON`__ channels marked as DRM-protected by the HDHomeRun tuner device(s) will still be listed in the Kodi channel lineups | __`OFF`__ |
