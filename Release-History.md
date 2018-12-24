@@ -1,5 +1,14 @@
 ## Release History
 
+**v1.3.8 (2018.12.23)**
+* Add "Disable discovery of HDHomeRun RECORD devices" advanced setting
+* Add "Use channel names from tuner device(s) in channel lineups" setting
+* (Leia)(Windows/UWP) Update Windows SDK and Platform Toolset versions
+     
+[1.3.8 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.8)   
+[1.3.8 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.8)   
+[1.3.8 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-1.3.8)   
+   
 **v1.3.7 (2018.12.09)**
 * Update SQLite database engine to version 3.26.0
 * Update cURL library to version 7.62.0
