@@ -11,14 +11,38 @@
 | Use backend genre string(s) in Electronic Program Guide (EPG) | Does stuff | __`OFF`__ |
 | Prepend season/episode number to episode name in EPG | Does stuff | __`OFF`__ |
 | Show DRM protected channels in channel lineups | Does stuff | __`OFF`__ |
+| Use channel names from tuner device(s) in channel lineups | Does stuff | __`OFF`__ |
 | Delete expired date/time recording rules after | Does stuff | __`1 Day`__ |
 
 ## Discovery Intervals
 > Specifies the amount of time between refreshes of the PVR data   
-
+   
+| Setting | Description | Default |
+| :-- | :-- | :--: |
+| Devices | Does stuff | __`5 Minutes`__ |
+| Channel Lineups | Does stuff | __`10 Minutes`__ |
+| Electronic Program Guide (EPG) Metadata | Does stuff | __`1 Hour`__ |
+| Recordings | Does stuff | __`10 Minutes`__ |
+| Recording Rules | Does stuff | __`2 Hours`__ |
+| Recording Rule Episodes | Does stuff | __`2 Hours`__ |
+   
 ## EDL
 > Configures Edit Decision List support   
-
+   
+| Setting | Description | Default |
+| :-- | :-- | :--: |
+| Enable Edit Decision List (EDL) support for Recorded TV | Does stuff | __`OFF`__ |
+| EDL file path | Does stuff | __`NOT SET`__ |
+| Start time padding (milliseconds) | Does stuff | __`0`__ |
+| End time padding (milliseconds) | Does stuff | __`0`__ |
+   
 ## Advanced
 > Configures advanced PVR settings   
-
+   
+| Setting | Description | Default |
+| :-- | :-- | :--: |
+| Stream Live TV channels directly from tuner device(s) | Does stuff | __`OFF`__ |
+| Startup discovery task delay (seconds) | Does stuff | __`3`__ |
+| DVR stream read chunk size | Does stuff | __`4 KiB`__ |
+| DVR stream ring buffer size | Does stuff | __`1 MiB`__ |
+| Disable discovery of HDHomeRun RECORD devices | Does stuff | __`OFF`__ |
