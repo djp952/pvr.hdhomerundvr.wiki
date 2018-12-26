@@ -8,11 +8,11 @@
 | Prepend channel numbers to channel names | When set to __`ON`__ the channel number will be prepended to the channel name when reported to Kodi. For example channel 511 `WBALDT` would become `511 WBALDT` | __`OFF`__ |
 | Use season/episode number as title for recordings | When set to __`ON`__ the title for recordings will be replaced with the season and episode number when available. For example `The Blacklist (Zarak Mosadek)` would become `S05E18 (Zarak Mosadek)` | __`OFF`__ |
 | Trigger recording discovery immediately after playback | When set to __`ON`__ a Recording discovery will be initiated after any Live TV or Recorded TV stream has ended | __`OFF`__ |
-| Use backend genre string(s) in Electronic Program Guide (EPG) | Does stuff | __`OFF`__ |
-| Prepend season/episode number to episode name in EPG | Does stuff | __`OFF`__ |
+| Use backend genre string(s) in Electronic Program Guide (EPG) | When set to __`ON`__ the EPG genre string(s) will be set to the string(s) provided by the backend instead of attempting to map them into Kodi-specific genres. Enabling this option will also disable Kodi's ability to color-code the EPG listings | __`OFF`__ |
+| Prepend season/episode number to episode name in EPG | When set to __`ON`__ the season and episode number of the program will be prepended to the episode name in the EPG. For example `Vampirina - The Plant Predicament; Mummy Mayhem` would become `Vampirina - S01E04 The Plant Predicament; Mummy Mayhem` | __`OFF`__ |
 | Show DRM protected channels in channel lineups | When set to __`ON`__ channels marked as DRM-protected by the HDHomeRun tuner device(s) will still be listed in the Kodi channel lineups | __`OFF`__ |
 | Use channel names from tuner device(s) in channel lineups | When set to __`ON`__ the channel names reported to Kodi will be the names provided by the HDHomeRun tuner device(s) instead of the backend EPG data | __`OFF`__ |
-| Delete expired date/time recording rules after | Does stuff | __`1 Day`__ |
+| Delete expired date/time recording rules after | Specifies the age at which an expired date/time recording rule (timer rule) will be automatically deleted. Set to __`Never`__ to disable this functionality | __`1 Day`__ |
 
 ## Discovery Intervals
 > Specifies the amount of time between refreshes of the PVR data   
