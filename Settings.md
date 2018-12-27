@@ -52,4 +52,4 @@
    
 > <sup>2</sup> Applicable to Kodi 18 "Leia" only   
    
-> <sup>3</sup> There is a limitation in Kodi 17 "Krypton" that prevents the client from disabling the seek buttons when this option is enabled, however attempts to seek will fail leaving the stream at the current position.  This limitation does not apply to Kodi 16 "Jarvis" or Kodi 18 "Leia"
+> <sup>3</sup> There is a limitation in Kodi 17 "Krypton" only that prevents disabling the seek buttons when this option is enabled, however attempts to seek will fail leaving the stream at the current position
