@@ -23,8 +23,8 @@
 | Channel Lineups | Specifies the interval between re-discovery of available channel lineups from previously discovered HDHomeRun tuner device(s) | __`10 Minutes`__ |
 | Electronic Program Guide (EPG) Metadata | Specifies the interval between re-discovery of the EPG metadata (channel identifiers, names, logo images) from the HDHomeRun backend services | __`1 Hour`__ |
 | Recordings | Specifies the interval between re-discovery of available recordings from previously discovered HDHomeRun RECORD device(s)  | __`10 Minutes`__ |
-| Recording Rules | Specifies the interval between re-discovery of available recording rules (exposed in Kodi as Timer Rules) from the HDHomeRun backend services | __`2 Hours`__ |
-| Recording Rule Episodes | Specifies the interval between re-discovery of available recording rule episodes (exposed in Kodi as Timers) from the HDHomeRun backend services | __`2 Hours`__ |
+| Recording Rules | Specifies the interval between re-discovery of available recording rules (Kodi Timer Rules) from the HDHomeRun backend services | __`2 Hours`__ |
+| Recording Rule Episodes | Specifies the interval between re-discovery of available recording rule episodes (Kodi Timers) from the HDHomeRun backend services | __`2 Hours`__ |
    
 ## EDL
 > Configures Edit Decision List support   
@@ -41,13 +41,15 @@
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
-| Stream Live TV channels directly from tuner device(s) | Does stuff | __`OFF`__ |
-| Startup discovery task delay (seconds) | Does stuff | __`3`__ |
-| DVR stream read operation minimum size <sup>1</sup> | Does stuff | __`4 KiB`__ |
-| DVR stream read chunk size <sup>2</sup> | Does stuff | __`4 KiB`__ |
-| DVR stream ring buffer size | Does stuff | __`1 MiB`__ |
+| Stream Live TV channels directly from tuner device(s) | When set to __`ON`__ Live TV channels will be streamed directly from an available HDHomeRun tuner device instead of the HDHomeRun RECORD device. Enabling this option will also disable Kodi's ability to perform seek operations <sup>3</sup> | __`OFF`__ |
+| Startup discovery task delay (seconds) | Specifies the amount of delay inserted between PVR startup and execution of the initial discovery tasks | __`3`__ |
+| DVR stream read operation minimum size <sup>1</sup> | Specifies the minimum amount of data to return to Kodi as a single chunk of Live TV or Recorded TV stream data | __`4 KiB`__ |
+| DVR stream read chunk size <sup>2</sup> | Specifies the amount of data Kodi will request as a single chunk of Live TV or Recorded TV streams | __`4 KiB`__ |
+| DVR stream ring buffer size | Specifies the size of the internal ring buffer used to cache Live TV and Recorded TV stream data | __`1 MiB`__ |
 | Disable discovery of HDHomeRun RECORD devices | When set to __`ON`__ any HDHomeRun RECORD devices detected on the local network will not be used by the PVR | __`OFF`__ |
    
 > <sup>1</sup> Applicable to Kodi 16 "Jarvis" and Kodi 17 "Krypton" only   
    
 > <sup>2</sup> Applicable to Kodi 18 "Leia" only   
+   
+> <sup>3</sup> There is a limitation in Kodi 17 "Krypton" that prevents the client from disabling the seek buttons when this option is enabled, however attempts to seek will fail leaving the stream at the current position.  This limitation does not apply to Kodi 16 "Jarvis" or Kodi 18 "Leia"
