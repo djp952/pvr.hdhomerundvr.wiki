@@ -4,7 +4,7 @@
 | Setting | Description | Default |
 | :-- | :-- | :--: |
 | Use network broadcast for device discovery | When set to __`ON`__ the PVR will use a UDP broadcast to discover devices on the local network instead of requesting the information from the cloud-based backend. | __`OFF`__ |
-| Pause discovery tasks while streaming | When set to __`ON`__ the PVR will disable all discovery tasks when a Live TV or Recorded TV stream is in progress. | __`OFF`__ |
+| Pause discovery tasks while streaming | When set to __`ON`__ the PVR will disable all discovery tasks while a Live TV or Recorded TV stream is in progress. | __`OFF`__ |
 | Prepend channel numbers to channel names | When set to __`ON`__ the channel number will be prepended to the channel name when reported to Kodi. For example channel 511 `WBALDT` would become `511 WBALDT`. | __`OFF`__ |
 | Use season/episode number as title for recordings | When set to __`ON`__ the title for recordings will be replaced with the season and episode number when available. For example `The Blacklist (Zarak Mosadek)` would become `S05E18 (Zarak Mosadek)`. | __`OFF`__ |
 | Trigger recording discovery immediately after playback | When set to __`ON`__ a Recording discovery will be initiated immediately after any Live TV or Recorded TV stream has ended. | __`OFF`__ |
@@ -19,12 +19,12 @@
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
-| Devices | Specifies the interval between re-discovery of HDHomeRun tuner and HDHomeRun RECORD devices on the local network | __`5 Minutes`__ |
-| Channel Lineups | Does stuff | __`10 Minutes`__ |
-| Electronic Program Guide (EPG) Metadata | Does stuff | __`1 Hour`__ |
-| Recordings | Does stuff | __`10 Minutes`__ |
-| Recording Rules | Does stuff | __`2 Hours`__ |
-| Recording Rule Episodes | Does stuff | __`2 Hours`__ |
+| Devices | Specifies the interval between re-discovery of the HDHomeRun tuner and HDHomeRun RECORD device(s) on the local network | __`5 Minutes`__ |
+| Channel Lineups | Specifies the interval between re-discovery of available channel lineups from previously discovered HDHomeRun tuner device(s) | __`10 Minutes`__ |
+| Electronic Program Guide (EPG) Metadata | Specifies the interval between re-discovery of the EPG metadata (channel identifiers, names, logo images) from the HDHomeRun backend services | __`1 Hour`__ |
+| Recordings | Specifies the interval between re-discovery of available recordings from previously discovered HDHomeRun RECORD device(s)  | __`10 Minutes`__ |
+| Recording Rules | Specifies the interval between re-discovery of available recording rules (exposed in Kodi as Timer Rules) from the HDHomeRun backend services | __`2 Hours`__ |
+| Recording Rule Episodes | Specifies the interval between re-discovery of available recording rule episodes (exposed in Kodi as Timers) from the HDHomeRun backend services | __`2 Hours`__ |
    
 ## EDL
 > Configures Edit Decision List support   
