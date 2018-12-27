@@ -9,11 +9,13 @@
 | Use season/episode number as title for recordings | When set to __`ON`__ the title for recordings will be replaced with the season and episode number when available. For example `The Blacklist (Zarak Mosadek)` would become `S05E18 (Zarak Mosadek)`. | __`OFF`__ |
 | Trigger recording discovery immediately after playback | When set to __`ON`__ a Recording discovery will be initiated immediately after any Live TV or Recorded TV stream has ended. | __`OFF`__ |
 | Use backend genre string(s) in Electronic Program Guide (EPG) | When set to __`ON`__ the EPG genre string(s) will be set to the string(s) provided by the backend instead of attempting to map them into Kodi-specific genres. Enabling this option will also disable Kodi's ability to color-code the EPG listings. | __`OFF`__ |
-| Prepend season/episode number to episode name in EPG | When set to __`ON`__ the season and episode number of the program will be prepended to the episode name in the EPG. For example `Vampirina - The Plant Predicament; Mummy Mayhem` would become `Vampirina - S01E04 The Plant Predicament; Mummy Mayhem`. | __`OFF`__ |
+| Prepend season/episode number to episode name in EPG <sup>1</sup> | When set to __`ON`__ the season and episode number of the program will be prepended to the episode name in the EPG. For example `Vampirina - The Plant Predicament; Mummy Mayhem` would become `Vampirina - S01E04 The Plant Predicament; Mummy Mayhem`. | __`OFF`__ |
 | Show DRM protected channels in channel lineups | When set to __`ON`__ channels marked as DRM-protected by the HDHomeRun tuner device(s) will still be listed in the Kodi channel lineups. | __`OFF`__ |
 | Use channel names from tuner device(s) in channel lineups | When set to __`ON`__ the channel names reported to Kodi will be the names provided by the HDHomeRun tuner device(s) instead of the backend EPG data. | __`OFF`__ |
 | Delete expired date/time recording rules after | Specifies the age at which an expired date/time recording rule (timer rule) will be automatically deleted. Set to __`Never`__ to disable this functionality. | __`1 Day`__ |
-
+   
+> <sup>1</sup> Applicable to Kodi 16 "Jarvis" and Kodi 17 "Krypton" only   
+   
 ## Discovery Intervals
 > Specifies the amount of time between refreshes of the PVR data   
    
@@ -41,17 +43,17 @@
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
-| Stream Live TV channels directly from tuner device(s) | When set to __`ON`__ Live TV channels will be streamed directly from an available HDHomeRun tuner device instead of the HDHomeRun RECORD device. Enabling this option will also disable Kodi's ability to perform seek operations. <sup>3</sup> <sup>4</sup> | __`OFF`__ |
+| Stream Live TV channels directly from tuner device(s) | When set to __`ON`__ Live TV channels will be streamed directly from an available HDHomeRun tuner device instead of the HDHomeRun RECORD device. Enabling this option will also disable Kodi's ability to perform seek operations. <sup>1</sup> <sup>2</sup> | __`OFF`__ |
 | Startup discovery task delay (seconds) | Specifies the amount of delay inserted between PVR startup and execution of the initial discovery tasks. | __`3`__ |
-| DVR stream read operation minimum size <sup>1</sup> | Specifies the minimum amount of data to return to Kodi as a single chunk of Live TV or Recorded TV stream data. | __`4 KiB`__ |
-| DVR stream read chunk size <sup>2</sup> | Specifies the amount of data Kodi will request as a single chunk of Live TV or Recorded TV streams. | __`4 KiB`__ |
+| DVR stream read operation minimum size <sup>3</sup> | Specifies the minimum amount of data to return to Kodi as a single chunk of Live TV or Recorded TV stream data. | __`4 KiB`__ |
+| DVR stream read chunk size <sup>4</sup> | Specifies the amount of data Kodi will request as a single chunk of Live TV or Recorded TV streams. | __`4 KiB`__ |
 | DVR stream ring buffer size | Specifies the size of the internal ring buffer used to cache Live TV and Recorded TV stream data. | __`1 MiB`__ |
 | Disable discovery of HDHomeRun RECORD devices | When set to __`ON`__ any HDHomeRun RECORD devices detected on the local network will not be used by the PVR. | __`OFF`__ |
    
-> <sup>1</sup> Applicable to Kodi 16 "Jarvis" and Kodi 17 "Krypton" only   
+> <sup>1</sup> HDHomeRun Premium TV Demo channels are always streamed directly from the HDHomeRun tuner device(s), this option has no effect for those channels   
    
-> <sup>2</sup> Applicable to Kodi 18 "Leia" only   
+> <sup>2</sup> There is a limitation in Kodi 17 "Krypton" that prevents disabling the seek buttons when this option is enabled, however attempts to seek on a tuner-direct Live TV stream will fail leaving the stream at the current position   
    
-> <sup>3</sup> HDHomeRun Premium TV Demonstration channels are always streamed directly from the HDHomeRun tuner device(s), this option has no effect for those channels   
+> <sup>3</sup> Applicable to Kodi 16 "Jarvis" and Kodi 17 "Krypton" only   
    
-> <sup>4</sup> There is a limitation in Kodi 17 "Krypton" that prevents disabling the seek buttons when this option is enabled, however attempts to seek on a tuner-direct Live TV stream will fail leaving the stream at the current position   
+> <sup>4</sup> Applicable to Kodi 18 "Leia" only   
