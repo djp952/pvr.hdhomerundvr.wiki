@@ -41,7 +41,7 @@
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
-| Stream Live TV channels directly from tuner device(s) | When set to __`ON`__ Live TV channels will be streamed directly from an available HDHomeRun tuner device instead of the HDHomeRun RECORD device. Enabling this option will also disable Kodi's ability to perform seek operations. <sup>3</sup> | __`OFF`__ |
+| Stream Live TV channels directly from tuner device(s) | When set to __`ON`__ Live TV channels will be streamed directly from an available HDHomeRun tuner device instead of the HDHomeRun RECORD device. Enabling this option will also disable Kodi's ability to perform seek operations. <sup>3</sup> <sup>4</sup> | __`OFF`__ |
 | Startup discovery task delay (seconds) | Specifies the amount of delay inserted between PVR startup and execution of the initial discovery tasks. | __`3`__ |
 | DVR stream read operation minimum size <sup>1</sup> | Specifies the minimum amount of data to return to Kodi as a single chunk of Live TV or Recorded TV stream data. | __`4 KiB`__ |
 | DVR stream read chunk size <sup>2</sup> | Specifies the amount of data Kodi will request as a single chunk of Live TV or Recorded TV streams. | __`4 KiB`__ |
@@ -52,4 +52,6 @@
    
 > <sup>2</sup> Applicable to Kodi 18 "Leia" only   
    
-> <sup>3</sup> There is a limitation in Kodi 17 "Krypton" that prevents disabling the seek buttons when this option is enabled, however attempts to seek on a tuner-direct Live TV stream will fail leaving the stream at the current position
+> <sup>3</sup> HDHomeRun Premium TV Demonstration channels are always streamed directly from the HDHomeRun tuner device(s), this option has no effect for those channels   
+   
+> <sup>4</sup> There is a limitation in Kodi 17 "Krypton" that prevents disabling the seek buttons when this option is enabled, however attempts to seek on a tuner-direct Live TV stream will fail leaving the stream at the current position   
