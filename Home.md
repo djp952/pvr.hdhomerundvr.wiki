@@ -5,7 +5,7 @@ __zuki.pvr.hdhomerundvr__ is an unofficial open source Kodi PVR client add-on de
 ### System Requirements
 To access all of the features provided by this add-on, the user must have both a valid subscription to the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service) as well as an active HDHomeRun RECORD storage device on the local network.  Basic support for Live TV streaming is available without meeting these requirements.
 
-Legacy HDHomeRun tuners that do not support the HTTP API will not be accessible via this PVR client, even for the purpose of basic Live TV streaming.  [DRM](https://en.wikipedia.org/wiki/Digital_rights_management) protected Live TV streams cannot be viewed via this PVR client and will be filtered out of any Channel listings and/or Electronic Program Guide (EPG) listings in Kodi by default.
+Legacy HDHomeRun tuners that do not support the HTTP API will not be accessible via this PVR client, even for the purpose of basic Live TV streaming.  [DRM](https://en.wikipedia.org/wiki/Digital_rights_management) protected Live TV streams cannot be streamed via this PVR client and will be filtered out of any Channel listings and/or Electronic Program Guide (EPG) listings in Kodi by default.
    
 Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently supported for any Kodi version.
 
