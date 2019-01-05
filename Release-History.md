@@ -5,7 +5,7 @@
 * Display notification when no tuner device(s) were detected during startup
 * (Leia) Remove "Prepend season/episode number to episode name in EPG" setting
 * (Leia) Remove "Delete episode" option from Recordings context menu
-* (Leia) Rename "Delete and re-record episode" to "Delete and re*record" in Recordings context menu
+* (Leia) Rename "Delete and re-record episode" to "Delete and re-record" in Recordings context menu
 * (Leia) Refactor GetStreamTimes() implementation to properly report status of in-progress recorded streams
      
 [1.3.9 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.9)   
