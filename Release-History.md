@@ -1,5 +1,17 @@
 ## Release History
 
+**v1.3.9 (2019.01.04)**
+* Update cURL library to version 7.63.0
+* Display notification when no tuner device(s) were detected during startup
+* (Leia) Remove "Prepend season/episode number to episode name in EPG" setting
+* (Leia) Remove "Delete episode" option from Recordings context menu
+* (Leia) Rename "Delete and re-record episode" to "Delete and re*record" in Recordings context menu
+* (Leia) Refactor GetStreamTimes() implementation to properly report status of in-progress recorded streams
+     
+[1.3.9 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.9)   
+[1.3.9 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.9)   
+[1.3.9 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-1.3.9)   
+   
 **v1.3.8 (2018.12.23)**
 * Add "Disable discovery of HDHomeRun RECORD devices" advanced setting
 * Add "Use channel names from tuner device(s) in channel lineups" setting
