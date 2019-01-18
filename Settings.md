@@ -33,10 +33,10 @@
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
-| Enable Edit Decision List (EDL) support for Recorded TV | Does stuff | __`OFF`__ |
-| EDL file path | Does stuff | __`NOT SET`__ |
-| Start time padding (milliseconds) | Does stuff | __`0`__ |
-| End time padding (milliseconds) | Does stuff | __`0`__ |
+| Enable Edit Decision List (EDL) support for Recorded TV | Enables support for detection of Comskip Edit Decision List (EDL) files. | __`OFF`__ |
+| EDL file path | Specifies the base path to search for Recorded TV Edit Decision List (EDL) files. Currently each .EDL file must be placed in a subdirectory of the base path that matches the series name as displayed in Kodi. | __`NOT SET`__ |
+| Start time padding (milliseconds) | Specifies the amount of time to artificially add to each entry present in the Edit Decision List (EDL) file. | __`0`__ |
+| End time padding (milliseconds) | Specifies the amount of time to artificially subtract from each entry present in the Edit Decision List (EDL) file.  | __`0`__ |
    
 ## Advanced
 > Configures advanced PVR settings   
