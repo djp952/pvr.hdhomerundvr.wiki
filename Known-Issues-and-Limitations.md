@@ -1,3 +1,10 @@
+### Audio-only channels may not stream properly
+(Open Issue [#48](https://github.com/djp952/pvr.hdhomerundvr/issues/48))
+
+Audio-only channels accessed via the PVR client may not stream properly. There are reports of the stream not starting, starting but ending prematurely, and locking up Kodi. Unfortunately I do not have access to streams of this data type and am currently unable to work the issue. This problem appears to be more prevalent on DVB-based systems as opposed to ATSC/QAM systems.
+   
+If you have this issue and are using the HDHomeRun DVR service, please contact me. If user(s) can provide short recordings of these channels from their DVR engine as samples for me to examine I'm confident that a solution can be reached.
+
 ### Dynamically discovered channels will not have any Electronic Program Guide (EPG) data until Kodi is restarted
 (Workaround Available)
 
@@ -7,16 +14,12 @@ The problem is that when a channel is added to Kodi's database dynamically by th
 
 To work around this issue, please shut down and restart Kodi after the new channel(s) have been detected and appear in the Kodi 'Channels' list. 
 
-I looked into a number of different ways to fix the problem so that I could propose a change for the Kodi Team, but was unable to find any method that would have been low enough impact or be free of potential side-effects for them to consider for Kodi "Krypton".
-
 ### Recently added channels may not be available for Live TV streaming
 (Workaround Available)
 
 When a new channel has been discovered by the PVR Client, it may not be possible to access that channel for Live TV streaming right away.  This situation arises as a result of the HDHomeRun RECORD storage engine not knowing about the new channel yet.  All Live TV streams are routed through the HDHomeRun RECORD storage engine to provide the timeshifting and tuner device scheduling/sharing capabilities.
 
 To work around this issue, just wait longer -- the HDHomeRun RECORD engine will eventually detect the new channel.  In my experience it usually only takes a few minutes for it to catch up with a channel lineup change.
-
-In order to fully resolve this concern, I think that the HDHomeRun RECORD engine should make available its channel list rather than having the application discover the channels from the tuner devices directly, then there can be no discrepancies.  An alternative approach that I have considered is to completely drop channel lineup discovery and rely solely upon the channel information in the EPG data instead, but I have not looked into if the same discrepancy can occur.
 
 ### CPVRTimerType errors in Kodi log
 (Won't Fix)
@@ -41,13 +44,3 @@ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 sudo apt-get update
 sudo apt-get install g++-4.9
 ```
-
-### "Record Series Rule" appears as an option when selecting "Add Timer" from the EPG
-(Won't fix - Kodi defect)
-
-This is a defect in Kodi "Krypton" versions 17.1-17.3.  A change was submitted to and accepted by Team Kodi to resolve this issue moving forward.  There is no harm in selecting this option when it appears in the "Add Timer" EPG context menu, but it will execute a title search for the selected series as if it was selected from the generic "Add Timer" PVR menu rather than automatically selecting the series from the EPG.  It is recommended that only the "Record Series" and "Record Once" timer types be selected when using the EPG.
-
-### (Windows) "Add Timer" appears to lock up or crashes Kodi on the first day of a month
-(Won't fix - Kodi defect)
-
-This is a defect in Kodi for Windows.  A change was submitted and accepted by Team Kodi to resolve this issue moving forward.  When "Add Timer" is executed on the first day of a month, an invalid date calculation takes place that attempts to subtract one from the current day, resulting in a value of zero and ultimately causing Kodi to loop and attempt to add thousands of years to the Timer Settings dialog(s) which is bad.  To work around this issue, wait until the second day of the month to add new Timers.  This defect affects all currently supported versions of Kodi (16.1-17.3).
