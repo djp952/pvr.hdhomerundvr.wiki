@@ -1,7 +1,7 @@
    
 > :warning: These instructions do not apply to Kodi 18 "Leia" Android devices.  Kodi 18 now natively allows for installation of .zip file-based binary add-on packages. Please use the official Kodi 18 APK(s) available from [kodi.tv](http://kodi.tv) or the [Google Play Store](https://play.google.com), and refer to [Installation on Kodi Leia](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation-on-Kodi-Leia) for instructions on how to install the .zip-based addon distribution.
 
-Manual installation of the PVR Client on Android requires root access to the device.  I recommend using the repackaged Kodi APK version(s) of this PVR Client if possible, they can be side-loaded on any compatible Android device without requiring root access.
+Manual installation of the PVR Client on Android requires root access to the device and is not recommended. If possible, please use the repackaged Kodi .APK files for Android instead.  These .APK files are identical to the official Kodi .APK files, with the PVR client addon already injected. You can acquire the repackaged .APK files from either [Downloads for Kodi Jarvis](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads-for-Kodi-Jarvis) or [Downloads for Kodi Krypton](https://github.com/djp952/pvr.hdhomerundvr/wiki/Downloads-for-Kodi-Krypton), as applicable.
 
 ## Requirements
 
