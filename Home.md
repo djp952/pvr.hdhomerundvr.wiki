@@ -10,7 +10,7 @@ Legacy HDHomeRun tuners that do not support the HTTP API will not be accessible 
 Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently supported for any Kodi version.
 
 ## PVR client add-on for Kodi 18 "Leia"
-> Kodi Leia RC1 or higher required, RC4 or higher recommended  
+> Kodi Leia RC1 or higher required, RC5 or higher recommended  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]] [[images/xbox-small.svg]]   
 
@@ -35,8 +35,6 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 
 ## Additional Documentation
 &nbsp;&nbsp;&nbsp;&nbsp;[__Release History__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Release-History)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[__Features__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Features)
 
 &nbsp;&nbsp;&nbsp;&nbsp;[__How-To__](https://github.com/djp952/pvr.hdhomerundvr/wiki/How-To)
 
