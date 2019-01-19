@@ -5,7 +5,7 @@ Manual installation of the PVR Client on Android requires root access to the dev
 
 ## Requirements
 
-* Rooted Android device running Kodi 16.1 "Jarvis" or Kodi 17.x "Krypton"
+* Rooted Android device running Kodi 16 "Jarvis" or Kodi 17 "Krypton"
 * Access to the device through the Android Debug Bridge (ADB)
 
 ## Installation
