@@ -17,7 +17,7 @@ To work around this issue, please shut down and restart Kodi after the new chan
 ### Recently added channels may not be available for Live TV streaming
 (Workaround Available)
 
-When a new channel has been discovered by the PVR Client, it may not be possible to access that channel for Live TV streaming right away.  This situation arises as a result of the HDHomeRun RECORD storage engine not knowing about the new channel yet.  All Live TV streams are routed through the HDHomeRun RECORD storage engine to provide the timeshifting and tuner device scheduling/sharing capabilities.
+When a new channel has been discovered by the PVR Client, it may not be possible to access that channel for Live TV streaming right away.  This situation arises as a result of the HDHomeRun RECORD storage engine not knowing about the new channel yet.  All Live TV streams are routed through the HDHomeRun RECORD storage engine when one is available to provide timeshifting and tuner device scheduling/sharing capabilities.
 
 To work around this issue, just wait longer -- the HDHomeRun RECORD engine will eventually detect the new channel.  In my experience it usually only takes a few minutes for it to catch up with a channel lineup change.
 
