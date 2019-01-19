@@ -1,22 +1,24 @@
-**NOTE: These instructions do not apply to Kodi 18 "Leia" Android devices.  Kodi 18 now natively allows for installation of .zip file-based binary add-on packages.**
+   
+> :warning: These instructions do not apply to Kodi 18 "Leia" Android devices.  Kodi 18 now natively allows for installation of .zip file-based binary add-on packages. Please use the official Kodi 18 APK(s) available from [kodi.tv](http://kodi.tv) or the [Google Play Store](https://play.google.com), and refer to [Installation on Kodi Leia](https://github.com/djp952/pvr.hdhomerundvr/wiki/Installation-on-Kodi-Leia) for instructions on how to install the .zip-based addon distribution.
 
 Manual installation of the PVR Client on Android requires root access to the device.  I recommend using the repackaged Kodi APK version(s) of this PVR Client if possible, they can be side-loaded on any compatible Android device without requiring root access.
 
-# Requirements
+## Requirements
 
 * Rooted Android device running Kodi 16.1 "Jarvis" or Kodi 17.x "Krypton"
 * Access to the device through the Android Debug Bridge (ADB)
 
-## Push zip file to the device for installation via Kodi
+## Installation
+### Push zip file to the device for installation via Kodi
 You can do this any number of ways, for example via direct download, copying via USB, or with ADB.  Place the proper .zip file for your Android/Kodi system into a user storage location:
 ```
 adb push {zipfile} /sdcard/
 ```
 
-## Install the Add-on through Kodi
+### Install the Add-on through Kodi
 Use the normal steps to install a side-loaded add-on through Kodi, including allowing "Unknown Sources" if using Kodi 17.x "Krypton".  The installation itself should succeed, but on Kodi "Krypton" or Kodi "Jarvis" with the TV option already enabled the addon **will not be loaded correctly** and you will receive an error pop-up from Kodi to that effect.  This is the expected behavior.  Close Kodi after installation.
 
-## Manually copy the libhdhomerundvr.so file into Kodi's data directory
+### Manually copy the libhdhomerundvr.so file into Kodi's data directory
 The libhdhomerundvr.so file must be manually copied into Kodi's data directory in order for Android to allow it to be executed.  These steps require root access to the device/system.  Paths are "typical" and may vary per device/system.
 
 You can acquire the libhdhomerundvr.so file by copying it from the location that Kodi installed it, or you can extract it from the installation .zip file and push it to the device.  Either method should be fine, the steps below will copy it from the location that Kodi installed it.
@@ -31,11 +33,11 @@ chown libhdhomerundvr.so system:system
 chmod 0755 libhdhomerundvr.so
 ```
 
-## Enable the PVR Client in Kodi
+### Enable the PVR Client in Kodi
 Restart Kodi and make your way into the addon settings.  The "HDHomeRun DVR PVR Client" should be disabled.  Enable it.  On "Jarvis" you may also have to go into the TV settings and re-check the "Enabled" box.
 
-## Updating
+### Updating
 To update the version of this PVR Client on Android, you follow the same basic steps.  Install the updated addon through Kodi first, then close Kodi.  Manually replace the libhdhomerundvr.so file in the Kodi data directory with the updated version.  Unlike a new installation, Kodi will not error out if the library is not copied; it will continue to load and run the old version.
 
-## Removal
+### Removal
 If you managed to get it all working and want to uninstall the PVR Client, you should remove it through Kodi normally and then go into the Kodi data directory and manually delete the libhdhomerundvr.so file that was copied in. Uninstalling/reinstalling Kodi should also take of that step without necessarily clearing any of your user-specific data.
