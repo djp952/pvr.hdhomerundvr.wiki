@@ -44,6 +44,6 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 
 &nbsp;&nbsp;&nbsp;&nbsp;[__Known Issues and Limitations__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Known-Issues-and-Limitations)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[__Options__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Options)
+&nbsp;&nbsp;&nbsp;&nbsp;[__Settings__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Settings)
 
 &nbsp;&nbsp;&nbsp;&nbsp;[__Recommended Kodi Options__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Recommended-Kodi%C2%A0Options)
