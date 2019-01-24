@@ -35,6 +35,7 @@
 | [[images/raspberrypi.svg]] | armhf | 1.3.9 | [zuki.pvr.hdhomerundvr-raspbian-armhf-leia-1.3.9.6943.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-1.3.9/zuki.pvr.hdhomerundvr-raspbian-armhf-leia-1.3.9.6943.zip) |
 
 ## Universal Windows Platform
+> Windows 10 in S Mode is not supported   
 > .ZIP-based addon packages are also available via [Releases page](https://github.com/djp952/pvr.hdhomerundvr/releases) <sup>2</sup>   
 
 | Platform | Arch | Version | Download |
