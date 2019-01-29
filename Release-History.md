@@ -1,5 +1,22 @@
 ## Release History
 
+**v1.3.10 (2019.01.28)**
+* Add "Use simplified (flattened) file hierarchy" Edit Decision List (EDL) setting
+* Add "Report CUT indicators as COMBREAK indicators" EDL setting
+* Rename "Start time padding (milliseconds)" EDL setting to "CUT indicator start time padding (milliseconds)"
+* Rename "End time padding (milliseconds)" EDL setting to "CUT indicator end time padding (milliseconds)"
+* Correct improperly specified units of time from "ms" to "s" when logging the parsed EDL file entries
+* Add log message indicating the expected path to an EDL file that could not be found
+* (Leia) (Windows/Android/OSX) Support automatic addon updates via custom repository
+* Disable IPv6 DNS (AAAA record) lookups when querying the backend services
+
+     
+[1.3.10 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.10)   
+[1.3.10 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.10)   
+[1.3.10 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-1.3.10)   
+   
+## Release History
+
 **v1.3.9 (2019.01.04)**
 * Update cURL library to version 7.63.0
 * Display notification when no tuner device(s) were detected during startup
