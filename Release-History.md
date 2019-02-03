@@ -1,5 +1,12 @@
 ## Release History
 
+**v1.3.12 (2019.02.02)**
+* Fix bug introduced in v1.3.11 that prevented EPG listings for channels with subchannels (x.x) from loading
+        
+[1.3.12 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.12)   
+[1.3.12 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.12)   
+[1.3.12 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-1.3.12)   
+   
 **v1.3.11 (2019.02.02)**
 * Update libhdhomerun library to version 2018.10.27
 * Use pipelined/multiplexed HTTP requests when accessing backend EPG data
