@@ -1,3 +1,9 @@
+### (Leia) In-progress Recorded TV will not save the last played position
+
+Viewing and then subsequently stopping Recorded TV programs that are in-progress (real-time) will not save a Kodi bookmark indicating the last played position.  This is a Kodi 18 "Leia" platform limitation; only non-real-time streams are eligible for bookmarking.
+   
+There is no known workaround for this concern; the functionality simply doesn't work in Kodi 18 "Leia".
+   
 ### Audio-only channels may not stream properly
 (Open Issue [#48](https://github.com/djp952/pvr.hdhomerundvr/issues/48))
 
