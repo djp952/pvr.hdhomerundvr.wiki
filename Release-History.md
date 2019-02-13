@@ -5,9 +5,9 @@
 * Update cURL library to version 7.64.0
 * Log detected stream properties (real-time, seekable, etc) for diagnostic purposes
 * Detect and report dropped streams if data transfer rate falls to zero
+* Fix bug that caused a dropped stream to be waited on infinitely for more data to become available
 * (Leia) Log unexpected zero length reads that occur on in-progress streams as errors
 * (Leia) Accurately set the media type (MIME type) stream indicator as reported by the DVR engine
-* (Leia) Fix bug that caused a dropped stream to be waited on infinitely for more data to become available
 * (Leia) Fix bug preventing Kodi from calling into SetRecordingLastPlayedPosition()   
         
 [1.3.13 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.13)   
