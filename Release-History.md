@@ -1,5 +1,19 @@
 ## Release History
 
+**v1.3.13 (2019.02.12)**
+* Update SQLite database engine to version 3.27.1
+* Update cURL library to version 7.64.0
+* Log detected stream properties (real-time, seekable, etc) for diagnostic purposes
+* Detect and report dropped streams if data transfer rate falls to zero
+* (Leia) Log unexpected zero length reads that occur on in-progress streams as errors
+* (Leia) Accurately set the media type (MIME type) stream indicator as reported by the DVR engine
+* (Leia) Fix bug that caused a dropped stream to be waited on infinitely for more data to become available
+* (Leia) Fix bug preventing Kodi from calling into SetRecordingLastPlayedPosition()   
+        
+[1.3.13 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.13)   
+[1.3.13 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.13)   
+[1.3.13 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-1.3.13)   
+   
 **v1.3.12 (2019.02.02)**
 * Fix bug introduced in v1.3.11 that prevented EPG listings for channels with subchannels (x.x) from loading
         
@@ -87,7 +101,7 @@
 * Update cURL library to version 7.61.1
 * (Linux/Raspbian/OSX) Fix bug allowing internal debug assertions to be raised erroneously and terminating Kodi
 * Fix bug introduced in v1.2.10 causing default cURL progress meter to be written to stdout
-* (Jarvis)(Android) Target the proper Android API for Jarvis - API 17 (Jelly Bean)
+* (Jarvis)(Android) Target the proper Android API for Jarvis * API 17 (Jelly Bean)
 
 [1.3.4 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.3.4)   
 [1.3.4 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-1.3.4)   
@@ -314,7 +328,7 @@
 **v1.0.5 (2017.03.27)**
 * Fix problem with legacy devices detected through HTTP discovery adding a phantom channel and skewing the lineups
 * Add "Stream LiveTV channels directly from tuner device(s)" advanced option
-* Remove Secure Sockets Layer (SSL) support -- unnecessary and potentially problematic for some Linux builds
+* Remove Secure Sockets Layer (SSL) support -* unnecessary and potentially problematic for some Linux builds
 * (Linux) Restrict exported symbols to prevent name collisions with shared libraries
          
 [1.0.5 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-1.0.5)   
