@@ -1,7 +1,7 @@
 ## Release History
 
 **v1.3.13a (2019.02.17)** - **Universal Windows Platform only**
-* Fix compilation error allowing debug assertions to be raised on UWP (credit: jlenk)   
+* Fix compilation error allowing debug assertions to be raised in UWP builds (credit: jlenk)   
         
 [1.3.13a for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-1.3.13a)   
    
