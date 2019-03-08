@@ -29,8 +29,7 @@
 | :---: | :---: | :---: | :--- |
 | [[images/macos.svg]] | x86_64 | 1.3.13 | [zuki.pvr.hdhomerundvr-osx-x86_64-jarvis-1.3.13.6982.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-1.3.13/zuki.pvr.hdhomerundvr-osx-x86_64-jarvis-1.3.13.6982.zip) |
 
-## Raspberry Pi 2/3
-> Raspbian Operating Systems only <sup>3</sup>   
+## Raspberry Pi <sup>3</sup>
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
@@ -47,4 +46,4 @@
 > sudo apt-get install g++-4.9
 > ```
 
-> <sup>3</sup> This package is only valid for Raspbian Operating Systems (Jessie, Stretch, etc.).  For GNU Linux-based Kodi distributions on the Raspberry Pi such as LibreELEC or OSMC use an appropriate GNU Linux ARM package instead.  This will typically be the 'armhf' Architecture variant.
+> <sup>3</sup> For non-Raspbian GNU Linux-based Kodi distributions on the Raspberry Pi 2 and Raspberry Pi 3, such as LibreELEC or OSMC, the GNU Linux ARMv7 (armhf architecture) package may also be used.
