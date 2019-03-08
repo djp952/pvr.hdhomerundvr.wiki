@@ -38,4 +38,4 @@
 
 > <sup>1</sup> Kodi Krypton on Android does not support automatic installation of binary addons via .ZIP-based addon package files. If root access to the device is available these packages can be installed manually. See [[Manual Installation on Android|Manual-Installation-On-Android]] for additional details.
    
-> <sup>2</sup> GNU Linux-based Kodi distributions on the Raspberry Pi 2 and Raspberry Pi 3, such as LibreELEC or OSMC, the GNU Linux ARMv7 (armhf architecture) package may also be used.
+> <sup>2</sup> GNU Linux-based Kodi distributions on the Raspberry Pi 2 and Raspberry Pi 3, such as LibreELEC or OSMC, may also use the GNU Linux ARMv7 (armhf architecture) package.
