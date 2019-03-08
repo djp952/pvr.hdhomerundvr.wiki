@@ -45,7 +45,7 @@
 
 ***
 
-> <sup>1</sup> For non-Raspbian GNU Linux-based Kodi distributions on the Raspberry Pi 2 and Raspberry Pi 3, such as LibreELEC or OSMC, the GNU Linux ARMv7 (armhf architecture) package may also be used.
+> <sup>1</sup> GNU Linux-based Kodi distributions on the Raspberry Pi 2 and Raspberry Pi 3, such as LibreELEC or OSMC, may also use the GNU Linux ARMv7 (armhf architecture) package.
    
 > <sup>2</sup> Kodi Leia on Universal Windows Platform does not support installation of binary addons via .ZIP-based addon package files.
    
