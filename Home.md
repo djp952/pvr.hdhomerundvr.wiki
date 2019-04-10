@@ -1,5 +1,5 @@
 ## zuki.pvr.hdhomerundvr
-__zuki.pvr.hdhomerundvr__ is an unofficial open source Kodi PVR client add-on designed to compliment the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service). This PVR Client supports streaming and timeshifting of Live TV, playback and management of Recordings, Electronic Program Guide (EPG) listings, Timer management <sup>1</sup>, and the HDHomeRun [Premium TV](https://www.silicondust.com/premium-tv/) service.   
+__zuki.pvr.hdhomerundvr__ is an unofficial open source Kodi PVR client add-on designed to compliment the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service). This PVR Client supports streaming and timeshifting of Live TV, playback and management of Recordings, Electronic Program Guide (EPG) listings, and Timer management <sup>1</sup>.   
 > <sup>1</sup> Timer management capabilities vary by Kodi version   
 
 ### System Requirements
