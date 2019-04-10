@@ -50,7 +50,7 @@
 | DVR stream ring buffer size | Specifies the size of the internal ring buffer used to cache Live TV and Recorded TV stream data. | __`1 MiB`__ |
 | Invalidate tuner device authorization codes after | Specifies the amount of time after which cached HDHomeRun tuner device authorization strings will be considered invalid. | __`20 Hours`__ |
    
-> <sup>1</sup> HDHomeRun Premium TV Demo channels are always streamed directly from the HDHomeRun tuner device(s), this option has no effect for those channels   
+> <sup>1</sup> HDHomeRun "Demo" channels, when available, are always streamed directly from the HDHomeRun tuner device(s), this option has no effect for those channels   
    
 > <sup>2</sup> There is a limitation in Kodi 17 "Krypton" that prevents disabling the seek buttons when this option is enabled, however attempts to seek on a tuner-direct Live TV stream will fail leaving the stream at the current position   
    
