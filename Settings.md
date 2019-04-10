@@ -21,8 +21,8 @@
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
-| Devices | Specifies the interval between re-discovery of the HDHomeRun tuner and HDHomeRun RECORD device(s) on the local network. | __`5 Minutes`__ |
-| Channel Lineups | Specifies the interval between re-discovery of available channel lineups from previously discovered HDHomeRun tuner device(s). | __`10 Minutes`__ |
+| Devices | Specifies the interval between re-discovery of the HDHomeRun tuner and HDHomeRun RECORD device(s) on the local network. | __`1 Hour`__ |
+| Channel Lineups | Specifies the interval between re-discovery of available channel lineups from previously discovered HDHomeRun tuner device(s). | __`45 Minutes`__ |
 | Electronic Program Guide (EPG) Metadata | Specifies the interval between re-discovery of the EPG metadata (channel identifiers, names, logo images) from the HDHomeRun backend services. | __`1 Hour`__ |
 | Recordings | Specifies the interval between re-discovery of available recordings from previously discovered HDHomeRun RECORD device(s).  | __`10 Minutes`__ |
 | Recording Rules | Specifies the interval between re-discovery of available recording rules (Kodi Timer Rules) from the HDHomeRun backend services. | __`2 Hours`__ |
