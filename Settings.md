@@ -48,6 +48,7 @@
 | DVR stream read operation minimum size <sup>3</sup> | Specifies the minimum amount of data to return to Kodi as a single chunk of Live TV or Recorded TV stream data. | __`4 KiB`__ |
 | DVR stream read chunk size <sup>4</sup> | Specifies the amount of data Kodi will request as a single chunk of Live TV or Recorded TV streams. | __`4 KiB`__ |
 | DVR stream ring buffer size | Specifies the size of the internal ring buffer used to cache Live TV and Recorded TV stream data. | __`1 MiB`__ |
+| Invalidate tuner device authorization codes after | Specifies the amount of time after which cached HDHomeRun tuner device authorization strings will be considered invalid. | __`20 Hours`__ |
    
 > <sup>1</sup> HDHomeRun Premium TV Demo channels are always streamed directly from the HDHomeRun tuner device(s), this option has no effect for those channels   
    
