@@ -1,5 +1,13 @@
 ## Release History
 
+**v2.0.1 (2019.04.12)**
+* (Jarvis/Krypton) Fix bug introduced in v2.0.0 preventing any EPG data from being processed
+* (Leia) Version number consistency build; no changes
+   
+[2.0.1 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-2.0.1)   
+[2.0.1 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-2.0.1)   
+[2.0.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-2.0.1)   
+   
 **v2.0.0 (2019.04.09)**
 * Update SQLite database engine to version 3.27.2
 * Update cURL library to version 7.64.1
