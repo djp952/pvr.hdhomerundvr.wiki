@@ -1,5 +1,13 @@
 ## Release History
 
+**v2.0.3 (2019.05.20)**
+* Adapt to HDHomeRun RECORD engine 20190516beta2 breaking changes
+* Use HTTP POST method when setting tuner channel visibility flags
+   
+[2.0.3 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-2.0.3)   
+[2.0.3 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-2.0.3)   
+[2.0.3 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-2.0.3)   
+   
 **v2.0.2 (2019.05.08)**
 * Update SQLite database engine to version 3.28.0
 * Prevent multiple Kodi threads from simultaneously requesting EPG data
