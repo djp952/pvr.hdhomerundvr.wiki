@@ -1,5 +1,12 @@
 ## Release History
 
+**v2.0.4 (2019.06.19)**
+* Adapt to backend API breaking change that caused "DVR Service Subscription Required" errors
+   
+[2.0.4 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-2.0.4)   
+[2.0.4 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-2.0.4)   
+[2.0.4 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-2.0.4)   
+   
 **v2.0.3 (2019.05.20)**
 * Adapt to HDHomeRun RECORD engine 20190516beta2 breaking changes
 * Use HTTP POST method when setting tuner channel visibility flags
