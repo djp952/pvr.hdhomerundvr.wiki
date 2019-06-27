@@ -1,5 +1,21 @@
 ## Release History
 
+**v2.1.0 (2019.06.27)**
+* Update cURL library to version 7.65.1
+* Update libhdhomerun library to version 20190607
+* Switch default device discovery method to network broadcast from HTTP
+* Change default discovery interval from 1 hour to 10 minutes
+* Remove "Use network broadcast for device discovery" setting
+* Add "Use HTTP cloud-based device discovery" advanced setting
+* Fix bug causing multi-homed HDHomeRun devices from being detected during broadcast device discovery
+* (Jarvis/Krypton) Fix bug introduced in v2.0.0 preventing the "Delete episode" string from appearing in context menu(s)
+* Use HTTP POST method when modifying backend recording rules
+* Adapt to HDHomeRun RECORD engine 20190621 breaking changes
+   
+[2.1.0 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-2.1.0)   
+[2.1.0 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-2.1.0)   
+[2.1.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-2.1.0)   
+   
 **v2.0.4 (2019.06.19)**
 * Adapt to backend API breaking change that caused "DVR Service Subscription Required" errors
    
