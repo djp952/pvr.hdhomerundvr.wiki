@@ -3,37 +3,37 @@
 ## Windows
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/windows.svg]] | Win32 | 2.0.4 | [zuki.pvr.hdhomerundvr-windows-win32-jarvis-2.0.4.7109.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.0.4/zuki.pvr.hdhomerundvr-windows-win32-jarvis-2.0.4.7109.zip) |
+| [[images/windows.svg]] | Win32 | 2.1.0 | [zuki.pvr.hdhomerundvr-windows-win32-jarvis-2.1.0.7117.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.1.0/zuki.pvr.hdhomerundvr-windows-win32-jarvis-2.1.0.7117.zip) |
 
 ## Android
 > .ZIP-based addon packages are also available via [Releases page](https://github.com/djp952/pvr.hdhomerundvr/releases) <sup>1</sup>   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/android.svg]] | ARM | 2.0.4 | [kodi-16.1-zuki.pvr.hdhomerundvr-arm-2.0.4.7109.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.0.4/kodi-16.1-zuki.pvr.hdhomerundvr-arm-2.0.4.7109.apk) |
-| [[images/android.svg]] | x86 | 2.0.4 | [kodi-16.1-zuki.pvr.hdhomerundvr-x86-2.0.4.7109.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.0.4/kodi-16.1-zuki.pvr.hdhomerundvr-x86-2.0.4.7109.apk) |
+| [[images/android.svg]] | ARM | 2.1.0 | [kodi-16.1-zuki.pvr.hdhomerundvr-arm-2.1.0.7117.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.1.0/kodi-16.1-zuki.pvr.hdhomerundvr-arm-2.1.0.7117.apk) |
+| [[images/android.svg]] | x86 | 2.1.0 | [kodi-16.1-zuki.pvr.hdhomerundvr-x86-2.1.0.7117.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.1.0/kodi-16.1-zuki.pvr.hdhomerundvr-x86-2.1.0.7117.apk) |
 
 ## GNU Linux
 > Requires GCC 4.9 <sup>2</sup>   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/linux.svg]] | i686 | 2.0.4 | [zuki.pvr.hdhomerundvr-linux-i686-jarvis-2.0.4.7109.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.0.4/zuki.pvr.hdhomerundvr-linux-i686-jarvis-2.0.4.7109.zip) |
-| [[images/linux.svg]] | x86_64 | 2.0.4 | [zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-2.0.4.7109.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.0.4/zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-2.0.4.7109.zip) |
-| [[images/linux.svg]] | armel | 2.0.4 | [zuki.pvr.hdhomerundvr-linux-armel-jarvis-2.0.4.7109.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.0.4/zuki.pvr.hdhomerundvr-linux-armel-jarvis-2.0.4.7109.zip) |
-| [[images/linux.svg]] | armhf | 2.0.4 | [zuki.pvr.hdhomerundvr-linux-armhf-jarvis-2.0.4.7109.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.0.4/zuki.pvr.hdhomerundvr-linux-armhf-jarvis-2.0.4.7109.zip) |
-| [[images/linux.svg]] | aarch64 | 2.0.4 | [zuki.pvr.hdhomerundvr-linux-aarch64-jarvis-2.0.4.7109.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.0.4/zuki.pvr.hdhomerundvr-linux-aarch64-jarvis-2.0.4.7109.zip) |
+| [[images/linux.svg]] | i686 | 2.1.0 | [zuki.pvr.hdhomerundvr-linux-i686-jarvis-2.1.0.7117.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.1.0/zuki.pvr.hdhomerundvr-linux-i686-jarvis-2.1.0.7117.zip) |
+| [[images/linux.svg]] | x86_64 | 2.1.0 | [zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-2.1.0.7117.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.1.0/zuki.pvr.hdhomerundvr-linux-x86_64-jarvis-2.1.0.7117.zip) |
+| [[images/linux.svg]] | armel | 2.1.0 | [zuki.pvr.hdhomerundvr-linux-armel-jarvis-2.1.0.7117.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.1.0/zuki.pvr.hdhomerundvr-linux-armel-jarvis-2.1.0.7117.zip) |
+| [[images/linux.svg]] | armhf | 2.1.0 | [zuki.pvr.hdhomerundvr-linux-armhf-jarvis-2.1.0.7117.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.1.0/zuki.pvr.hdhomerundvr-linux-armhf-jarvis-2.1.0.7117.zip) |
+| [[images/linux.svg]] | aarch64 | 2.1.0 | [zuki.pvr.hdhomerundvr-linux-aarch64-jarvis-2.1.0.7117.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.1.0/zuki.pvr.hdhomerundvr-linux-aarch64-jarvis-2.1.0.7117.zip) |
 
 ## macOS
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/macos.svg]] | x86_64 | 2.0.4 | [zuki.pvr.hdhomerundvr-osx-x86_64-jarvis-2.0.4.7109.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.0.4/zuki.pvr.hdhomerundvr-osx-x86_64-jarvis-2.0.4.7109.zip) |
+| [[images/macos.svg]] | x86_64 | 2.1.0 | [zuki.pvr.hdhomerundvr-osx-x86_64-jarvis-2.1.0.7117.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.1.0/zuki.pvr.hdhomerundvr-osx-x86_64-jarvis-2.1.0.7117.zip) |
 
 ## Raspberry Pi <sup>3</sup>
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/raspberrypi.svg]] | armhf | 2.0.4 | [zuki.pvr.hdhomerundvr-raspbian-armhf-jarvis-2.0.4.7109.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.0.4/zuki.pvr.hdhomerundvr-raspbian-armhf-jarvis-2.0.4.7109.zip) |
+| [[images/raspberrypi.svg]] | armhf | 2.1.0 | [zuki.pvr.hdhomerundvr-raspbian-armhf-jarvis-2.1.0.7117.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/jarvis-2.1.0/zuki.pvr.hdhomerundvr-raspbian-armhf-jarvis-2.1.0.7117.zip) |
 
 ***
 
