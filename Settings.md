@@ -44,7 +44,7 @@
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
-| Use HTTP cloud-based device discovery | When set to __`ON`__the PVR will use the cloud-based backend to discover available HDHomeRun devices instead of a UDP broadcast on the local network. | __`OFF`__ |
+| Use HTTP cloud-based device discovery | When set to __`ON`__ the PVR will use the cloud-based backend to discover available HDHomeRun devices instead of a UDP broadcast on the local network. | __`OFF`__ |
 | Stream Live TV channels directly from tuner device(s) <sup>1</sup> <sup>2</sup> | When set to __`ON`__ Live TV channels will be streamed directly from an available HDHomeRun tuner device instead of the HDHomeRun RECORD device. Enabling this option will also disable Kodi's ability to perform seek operations. | __`OFF`__ |
 | Startup discovery task delay (seconds) | Specifies the amount of delay inserted between PVR startup and execution of the initial discovery tasks. | __`3`__ |
 | DVR stream read operation minimum size <sup>3</sup> | Specifies the minimum amount of data to return to Kodi as a single chunk of Live TV or Recorded TV stream data. | __`4 KiB`__ |
