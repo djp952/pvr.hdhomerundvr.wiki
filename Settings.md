@@ -3,7 +3,6 @@
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
-| Use network broadcast for device discovery | When set to __`ON`__ the PVR will use a UDP broadcast to discover devices on the local network instead of requesting the information from the cloud-based backend. | __`OFF`__ |
 | Pause discovery tasks while streaming | When set to __`ON`__ the PVR will disable all discovery tasks while a Live TV or Recorded TV stream is in progress. | __`OFF`__ |
 | Prepend channel numbers to channel names | When set to __`ON`__ the channel number will be prepended to the channel name when reported to Kodi. For example channel 511 `WBALDT` would become `511 WBALDT`. | __`OFF`__ |
 | Use season/episode number as title for recordings | When set to __`ON`__ the title for recordings will be replaced with the season and episode number when available. For example `The Blacklist (Zarak Mosadek)` would become `S05E18 (Zarak Mosadek)`. | __`OFF`__ |
@@ -34,15 +33,18 @@
 | Setting | Description | Default |
 | :-- | :-- | :--: |
 | Enable Edit Decision List (EDL) support for Recorded TV | Enables support for detection of Comskip Edit Decision List (EDL) files. | __`OFF`__ |
-| EDL file path | Specifies the base path to search for Recorded TV Edit Decision List (EDL) files. Currently each .EDL file must be placed in a subdirectory of the base path that matches the series name as displayed in Kodi. | __`NOT SPECIFIED`__ |
-| Start time padding (milliseconds) | Specifies the amount of time to artificially add to each entry present in the Edit Decision List (EDL) file. | __`0`__ |
-| End time padding (milliseconds) | Specifies the amount of time to artificially subtract from each entry present in the Edit Decision List (EDL) file.  | __`0`__ |
+| EDL file path | Specifies the base path to search for Recorded TV Edit Decision List (EDL) files. | __`NOT SPECIFIED`__ |
+| Use simplified (flattened) file hierarchy | When set to __`ON`__ only the base path will be searched for Edit Decision List (EDL) files.  When set to __`OFF`__ Edit Decision List (EDL) files must be located in a subdirectory that matches the series name as displayed in Kodi. | __`OFF`__ |
+| Report CUT indicators as COMBREAK indicators | When set to __`ON`__ Edit Decision List (EDL) CUT indicators will be treated as COMSKIP indicators. | __`OFF`__ |
+| CUT indicator start time padding | Specifies the amount of time to artificially add to each entry present in the Edit Decision List (EDL) file. | __`0`__ |
+| CUT indicator end time padding | Specifies the amount of time to artificially subtract from each entry present in the Edit Decision List (EDL) file.  | __`0`__ |
    
 ## Advanced
 > Configures advanced PVR settings   
    
 | Setting | Description | Default |
 | :-- | :-- | :--: |
+| Use HTTP cloud-based device discovery | When set to __`ON`__the PVR will use the cloud-based backend to discover available HDHomeRun devices instead of a UDP broadcast on the local network. | __`OFF`__ |
 | Stream Live TV channels directly from tuner device(s) <sup>1</sup> <sup>2</sup> | When set to __`ON`__ Live TV channels will be streamed directly from an available HDHomeRun tuner device instead of the HDHomeRun RECORD device. Enabling this option will also disable Kodi's ability to perform seek operations. | __`OFF`__ |
 | Startup discovery task delay (seconds) | Specifies the amount of delay inserted between PVR startup and execution of the initial discovery tasks. | __`3`__ |
 | DVR stream read operation minimum size <sup>3</sup> | Specifies the minimum amount of data to return to Kodi as a single chunk of Live TV or Recorded TV stream data. | __`4 KiB`__ |
