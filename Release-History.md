@@ -1,5 +1,18 @@
 ## Release History
 
+**v2.2.0 (2019.07.20)**
+* Update cURL library to version 7.65.3
+* Update libhdhomerun library to version 20190625
+* Update SQLite database engine to version 3.29.0
+* Add support for legacy RTP/UDP streaming directly from tuner devices
+* Add "Append repeat indicators to applicable episode names" setting
+* Add "Preferred tuner streaming protocol" advanced setting
+* Prevent error logging of every channel when EPG has been temporarily disabled due to an error
+   
+[2.2.0 for Kodi 16 "Jarvis" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/jarvis-2.2.0)   
+[2.2.0 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-2.2.0)   
+[2.2.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-2.2.0)   
+   
 **v2.1.0 (2019.06.27)**
 * Update cURL library to version 7.65.1
 * Update libhdhomerun library to version 20190607
