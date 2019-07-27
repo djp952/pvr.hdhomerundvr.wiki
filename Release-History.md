@@ -1,6 +1,7 @@
 ## Release History
 
 **v2.2.0 (2019.07.20)**
+> :warning: Final release for Kodi 16.x "Jarvis"   
 * Update cURL library to version 7.65.3
 * Update libhdhomerun library to version 20190625
 * Update SQLite database engine to version 3.29.0
