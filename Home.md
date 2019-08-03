@@ -27,7 +27,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 
 ## PVR client add-on for Kodi 16 "Jarvis"
 > Kodi Jarvis 16.1 required  
-> :warning: Discontinued   
+> :warning: Discontinued as of version 2.2.0  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
 
