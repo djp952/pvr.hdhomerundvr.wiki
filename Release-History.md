@@ -1,5 +1,13 @@
 ## Release History
 
+**v2.3.0 (2019.09.12)**
+* Update cURL library to version 7.66.0
+* Fix bug that caused "DVR Service Subscription Required" errors when a storage engine (HDHomeRun SERVIO) is the only DVR authorized device
+* Remove specific tuner/storage distinction from device discovery to allow for devices that are both types (HDHomeRun SCRIBE)
+   
+[2.3.0 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-2.3.0)   
+[2.3.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-2.3.0)   
+   
 **v2.2.2 (2019.08.30)**
 * Restore shortened channel group names "HD channels, "SD channels", "Favorite channels", and "Demo channels"
 * Treat "News" Recorded TV category mapping as "Series"; avoids creation of "News" folder in Recorded TV
