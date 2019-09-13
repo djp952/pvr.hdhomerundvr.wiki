@@ -39,8 +39,8 @@
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/xbox.svg]] | Win32 | 2.3.0 | [kodi-18.3-zuki.pvr.hdhomerundvr-win32-2.3.0.7194.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-2.3.0/kodi-18.3-zuki.pvr.hdhomerundvr-win32-2.3.0.7194.appx)<br>[kodi-18.3-zuki.pvr.hdhomerundvr-win32-2.3.0.7194.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-2.3.0/kodi-18.3-zuki.pvr.hdhomerundvr-win32-2.3.0.7194.cer) |
-| [[images/xbox.svg]] | x64 | 2.3.0 | [kodi-18.3-zuki.pvr.hdhomerundvr-x64-2.3.0.7194.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-2.3.0/kodi-18.3-zuki.pvr.hdhomerundvr-x64-2.3.0.7194.appx)<br>[kodi-18.3-zuki.pvr.hdhomerundvr-x64-2.3.0.7194.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-2.3.0/kodi-18.3-zuki.pvr.hdhomerundvr-x64-2.3.0.7194.cer) |
+| [[images/xbox.svg]] | Win32 | 2.3.0 | [kodi-18.4-zuki.pvr.hdhomerundvr-win32-2.3.0.7194.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-2.3.0/kodi-18.4-zuki.pvr.hdhomerundvr-win32-2.3.0.7194.appx)<br>[kodi-18.4-zuki.pvr.hdhomerundvr-win32-2.3.0.7194.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-2.3.0/kodi-18.4-zuki.pvr.hdhomerundvr-win32-2.3.0.7194.cer) |
+| [[images/xbox.svg]] | x64 | 2.3.0 | [kodi-18.4-zuki.pvr.hdhomerundvr-x64-2.3.0.7194.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-2.3.0/kodi-18.4-zuki.pvr.hdhomerundvr-x64-2.3.0.7194.appx)<br>[kodi-18.4-zuki.pvr.hdhomerundvr-x64-2.3.0.7194.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-2.3.0/kodi-18.4-zuki.pvr.hdhomerundvr-x64-2.3.0.7194.cer) |
 | [[images/xbox.svg]] | ARM | N/A <sup>3</sup> | N/A <sup>3</sup> |
 
 ***
