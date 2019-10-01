@@ -1,5 +1,13 @@
 ## Release History
 
+**v2.3.1 (2019.09.30)**
+* Fix potential for a race condition in background task scheduler when synchronously executing a task
+* Improve performance of backend series episode (timers) discovery
+* (Windows) Wait for IPv4 network connectivity to become available before executing wakeup discovery tasks
+   
+[2.3.1 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-2.3.1)   
+[2.3.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-2.3.1)   
+   
 **v2.3.0 (2019.09.12)**
 * Update cURL library to version 7.66.0
 * Fix bug that caused "DVR Service Subscription Required" errors when a storage engine (HDHomeRun SERVIO) is the only DVR authorized device
