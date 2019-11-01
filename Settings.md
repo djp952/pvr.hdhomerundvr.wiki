@@ -11,6 +11,8 @@
 | Prepend season/episode number to episode name in EPG <sup>1</sup> | When set to __`ON`__ the season and episode number of the program will be prepended to the episode name in the EPG. For example `Vampirina - The Plant Predicament; Mummy Mayhem` would become `Vampirina - S01E04 The Plant Predicament; Mummy Mayhem`. | __`OFF`__ |
 | Show DRM protected channels in channel lineups | When set to __`ON`__ channels marked as DRM-protected by the HDHomeRun tuner device(s) will still be listed in the Kodi channel lineups. | __`OFF`__ |
 | Use channel names from tuner device(s) in channel lineups | When set to __`ON`__ the channel names reported to Kodi will be the names provided by the HDHomeRun tuner device(s) instead of the backend EPG data. | __`OFF`__ |
+| Disable specialized Recorded TV category folders | When set to ON Recorded TV episodes with specialized category names (Movies, News, Specials, Sporting Events, etc.) will not be grouped into folders corresponding to those specialized category names. | __`OFF`__ |
+| Append repeat indicators to applicable episode names | When set to ON repeat indicators will be appended to episode names for recordings and EPG listings if the episode aired more than 24 hours after its original air date. | __`OFF`__ |
 | Delete expired date/time recording rules after | Specifies the age at which an expired date/time recording rule (timer rule) will be automatically deleted. Set to __`Never`__ to disable this functionality. | __`1 Day`__ |
    
 > <sup>1</sup> Applicable to Kodi 16 "Jarvis" and Kodi 17 "Krypton" only   
