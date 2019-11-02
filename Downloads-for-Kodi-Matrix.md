@@ -32,9 +32,6 @@
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/raspberrypi.svg]] | armhf | 2.4.0 | [zuki.pvr.hdhomerundvr-raspbian-armhf-matrix-2.4.0.7244.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.0/zuki.pvr.hdhomerundvr-raspbian-armhf-matrix-2.4.0.7244.zip) |
-
 ***
 
 > <sup>1</sup> GNU Linux-based Kodi distributions on the Raspberry Pi 2 and Raspberry Pi 3, such as LibreELEC or OSMC, may also use the GNU Linux ARMv7 (armhf architecture) package.
-   
-> <sup>2</sup> Kodi matrix on Universal Windows Platform does not support installation of binary addons via .ZIP-based addon package files.
