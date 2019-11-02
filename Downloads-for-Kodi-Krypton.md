@@ -3,36 +3,36 @@
 ## Windows
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/windows.svg]] | Win32 | 2.3.1 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-2.3.1.7212.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/zuki.pvr.hdhomerundvr-windows-win32-krypton-2.3.1.7212.zip) |
-| [[images/windows.svg]] | Windows Store | 2.3.1 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-2.3.1.7212.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/zuki.pvr.hdhomerundvr-windows-win32-krypton-2.3.1.7212.zip) |
+| [[images/windows.svg]] | Win32 | 2.4.0 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-2.4.0.7244.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/zuki.pvr.hdhomerundvr-windows-win32-krypton-2.4.0.7244.zip) |
+| [[images/windows.svg]] | Windows Store | 2.4.0 | [zuki.pvr.hdhomerundvr-windows-win32-krypton-2.4.0.7244.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/zuki.pvr.hdhomerundvr-windows-win32-krypton-2.4.0.7244.zip) |
 
 ## Android
 > .ZIP-based addon packages are also available via [Releases page](https://github.com/djp952/pvr.hdhomerundvr/releases) <sup>1</sup>   
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/android.svg]] | ARM | 2.3.1 | [kodi-17.6-zuki.pvr.hdhomerundvr-arm-2.3.1.7212.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/kodi-17.6-zuki.pvr.hdhomerundvr-arm-2.3.1.7212.apk) |
-| [[images/android.svg]] | ARM64 | 2.3.1 | [kodi-17.6-zuki.pvr.hdhomerundvr-aarch64-2.3.1.7212.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/kodi-17.6-zuki.pvr.hdhomerundvr-aarch64-2.3.1.7212.apk) |
+| [[images/android.svg]] | ARM | 2.4.0 | [kodi-17.6-zuki.pvr.hdhomerundvr-arm-2.4.0.7244.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/kodi-17.6-zuki.pvr.hdhomerundvr-arm-2.4.0.7244.apk) |
+| [[images/android.svg]] | ARM64 | 2.4.0 | [kodi-17.6-zuki.pvr.hdhomerundvr-aarch64-2.4.0.7244.apk](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/kodi-17.6-zuki.pvr.hdhomerundvr-aarch64-2.4.0.7244.apk) |
 
 ## GNU Linux
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/linux.svg]] | i686 | 2.3.1 | [zuki.pvr.hdhomerundvr-linux-i686-krypton-2.3.1.7212.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/zuki.pvr.hdhomerundvr-linux-i686-krypton-2.3.1.7212.zip) |
-| [[images/linux.svg]] | x86_64 | 2.3.1 | [zuki.pvr.hdhomerundvr-linux-x86_64-krypton-2.3.1.7212.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/zuki.pvr.hdhomerundvr-linux-x86_64-krypton-2.3.1.7212.zip) |
-| [[images/linux.svg]] | armel | 2.3.1 | [zuki.pvr.hdhomerundvr-linux-armel-krypton-2.3.1.7212.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/zuki.pvr.hdhomerundvr-linux-armel-krypton-2.3.1.7212.zip) |
-| [[images/linux.svg]] | armhf | 2.3.1 | [zuki.pvr.hdhomerundvr-linux-armhf-krypton-2.3.1.7212.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/zuki.pvr.hdhomerundvr-linux-armhf-krypton-2.3.1.7212.zip) |
-| [[images/linux.svg]] | aarch64 | 2.3.1 | [zuki.pvr.hdhomerundvr-linux-aarch64-krypton-2.3.1.7212.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/zuki.pvr.hdhomerundvr-linux-aarch64-krypton-2.3.1.7212.zip) |
+| [[images/linux.svg]] | i686 | 2.4.0 | [zuki.pvr.hdhomerundvr-linux-i686-krypton-2.4.0.7244.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/zuki.pvr.hdhomerundvr-linux-i686-krypton-2.4.0.7244.zip) |
+| [[images/linux.svg]] | x86_64 | 2.4.0 | [zuki.pvr.hdhomerundvr-linux-x86_64-krypton-2.4.0.7244.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/zuki.pvr.hdhomerundvr-linux-x86_64-krypton-2.4.0.7244.zip) |
+| [[images/linux.svg]] | armel | 2.4.0 | [zuki.pvr.hdhomerundvr-linux-armel-krypton-2.4.0.7244.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/zuki.pvr.hdhomerundvr-linux-armel-krypton-2.4.0.7244.zip) |
+| [[images/linux.svg]] | armhf | 2.4.0 | [zuki.pvr.hdhomerundvr-linux-armhf-krypton-2.4.0.7244.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/zuki.pvr.hdhomerundvr-linux-armhf-krypton-2.4.0.7244.zip) |
+| [[images/linux.svg]] | aarch64 | 2.4.0 | [zuki.pvr.hdhomerundvr-linux-aarch64-krypton-2.4.0.7244.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/zuki.pvr.hdhomerundvr-linux-aarch64-krypton-2.4.0.7244.zip) |
 
 ## macOS
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/macos.svg]] | x86_64 | 2.3.1 | [zuki.pvr.hdhomerundvr-osx-x86_64-krypton-2.3.1.7212.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/zuki.pvr.hdhomerundvr-osx-x86_64-krypton-2.3.1.7212.zip) |
+| [[images/macos.svg]] | x86_64 | 2.4.0 | [zuki.pvr.hdhomerundvr-osx-x86_64-krypton-2.4.0.7244.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/zuki.pvr.hdhomerundvr-osx-x86_64-krypton-2.4.0.7244.zip) |
 
 ## Raspberry Pi <sup>2</sup>
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/raspberrypi.svg]] | armhf | 2.3.1 | [zuki.pvr.hdhomerundvr-raspbian-armhf-krypton-2.3.1.7212.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.3.1/zuki.pvr.hdhomerundvr-raspbian-armhf-krypton-2.3.1.7212.zip) |
+| [[images/raspberrypi.svg]] | armhf | 2.4.0 | [zuki.pvr.hdhomerundvr-raspbian-armhf-krypton-2.4.0.7244.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/krypton-2.4.0/zuki.pvr.hdhomerundvr-raspbian-armhf-krypton-2.4.0.7244.zip) |
 
 ***
 
