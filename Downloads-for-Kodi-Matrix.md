@@ -49,4 +49,4 @@
    
 > <sup>2</sup> Kodi matrix on Universal Windows Platform does not support installation of binary addons via .ZIP-based addon package files.
    
-> <sup>3</sup> Kodi matrix on Universal Windows Platform does not yet formally support the ARM architecture.
+> <sup>3</sup> Kodi matrix on Universal Windows Platform is not currently supported.
