@@ -1,5 +1,17 @@
 ## Release History
 
+**v2.4.1 (2019.11.13)**
+* Update cURL library to version 7.67.0
+* (Windows/Linux/Android/OSX) Wait up to 10 seconds for IPv4 network connectivity before executing startup discovery tasks
+* (Linux/OSX) Wait up to one minute for IPv4 network connectivity before executing wakeup discovery tasks
+* (Leia/Matrix) Report a fixed length (32KiB) stream chunk size to Kodi regardless of "DVR stream read chunk size" setting value
+* (Leia/Matrix) Rename "DVR stream read chunk size" advanced setting back to "DVR stream read operation minimum size"
+* Treat "Audio" Recorded TV category mapping as "Series"; avoids creation of "Audio" folder in Recorded TV
+   
+[2.4.1 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-2.4.1)   
+[2.4.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-2.4.1)   
+[2.4.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-2.4.1)   
+   
 **v2.4.0 (2019.11.01)**
 * Update SQLite database engine to version 3.30.1
 * Enforce previously relaxed rules regarding invalid JSON data retrieved from the backend and/or local devices
