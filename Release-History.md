@@ -1,5 +1,10 @@
 ## Release History
-
+   
+**v2.4.1a (2019.11.20)**
+* Update UWP APPX packages to Kodi Leia release 18.5
+   
+[2.4.1a for Kodi 18 "Leia" Universal Windows (UWP) platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-2.4.1a)   
+   
 **v2.4.1 (2019.11.13)**
 * Update cURL library to version 7.67.0
 * (Windows/Linux/Android/OSX) Wait up to 10 seconds for IPv4 network connectivity before executing startup discovery tasks
