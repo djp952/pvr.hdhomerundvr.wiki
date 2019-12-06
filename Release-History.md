@@ -1,5 +1,16 @@
 ## Release History
    
+**v2.4.2 (2019.12.05)**
+* Add dependency on zlib library v1.2.11
+* Add "Use Original Air Date timestamp for Recorded TV programs" setting
+* Enable DEFLATE and GZIP encoding support for backend HTTP data requests
+* Adapt to backend EPG change allowing for more data to be returned per web request
+* Limit EPG data requests to no more than 23.5 hours into the future if no devices with DVR authorization where discovered
+   
+[2.4.2 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-2.4.2)   
+[2.4.2 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-2.4.2)   
+[2.4.2 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-2.4.2)   
+   
 **v2.4.1a (2019.11.20)**
 * Update UWP APPX packages to Kodi Leia release 18.5
    
