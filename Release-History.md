@@ -1,5 +1,21 @@
 ## Release History
    
+**v3.0.0 (2019.12.14)**
+* Add dependency on libxml2 library v2.9.10
+* Switch to incremental database schema versioning rather than tying to the addon version number
+* Switch to Electronic Program Guide (EPG) XMLTV source data (available to DVR subscribers only)
+* Change "Append repeat indicators to applicable episode names" setting to apply only to programs of type EP/SH
+* Remove "Electronic Program Guide (EPG) Metadata" discovery intervals setting
+* Remove "Trigger guide metadata discovery" PVR Client Specific setting
+* Add "Trigger guide listing discovery" PVR Client Specific setting
+* Fix bug in task scheduler that would allow pending tasks to execute after stop signal has been sent
+* Add one-time alert message indicating that DVR authorization is required to access Electronic Program Guide data
+* (Matrix) Rename "Append repeat indicators to applicable episode names" setting to "Append repeat indicators to applicable recording names"
+   
+[3.0.0 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-3.0.0)   
+[3.0.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.0.0)   
+[3.0.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.0.0)   
+   
 **v2.4.2 (2019.12.05)**
 * Add dependency on zlib library v1.2.11
 * Add "Use Original Air Date timestamp for Recorded TV programs" setting
