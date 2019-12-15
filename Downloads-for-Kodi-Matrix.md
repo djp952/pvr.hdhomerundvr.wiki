@@ -3,35 +3,35 @@
 ## Windows
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/windows.svg]] | Win32 | 2.4.2 | [zuki.pvr.hdhomerundvr-windows-win32-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-windows-win32-matrix-2.4.2.7278.zip) |
-| [[images/windows.svg]] | x64 | 2.4.2 | [zuki.pvr.hdhomerundvr-windows-x64-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-windows-x64-matrix-2.4.2.7278.zip) |
+| [[images/windows.svg]] | Win32 | 3.0.0 | [zuki.pvr.hdhomerundvr-windows-win32-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-windows-win32-matrix-3.0.0.7287.zip) |
+| [[images/windows.svg]] | x64 | 3.0.0 | [zuki.pvr.hdhomerundvr-windows-x64-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-windows-x64-matrix-3.0.0.7287.zip) |
 
 ## Android
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/android.svg]] | ARM | 2.4.2 | [zuki.pvr.hdhomerundvr-android-arm-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-android-arm-matrix-2.4.2.7278.zip) |
-| [[images/android.svg]] | ARM64 | 2.4.2 | [zuki.pvr.hdhomerundvr-android-aarch64-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-android-aarch64-matrix-2.4.2.7278.zip) |
-| [[images/android.svg]] | x86 | 2.4.2 | [zuki.pvr.hdhomerundvr-android-x86-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-android-x86-matrix-2.4.2.7278.zip) |
+| [[images/android.svg]] | ARM | 3.0.0 | [zuki.pvr.hdhomerundvr-android-arm-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-android-arm-matrix-3.0.0.7287.zip) |
+| [[images/android.svg]] | ARM64 | 3.0.0 | [zuki.pvr.hdhomerundvr-android-aarch64-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-android-aarch64-matrix-3.0.0.7287.zip) |
+| [[images/android.svg]] | x86 | 3.0.0 | [zuki.pvr.hdhomerundvr-android-x86-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-android-x86-matrix-3.0.0.7287.zip) |
 
 ## GNU Linux
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/linux.svg]] | i686 | 2.4.2 | [zuki.pvr.hdhomerundvr-linux-i686-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-linux-i686-matrix-2.4.2.7278.zip) |
-| [[images/linux.svg]] | x86_64 | 2.4.2 | [zuki.pvr.hdhomerundvr-linux-x86_64-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-linux-x86_64-matrix-2.4.2.7278.zip) |
-| [[images/linux.svg]] | armel | 2.4.2 | [zuki.pvr.hdhomerundvr-linux-armel-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-linux-armel-matrix-2.4.2.7278.zip) |
-| [[images/linux.svg]] | armhf | 2.4.2 | [zuki.pvr.hdhomerundvr-linux-armhf-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-linux-armhf-matrix-2.4.2.7278.zip) |
-| [[images/linux.svg]] | aarch64 | 2.4.2 | [zuki.pvr.hdhomerundvr-linux-aarch64-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-linux-aarch64-matrix-2.4.2.7278.zip) |
+| [[images/linux.svg]] | i686 | 3.0.0 | [zuki.pvr.hdhomerundvr-linux-i686-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-linux-i686-matrix-3.0.0.7287.zip) |
+| [[images/linux.svg]] | x86_64 | 3.0.0 | [zuki.pvr.hdhomerundvr-linux-x86_64-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-linux-x86_64-matrix-3.0.0.7287.zip) |
+| [[images/linux.svg]] | armel | 3.0.0 | [zuki.pvr.hdhomerundvr-linux-armel-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-linux-armel-matrix-3.0.0.7287.zip) |
+| [[images/linux.svg]] | armhf | 3.0.0 | [zuki.pvr.hdhomerundvr-linux-armhf-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-linux-armhf-matrix-3.0.0.7287.zip) |
+| [[images/linux.svg]] | aarch64 | 3.0.0 | [zuki.pvr.hdhomerundvr-linux-aarch64-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-linux-aarch64-matrix-3.0.0.7287.zip) |
 
 ## macOS
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/macos.svg]] | x86_64 | 2.4.2 | [zuki.pvr.hdhomerundvr-osx-x86_64-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-osx-x86_64-matrix-2.4.2.7278.zip) |
+| [[images/macos.svg]] | x86_64 | 3.0.0 | [zuki.pvr.hdhomerundvr-osx-x86_64-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-osx-x86_64-matrix-3.0.0.7287.zip) |
 
 ## Raspberry Pi <sup>1</sup>
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/raspberrypi.svg]] | armhf | 2.4.2 | [zuki.pvr.hdhomerundvr-raspbian-armhf-matrix-2.4.2.7278.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-2.4.2/zuki.pvr.hdhomerundvr-raspbian-armhf-matrix-2.4.2.7278.zip) |
+| [[images/raspberrypi.svg]] | armhf | 3.0.0 | [zuki.pvr.hdhomerundvr-raspbian-armhf-matrix-3.0.0.7287.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.0.0/zuki.pvr.hdhomerundvr-raspbian-armhf-matrix-3.0.0.7287.zip) |
 ***
 
 > <sup>1</sup> GNU Linux-based Kodi distributions on the Raspberry Pi 2 and Raspberry Pi 3, such as LibreELEC or OSMC, may also use the GNU Linux ARMv7 (armhf architecture) package.
