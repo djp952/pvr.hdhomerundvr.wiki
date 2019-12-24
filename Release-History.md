@@ -1,5 +1,18 @@
 ## Release History
    
+**v3.1.0 (2019.12.23)**
+* Revert cURL library to version 7.66.0
+* (Leia/Matrix) Fix bug during stream changes that would fail to report the MIME type and realtime indicator of the new stream properly
+* (Leia/Matrix) Fix bug that could cause "Live Stream creation failed" errors when rapidly changing channels
+* (Leia/Matrix) Fix bug preventing stream read operations from exceeding the "DVR stream read chunk size" setting value
+* Fix bug causing recordings update to trigger twice when "Trigger recording discovery immediately after playback" is enabled
+* Add 5-second delay to application of "Trigger recording discovery immediately after playback" to limit during channel changes
+* Apply "DVR stream read operation minimum size" setting to RTP/UDP streaming operations
+   
+[3.1.0 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-3.1.0)   
+[3.1.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.1.0)   
+[3.1.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.1.0)   
+   
 **v3.0.0 (2019.12.14)**
 * Add dependency on libxml2 library v2.9.10
 * Switch to incremental database schema versioning rather than tying to the addon version number
