@@ -1,5 +1,15 @@
 ## Release History
    
+**v3.1.1 (2020.01.08)**
+* (Windows) Use a BELOW_NORMAL thread priority for the background task scheduler
+* (Leia/Matrix) Remove obsolete MPEG-TS packet filtering implementation when streaming via HTTP
+* (Leia/Matrix) Fix bug preventing recording resume position from being set if recording is in-progress
+* Remove "Use Original Air Date timestamp for Recorded TV programs" setting
+    
+[3.1.1 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-3.1.1)   
+[3.1.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.1.1)   
+[3.1.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.1.1)   
+   
 **v3.1.0 (2019.12.23)**
 * Revert cURL library to version 7.66.0
 * (Leia/Matrix) Fix bug during stream changes that would fail to report the MIME type and realtime indicator of the new stream properly
