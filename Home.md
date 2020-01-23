@@ -32,6 +32,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 
 ## PVR client add-on for Kodi 17 "Krypton"
 > Kodi Krypton 17.0 or higher required, 17.6 recommended  
+> :warning: Discontinued as of version 3.1.1  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
 
