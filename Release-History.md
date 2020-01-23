@@ -1,6 +1,7 @@
 ## Release History
    
 **v3.1.1 (2020.01.08)**
+> :warning: Final release for Kodi 17.x "Krypton"   
 * (Windows) Use a BELOW_NORMAL thread priority for the background task scheduler
 * (Leia/Matrix) Remove obsolete MPEG-TS packet filtering implementation when streaming via HTTP
 * (Leia/Matrix) Fix bug preventing recording resume position from being set if recording is in-progress
