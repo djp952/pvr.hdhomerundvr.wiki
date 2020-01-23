@@ -1,5 +1,7 @@
 [[images/kodi-splash-krypton.png]]
 
+:warning: Support for Kodi 17 "Krypton" has been discontinued as of Version 3.1.1 (2020.01.08)   
+
 ## Windows
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
