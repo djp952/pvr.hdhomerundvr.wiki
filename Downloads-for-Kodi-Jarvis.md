@@ -1,5 +1,7 @@
 [[images/kodi-splash-jarvis.png]]
 
+:warning: Support for Kodi 16 "Jarvis" has been discontinued as of Version 2.2.0   
+
 ## Windows
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
