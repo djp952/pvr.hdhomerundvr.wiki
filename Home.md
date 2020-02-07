@@ -55,7 +55,5 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 
 &nbsp;&nbsp;&nbsp;&nbsp;[__Timers and Timer Rules__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Timers-and-Timer-Rules)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[__Known Issues and Limitations__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Known-Issues-and-Limitations)
-
 &nbsp;&nbsp;&nbsp;&nbsp;[__Settings__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Settings)
 
