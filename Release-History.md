@@ -1,5 +1,14 @@
 ## Release History
    
+**v3.2.1 (2020.03.06)**
+* Update cURL library to version 7.69.0
+* Update libhdhomerun library to version 20200303
+* Add "Disable backend channel logo images" option
+* Add new "Interface" settings category and move options that change how data is displayed from "General" to "Interface"
+    
+[3.2.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.2.1)   
+[3.2.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.2.1)   
+   
 **v3.2.0 (2020.02.07)**
 * Update SQLite database engine to version 3.31.1
 * Update cURL library to version 7.68.0
