@@ -1,5 +1,10 @@
 ## Release History
    
+**v3.2.1a (2020.03.29)**
+* (Matrix) Adapt to Kodi PVR APIs v6.2.0 and v6.3.0
+    
+[3.2.1a for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.2.1a)   
+   
 **v3.2.1 (2020.03.06)**
 * Update cURL library to version 7.69.0
 * Update libhdhomerun library to version 20200303
