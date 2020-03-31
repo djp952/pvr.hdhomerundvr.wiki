@@ -1,4 +1,4 @@
-Copyright (C) 2016-2019 Michael G. Brehm   
+Copyright (C) 2016-2020 Michael G. Brehm   
 Source code is licensed under the [MIT LICENSE](https://opensource.org/licenses/MIT)   
    
 This project is neither affiliated with nor sponsored by SiliconDust USA Inc. or XBMC Foundation.   
