@@ -1,3 +1,10 @@
+#### Accessing the PVR Settings
+* From the Kodi Add-ons browser, select __`My add-ons`__
+* Select __`PVR clients`__
+* Select __`HDHomeRun DVR PVR Client`__
+* Select __`Configure`__
+
+***
 ## General
 > Configures general PVR behavior settings   
    
