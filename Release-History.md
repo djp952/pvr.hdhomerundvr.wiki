@@ -1,5 +1,16 @@
 ## Release History
    
+**v3.2.2 (2020.04.23)**
+* Update cURL library to version 7.69.1
+* Adapt to HDHomeRun RECORD engine 20200318 breaking changes
+* Apply recording rule start and end time padding deltas to the reported start and end times for timer instances
+* Omit reporting of original air date for programs of type News/Current Affairs unless a specific season/episode is specified
+* De-duplicate the list of reported timer instances so that only the first airing of an unrecorded program is shown
+* Add "Disable blocking of DRM protected channel streams" advanced option
+    
+[3.2.2 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.2.2)   
+[3.2.2 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.2.2)   
+   
 **v3.2.1a (2020.03.29)**
 * (Matrix) Adapt to Kodi PVR APIs v6.2.0 and v6.3.0
     
