@@ -1,5 +1,15 @@
 ## Release History
    
+**v3.3.0 (2020.05.01)**
+* Update cURL library to version 7.70.0
+* Refactor recordings database table to utilize HDHomeRun RECORD engine series update identifiers
+* Add "Preferred channel name format" interface setting
+* Remove "Use channel names from tuner device(s) in channel lineups" interface setting
+* Fix bug that could cause HTTP 416 when seeking on a Recorded TV stream that has switched from in*progress to fully recorded
+    
+[3.3.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.3.0)   
+[3.3.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.3.0)   
+   
 **v3.2.2 (2020.04.23)**
 * Update cURL library to version 7.69.1
 * Adapt to HDHomeRun RECORD engine 20200318 breaking changes
