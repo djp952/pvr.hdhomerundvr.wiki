@@ -1,5 +1,10 @@
 ## Release History
    
+**v3.3.0a (2020.05.22)**
+* Update UWP APPX packages to Kodi Leia release 18.7
+   
+[3.3.0a for Kodi 18 "Leia" Universal Windows (UWP) platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.3.0a)   
+   
 **v3.3.0 (2020.05.01)**
 * Update cURL library to version 7.70.0
 * Refactor recordings database table to utilize HDHomeRun RECORD engine series update identifiers
