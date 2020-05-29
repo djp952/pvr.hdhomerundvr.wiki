@@ -1,5 +1,14 @@
 ## Release History
    
+**v3.3.1 (2020.05.28)**
+* Update SQLite database engine to version 3.32.1
+* Fix bug preventing recordings from being loaded when duplicate series identifiers exist
+* Report HDHomeRun device version information in device discovery logs
+* Add "List recent error messages" PVR Client Specific setting
+    
+[3.3.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.3.1)   
+[3.3.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.3.1)   
+   
 **v3.3.0a (2020.05.22)**
 * Update UWP APPX packages to Kodi Leia release 18.7
    
