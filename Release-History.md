@@ -66,8 +66,14 @@
 [3.2.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.2.0)   
 [3.2.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.2.0)   
    
-**v3.1.1 (2020.01.08)**
+**v3.1.2 (2020.07.06)**
 > :warning: Final release for Kodi 17.x "Krypton"   
+* Backport: Adapt to HDHomeRun RECORD engine 20200318 breaking changes
+* Backport: Fix bug that could cause HTTP 416 when seeking on a Recorded TV stream that has switched from in-progress to fully recorded
+    
+[3.1.2 for Kodi 17 "Krypton" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/krypton-3.1.2)   
+   
+**v3.1.1 (2020.01.08)**  
 * (Windows) Use a BELOW_NORMAL thread priority for the background task scheduler
 * (Leia/Matrix) Remove obsolete MPEG-TS packet filtering implementation when streaming via HTTP
 * (Leia/Matrix) Fix bug preventing recording resume position from being set if recording is in-progress
