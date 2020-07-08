@@ -1,5 +1,11 @@
 ## Release History
    
+**v3.3.1a (2020.07.07)**
+* (Matrix) Adapt to Kodi PVR APIs v7.0.0 and v7.0.1
+    
+[3.3.1a for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.3.1a)   
+   
+
 **v3.3.1 (2020.05.28)**
 * Update SQLite database engine to version 3.32.1
 * Fix bug preventing recordings from being loaded when duplicate series identifiers exist
