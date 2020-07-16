@@ -1,10 +1,17 @@
 ## Release History
    
+**v3.3.2 (2020.07.15)**
+* Update SQLite database engine to version 3.32.3
+* Update cURL library to version 7.71.1
+* (Linux/OSX) Enable missing compiler optimization flags during build
+    
+[3.3.2 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.3.2)   
+[3.3.2 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.3.2)   
+   
 **v3.3.1a (2020.07.07)**
 * (Matrix) Adapt to Kodi PVR APIs v7.0.0 and v7.0.1
     
 [3.3.1a for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.3.1a)   
-   
 
 **v3.3.1 (2020.05.28)**
 * Update SQLite database engine to version 3.32.1
