@@ -39,7 +39,7 @@
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/xbox.svg]] | x64 | 3.3.2 | [kodi-18.7-zuki.pvr.hdhomerundvr-x64-3.3.2.7501.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.3.2/kodi-18.7-zuki.pvr.hdhomerundvr-x64-3.3.2.7501.appx)<br>[kodi-18.7-zuki.pvr.hdhomerundvr-x64-3.3.2.7501.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.3.2/kodi-18.7-zuki.pvr.hdhomerundvr-x64-3.3.2.7501.cer) |
+| [[images/xbox.svg]] | x64 | 3.3.2a | [kodi-18.8-zuki.pvr.hdhomerundvr-x64-3.3.2.7514.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.3.2a/kodi-18.8-zuki.pvr.hdhomerundvr-x64-3.3.2.7514.appx)<br>[kodi-18.8-zuki.pvr.hdhomerundvr-x64-3.3.2.7514.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.3.2a/kodi-18.8-zuki.pvr.hdhomerundvr-x64-3.3.2.7514.cer) |
 
 ***
 
