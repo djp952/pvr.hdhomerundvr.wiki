@@ -24,10 +24,11 @@
 | Prepend channel numbers to channel names | When set to __`ON`__ the channel number will be prepended to the channel name when reported to Kodi. For example channel 511 `WBALDT` would become `511 WBALDT`. | __`OFF`__ |
 | Use season/episode number as title for recordings | When set to __`ON`__ the title for recordings will be replaced with the season and episode number when available. For example `The Blacklist (Zarak Mosadek)` would become `S05E18 (Zarak Mosadek)`. | __`OFF`__ |
 | Use backend genre string(s) in Electronic Program Guide (EPG) | When set to __`ON`__ the EPG genre string(s) will be set to the string(s) provided by the backend instead of attempting to map them into Kodi-specific genres. Enabling this option will also disable Kodi's ability to color-code the EPG listings. | __`OFF`__ |
-| Use channel names from tuner device(s) in channel lineups | When set to __`ON`__ the channel names reported to Kodi will be the names provided by the HDHomeRun tuner device(s) instead of the backend EPG data. | __`OFF`__ |
+| Preferred channel name format | Specifies the preferred format of the channel names reported to Kodi. When the selected format is not available a fallback format will be selected automatically. | __`XMLTV station`__ |
 | Disable specialized Recorded TV category folders | When set to __`ON`__ Recorded TV episodes with specialized category names (Movies, News, Specials, Sporting Events, etc.) will not be grouped into folders corresponding to those specialized category names. | __`OFF`__ |
 | Append repeat indicators to applicable episode names | When set to __`ON`__ repeat indicators will be appended to episode names for recordings and EPG listings if the episode aired more than 24 hours after its original air date. | __`OFF`__ |
 | Use Original Air Date timestamp for Recorded TV programs | When set to __`ON`__ the timestamp reported for Recorded TV programs will be set to the Original Air Date timestamp instead of the recording timestamp.  | __`OFF`__ |
+| Report actual start and end times for upcoming timers | When set to __`ON`__ any specified reording rule (Kodi Timer Rule) start and end time padding will be applied to recording rule episodes (Kodi Timers). | __`OFF`__ |
    
 ## Discovery Intervals
 > Specifies the amount of time between refreshes of the PVR data   
@@ -60,6 +61,7 @@
 | Use HTTP cloud-based device discovery | When set to __`ON`__ the PVR will use the cloud-based backend to discover available HDHomeRun devices instead of a UDP broadcast on the local network. | __`OFF`__ |
 | Stream Live TV channels directly from tuner device(s) <sup>1</sup> | When set to __`ON`__ Live TV channels will be streamed directly from an available HDHomeRun tuner device instead of the HDHomeRun RECORD device. Enabling this option will also disable Kodi's ability to perform seek operations. | __`OFF`__ |
 | Preferred tuner streaming protocol | Specifies the preferred network protocol to use when streaming directly from HDHomeRun tuner device(s). When set to __`HTTP`__ the modern HDHomeRun streaming protocol will be used. When set to __`RTP/UDP`__ the legacy HDHomeRun streaming protocol will be used. | __`HTTP`__ |
+| Disable blocking of DRM protected channel streams | When set to __`ON`__ channels marked as DRM protected by the HDHomeRun tuner device(s) will not be blocked from playback attempts. | __`OFF`__ |
 | DVR stream read operation minimum size | Specifies the amount of data Kodi will request as a single chunk of Live TV or Recorded TV streams. | __`4 KiB`__ |
 | Invalidate tuner device authorization codes after | Specifies the amount of time after which cached HDHomeRun tuner device authorization strings will be considered invalid. | __`20 Hours`__ |
    
