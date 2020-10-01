@@ -1,5 +1,14 @@
 ## Release History
    
+**v3.3.3 (2020.09.30)**
+* Update SQLite database engine to version 3.33.0
+* Update cURL library to version 7.72.0
+* (Matrix) Fix bug that reported recording rule start time padding as both the start and end time padding
+* Add "Report actual start and end times for upcoming timers" Interface option
+    
+[3.3.3 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.3.3)   
+[3.3.3 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.3.3)   
+   
 **v3.3.2a (2020.07.28)**
 * Update UWP APPX packages to Kodi Leia release 18.8
    
