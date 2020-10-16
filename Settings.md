@@ -13,7 +13,7 @@
 | Pause discovery tasks while streaming | When set to __`ON`__ the PVR will disable all discovery tasks while a Live TV or Recorded TV stream is in progress. | __`OFF`__ |
 | Trigger recording discovery immediately after playback | When set to __`ON`__ a Recording discovery will be initiated immediately after any Live TV or Recorded TV stream has ended. | __`OFF`__ |
 | Show DRM protected channels in channel lineups | When set to __`ON`__ channels marked as DRM-protected by the HDHomeRun tuner device(s) will still be listed in the Kodi channel lineups. | __`OFF`__ |
-| Disable backend channel logo images | When set to __`ON`__ a Recording discovery will be initiated immediately after any Live TV or Recorded TV stream has ended. | __`OFF`__ |
+| Disable backend channel logo images | When set to __`ON`__ the channel logo images provided by the backend will not be made available to Kodi. | __`OFF`__ |
 | Delete expired date/time recording rules after | Specifies the age at which an expired date/time recording rule (timer rule) will be automatically deleted. Set to __`Never`__ to disable this functionality. | __`1 Day`__ |
    
 ## Interface
