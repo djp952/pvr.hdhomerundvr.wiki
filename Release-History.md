@@ -1,5 +1,10 @@
 ## Release History
    
+**v3.3.3a (2020.10.26)**
+* Update UWP APPX packages to Kodi Leia release 18.9
+   
+[3.3.3a for Kodi 18 "Leia" Universal Windows (UWP) platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.3.3a)   
+   
 **v3.3.3 (2020.09.30)**
 * Update SQLite database engine to version 3.33.0
 * Update cURL library to version 7.72.0
