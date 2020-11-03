@@ -26,12 +26,3 @@
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
 | [[images/macos.svg]] | x86_64 | 3.3.3 | [zuki.pvr.hdhomerundvr-osx-x86_64-matrix-3.3.3.7578.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.3.3/zuki.pvr.hdhomerundvr-osx-x86_64-matrix-3.3.3.7578.zip) |
-
-## Raspberry Pi <sup>1</sup>
-
-| Platform | Arch | Version | Download |
-| :---: | :---: | :---: | :--- |
-| [[images/raspberrypi.svg]] | armhf | 3.3.3 | [zuki.pvr.hdhomerundvr-raspbian-armhf-matrix-3.3.3.7578.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.3.3/zuki.pvr.hdhomerundvr-raspbian-armhf-matrix-3.3.3.7578.zip) |
-***
-
-> <sup>1</sup> GNU Linux-based Kodi distributions on the Raspberry Pi 2 and Raspberry Pi 3, such as LibreELEC or OSMC, may also use the GNU Linux ARMv7 (armhf architecture) package.
