@@ -15,14 +15,14 @@ Legacy HDHomeRun tuners that do not support the HTTP API will not be accessible 
 Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently supported for any Kodi version.
 
 ## PVR client add-on for Kodi 19 "Matrix"
-> Kodi Matrix 19.0 Nightly Build required 
+> Kodi Matrix 19.0 Alpha 3 required 
 
-[[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]   
+[[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]]   
 
 **[[Downloads|Downloads for Kodi Matrix]]**   
 
 ## PVR client add-on for Kodi 18 "Leia"
-> Kodi Leia 18.0 or higher required, 18.7 recommended  
+> Kodi Leia 18.0 or higher required, 18.9 recommended  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]] [[images/xbox-small.svg]]   
 
