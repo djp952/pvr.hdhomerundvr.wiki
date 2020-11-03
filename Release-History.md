@@ -1,7 +1,12 @@
 ## Release History
    
+**v3.3.3a (2020.11.03)**
+* (Matrix) Adapt to Kodi Matrix Alpha 3 release changes
+   
+[3.3.3a for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.3.3a)   
+   
 **v3.3.3a (2020.10.26)**
-* Update UWP APPX packages to Kodi Leia release 18.9
+* (Leia) Update UWP APPX packages to Kodi Leia release 18.9
    
 [3.3.3a for Kodi 18 "Leia" Universal Windows (UWP) platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.3.3a)   
    
