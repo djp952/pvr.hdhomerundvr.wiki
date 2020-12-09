@@ -1,5 +1,13 @@
 ## Release History
    
+**v3.3.4 (2020.12.09)**
+* Update SQLite database engine to version 3.34.0
+* Update cURL library to version 7.74.0
+* (Linux) Retarget ARMEL build to require ARMv6 architecture
+    
+[3.3.4 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.3.4)   
+[3.3.4 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.3.4)  
+
 **v3.3.3a (2020.11.03)**
 * (Matrix) Adapt to Kodi Matrix Alpha 3 release changes
    
