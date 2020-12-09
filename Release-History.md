@@ -1,5 +1,3 @@
-## Release History
-   
 **v3.3.4 (2020.12.09)**
 * Update SQLite database engine to version 3.34.0
 * Update cURL library to version 7.74.0
