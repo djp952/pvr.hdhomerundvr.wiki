@@ -1,3 +1,8 @@
+**v3.3.4a (2021.01.11)**
+* (Matrix) Adapt to PVR API v7.1.0
+    
+[3.3.4a for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.3.4a)  
+
 **v3.3.4 (2020.12.09)**
 * Update SQLite database engine to version 3.34.0
 * Update cURL library to version 7.74.0
