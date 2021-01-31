@@ -1,8 +1,21 @@
+**v3.4.0 (2021.01.30)**
+* Update libhdhomerun library to version 20201023
+* Update SQLite database engine to version 3.34.1
+* Add "Export discovery diagnostic data" PVR Client Specific setting
+* Add "HEVC Channels" channel group
+* Add support for persistent Recorded TV watched/unwatched (play count) flags
+* Change "DVR stream read operation minimum size" advanced option to default to "Automatic" and allow for an updated range of 4KiB to 64KiB
+* Replace forward slash characters with hyphen characters in Recorded TV folder names to work around Kodi limitation
+* Trigger an XMLTV reload operation during startup if there are missing channel(s) in the Electronic Program Guide (EPG) listings
+    
+[3.4.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.4.0)   
+[3.4.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.4.0)  
+   
 **v3.3.4a (2021.01.11)**
 * (Matrix) Adapt to PVR API v7.1.0
     
 [3.3.4a for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-3.3.4a)  
-
+   
 **v3.3.4 (2020.12.09)**
 * Update SQLite database engine to version 3.34.0
 * Update cURL library to version 7.74.0
