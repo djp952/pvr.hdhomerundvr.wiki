@@ -33,7 +33,7 @@
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/xbox.svg]] | ARM | 3.4.0 | [kodi-19.0-zuki.pvr.hdhomerundvr-arm-3.4.0.7700.msix](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.4.0/kodi-19.0-zuki.pvr.hdhomerundvr-arm-3.4.0.7700.msix)<br>[kodi-19.0-zuki.pvr.hdhomerundvr-x64-3.4.0.7700.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.4.0/kodi-19.0-zuki.pvr.hdhomerundvr-arm-3.4.0.7700.cer) |
+| [[images/xbox.svg]] | ARM | 3.4.0 | [kodi-19.0-zuki.pvr.hdhomerundvr-arm-3.4.0.7700.msix](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.4.0/kodi-19.0-zuki.pvr.hdhomerundvr-arm-3.4.0.7700.msix)<br>[kodi-19.0-zuki.pvr.hdhomerundvr-arm-3.4.0.7700.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.4.0/kodi-19.0-zuki.pvr.hdhomerundvr-arm-3.4.0.7700.cer) |
 | [[images/xbox.svg]] | Win32 | 3.4.0 | [kodi-19.0-zuki.pvr.hdhomerundvr-win32-3.4.0.7700.msix](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.4.0/kodi-19.0-zuki.pvr.hdhomerundvr-win32-3.4.0.7700.msix)<br>[kodi-19.0-zuki.pvr.hdhomerundvr-win32-3.4.0.7700.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.4.0/kodi-19.0-zuki.pvr.hdhomerundvr-win32-3.4.0.7700.cer) |
 | [[images/xbox.svg]] | x64 | 3.4.0 | [kodi-19.0-zuki.pvr.hdhomerundvr-x64-3.4.0.7700.msix](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.4.0/kodi-19.0-zuki.pvr.hdhomerundvr-x64-3.4.0.7700.msix)<br>[kodi-19.0-zuki.pvr.hdhomerundvr-x64-3.4.0.7700.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/matrix-3.4.0/kodi-19.0-zuki.pvr.hdhomerundvr-x64-3.4.0.7700.cer) |
 
