@@ -1,3 +1,15 @@
+**v3.4.1 / v4.4.1 (2021.02.06)**
+* (Leia) Enable in-place addon migration during installation of Kodi Matrix RC1 or later
+* (Matrix) Increment major version number to allow for in-place updates when Kodi version changes
+* Fix bug that allowed startup tasks to execute out of order on systems with a low precision system clock
+* Fix bug that caused all EPG data to be resent to Kodi during startup regardless of a detected change to the data
+* Fix bug that caused "Timer Deleted" toast messages for timers associated with an existing recording
+* Reduce the amount of discovery event logging
+    
+[3.4.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.4.1)   
+[4.4.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.4.1)  
+   
+
 **v3.4.0 (2021.01.30)**
 * Update libhdhomerun library to version 20201023
 * Update SQLite database engine to version 3.34.1
