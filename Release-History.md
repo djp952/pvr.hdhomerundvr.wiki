@@ -1,3 +1,8 @@
+**v4.4.1a (2021.02.19)**
+* (Matrix) Update Univeral Windows (UWP) .MSIX packages for Matrix 19.0
+    
+[4.4.1a for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.4.1a)  
+   
 **v3.4.1 / v4.4.1 (2021.02.06)**
 * (Leia) Enable in-place addon migration during installation of Kodi Matrix RC1 or later
 * (Matrix) Increment major version number to allow for in-place updates when Kodi version changes
