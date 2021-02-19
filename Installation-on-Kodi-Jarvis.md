@@ -1,5 +1,7 @@
 [[images/kodi-splash-jarvis.png]]
 
+:warning: Support for Kodi 16 "Jarvis" has been discontinued as of Version 2.2.0 (2019.07.20)   
+
 ## .ZIP ADD-ON PACKAGES
 [[images/windows-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]   
 
