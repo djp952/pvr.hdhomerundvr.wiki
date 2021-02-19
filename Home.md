@@ -27,7 +27,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]] [[images/xbox-small.svg]]   
 
 **[[Installation Instructions|Installation on Kodi Leia]]**   
-**[[Downloads|Downloads for Kodi Leia]]**   
+**[[Downloads|Downloads for Kodi Leia (18.x)]]**   
 
 ## PVR client add-on for Kodi 17 "Krypton"
 > Kodi Krypton 17.0 or higher required, 17.6 recommended  
@@ -36,7 +36,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
 
 **[[Installation Instructions|Installation on Kodi Krypton]]**   
-**[[Downloads|Downloads for Kodi Krypton]]**   
+**[[Downloads|Downloads for Kodi Krypton (17.x)]]**   
 
 ## PVR client add-on for Kodi 16 "Jarvis"
 > Kodi Jarvis 16.1 required  
@@ -45,7 +45,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
 
 **[[Installation Instructions|Installation on Kodi Jarvis]]**   
-**[[Downloads|Downloads for Kodi Jarvis]]**   
+**[[Downloads|Downloads for Kodi Jarvis (16.x)]]**   
 
 ## Additional Documentation
 &nbsp;&nbsp;&nbsp;&nbsp;[__Release History__](https://github.com/djp952/pvr.hdhomerundvr/wiki/Release-History)
