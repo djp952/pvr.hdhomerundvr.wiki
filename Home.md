@@ -15,7 +15,7 @@ Legacy HDHomeRun tuners that do not support the HTTP API will not be accessible 
 Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently supported for any Kodi version.
 
 ## PVR client add-on for Kodi 19 "Matrix"
-> Kodi Matrix 19.0 Release Candidate 1 or higher required
+> Kodi Matrix 19.0 or higher required
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/xbox-small.svg]]     
 
