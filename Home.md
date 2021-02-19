@@ -26,7 +26,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]] [[images/xbox-small.svg]]   
 
-**[[Installation Instructions|Installation on Kodi Leia]]**   
+**[[Installation Instructions|Installation on Kodi Leia (18.x)]]**   
 **[[Downloads|Downloads for Kodi Leia (18.x)]]**   
 
 ## PVR client add-on for Kodi 17 "Krypton"
@@ -35,7 +35,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
 
-**[[Installation Instructions|Installation on Kodi Krypton]]**   
+**[[Installation Instructions|Installation on Kodi Krypton (17.x)]]**   
 **[[Downloads|Downloads for Kodi Krypton (17.x)]]**   
 
 ## PVR client add-on for Kodi 16 "Jarvis"
@@ -44,7 +44,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]  
 
-**[[Installation Instructions|Installation on Kodi Jarvis]]**   
+**[[Installation Instructions|Installation on Kodi Jarvis (16.x)]]**   
 **[[Downloads|Downloads for Kodi Jarvis (16.x)]]**   
 
 ## Additional Documentation
