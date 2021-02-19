@@ -1,5 +1,7 @@
 [[images/kodi-splash-krypton.png]]
 
+:warning: Support for Kodi 17 "Krypton" has been discontinued as of Version 3.1.2 (2020.07.06)  
+
 ## .ZIP ADD-ON PACKAGES
 [[images/windows-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]]   
 
