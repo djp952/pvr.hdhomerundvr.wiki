@@ -19,14 +19,15 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/xbox-small.svg]]     
 
-**[[Downloads|Downloads for Kodi Matrix]]**   
+**[[Installation Instructions|Installation on Kodi Leia (18.x)]]**   
+**[[Downloads|Downloads for Kodi Matrix (19.x)]]**   
 
 ## PVR client add-on for Kodi 18 "Leia"
 > Kodi Leia 18.0 or higher required, 18.9 recommended  
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]] [[images/xbox-small.svg]]   
 
-**[[Installation Instructions|Installation on Kodi Leia (18.x)]]**   
+**[[Installation Instructions|Installation on Kodi Matrix (19.x)]]**   
 **[[Downloads|Downloads for Kodi Leia (18.x)]]**   
 
 ## PVR client add-on for Kodi 17 "Krypton"
