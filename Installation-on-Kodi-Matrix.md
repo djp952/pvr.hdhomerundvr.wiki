@@ -11,7 +11,7 @@
 | __Navigate back to `HOME` and select `Add-ons`__ | [[images/install-matrix/addons.png]] |
 | __Select `Add-on browser`__ | [[images/install-matrix/addons-addonbrowser.png]] |
 | __Select `Install from zip file`__ | [[images/install-matrix/addonbrowser-installfromzip.png]] |
-| __Select `Yes` to the issued Warning! message__ | [[images/install-matrix/addons-addonbrowser-warning.png]] |
+| __Select `Yes` to the issued `Warning!` message__ | [[images/install-matrix/addons-addonbrowser-warning.png]] |
 | __Navigate to the location of the `.zip` file and select it__ | [[images/install-matrix/zipfile-select.png]] |
 | __Navigate back to `HOME` and verify that `TV` is now accessible__ | [[images/install-matrix/tv-enabled.png]] |
 
