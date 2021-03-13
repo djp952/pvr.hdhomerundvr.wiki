@@ -26,9 +26,13 @@
 | Use backend genre string(s) in Electronic Program Guide (EPG) | When set to __`ON`__ the EPG genre string(s) will be set to the string(s) provided by the backend instead of attempting to map them into Kodi-specific genres. Enabling this option will also disable Kodi's ability to color-code the EPG listings. | __`OFF`__ |
 | Preferred channel name format | Specifies the preferred format of the channel names reported to Kodi. When the selected format is not available a fallback format will be selected automatically. | __`XMLTV station`__ |
 | Disable specialized Recorded TV category folders | When set to __`ON`__ Recorded TV episodes with specialized category names (Movies, News, Specials, Sporting Events, etc.) will not be grouped into folders corresponding to those specialized category names. | __`OFF`__ |
-| Append repeat indicators to applicable episode names | When set to __`ON`__ repeat indicators will be appended to episode names for recordings and EPG listings if the episode aired more than 24 hours after its original air date. | __`OFF`__ |
+| Append repeat indicators to applicable episode names <sup>1</sup> | When set to __`ON`__ repeat indicators will be appended to episode names for recordings and EPG listings if the episode aired more than 24 hours after its original air date. | __`OFF`__ |
+| Append repeat indicators to applicable episode names <sup>2</sup> | When set to __`ON`__ repeat indicators will be appended to recording episode names if the recording is not flagged as the first airing. | __`OFF`__ |
 | Use Original Air Date timestamp for Recorded TV programs | When set to __`ON`__ the timestamp reported for Recorded TV programs will be set to the Original Air Date timestamp instead of the recording timestamp.  | __`OFF`__ |
 | Report actual start and end times for upcoming timers | When set to __`ON`__ any specified reording rule (Kodi Timer Rule) start and end time padding will be applied to recording rule episodes (Kodi Timers). | __`OFF`__ |
+   
+> <sup>1</sup> Kodi 18 "Leia" only   
+> <sup>2</sup> Kodi 19 "Matrix" only   
    
 ## Discovery Intervals
 > Specifies the amount of time between refreshes of the PVR data   
