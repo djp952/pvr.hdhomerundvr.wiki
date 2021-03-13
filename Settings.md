@@ -57,6 +57,15 @@
 | CUT indicator start time padding | Specifies the amount of time to artificially add to each entry present in the Edit Decision List (EDL) file. | __`0`__ |
 | CUT indicator end time padding | Specifies the amount of time to artificially subtract from each entry present in the Edit Decision List (EDL) file.  | __`0`__ |
    
+## Radio Channels
+> Configures Radio Channel mapping support   
+   
+| Setting | Description | Default |
+| :-- | :-- | :--: |
+| Enable Radio channel mappings | When set to __`ON`__ any channel numbers/ranges specified in the Radio channel mapping file will be moved from TV to Radio in Kodi. | __`OFF`__ |
+| Radio channel mapping file | Specifies the path to the Radio channel mapping file. This is a text file that lists either individual channel numbers `("4.1", "1800")` or a range of channel numbers `("4.1-4.3", "1800-1899")` to be moved from TV to Radio in Kodi. List one channel number or one channel range in each line of the file. | __`NOT SPECIFIED`__ |
+| Suppress video streams during playback | When set to __`ON`__ any video streams associated with a mapped Radio channel will be suppressed during playback.  | __`OFF`__ |
+   
 ## Advanced
 > Configures advanced PVR settings   
    
