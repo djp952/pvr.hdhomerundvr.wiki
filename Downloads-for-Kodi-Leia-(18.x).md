@@ -3,35 +3,35 @@
 ## Windows
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/windows.svg]] | Win32 | 3.4.1 | [zuki.pvr.hdhomerundvr-windows-win32-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-windows-win32-leia-3.4.1.7707.zip) |
-| [[images/windows.svg]] | x64 | 3.4.1 | [zuki.pvr.hdhomerundvr-windows-x64-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-windows-x64-leia-3.4.1.7707.zip) |
+| [[images/windows.svg]] | Win32 | 3.5.0 | [zuki.pvr.hdhomerundvr-windows-win32-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-windows-win32-leia-3.5.0.7745.zip) |
+| [[images/windows.svg]] | x64 | 3.5.0 | [zuki.pvr.hdhomerundvr-windows-x64-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-windows-x64-leia-3.5.0.7745.zip) |
 
 ## Android
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/android.svg]] | ARM | 3.4.1 | [zuki.pvr.hdhomerundvr-android-arm-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-android-arm-leia-3.4.1.7707.zip) |
-| [[images/android.svg]] | ARM64 | 3.4.1 | [zuki.pvr.hdhomerundvr-android-aarch64-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-android-aarch64-leia-3.4.1.7707.zip) |
-| [[images/android.svg]] | x86 | 3.4.1 | [zuki.pvr.hdhomerundvr-android-x86-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-android-x86-leia-3.4.1.7707.zip) |
+| [[images/android.svg]] | ARM | 3.5.0 | [zuki.pvr.hdhomerundvr-android-arm-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-android-arm-leia-3.5.0.7745.zip) |
+| [[images/android.svg]] | ARM64 | 3.5.0 | [zuki.pvr.hdhomerundvr-android-aarch64-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-android-aarch64-leia-3.5.0.7745.zip) |
+| [[images/android.svg]] | x86 | 3.5.0 | [zuki.pvr.hdhomerundvr-android-x86-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-android-x86-leia-3.5.0.7745.zip) |
 
 ## GNU Linux
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/linux.svg]] | i686 | 3.4.1 | [zuki.pvr.hdhomerundvr-linux-i686-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-linux-i686-leia-3.4.1.7707.zip) |
-| [[images/linux.svg]] | x86_64 | 3.4.1 | [zuki.pvr.hdhomerundvr-linux-x86_64-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-linux-x86_64-leia-3.4.1.7707.zip) |
-| [[images/linux.svg]] | armel | 3.4.1 | [zuki.pvr.hdhomerundvr-linux-armel-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-linux-armel-leia-3.4.1.7707.zip) |
-| [[images/linux.svg]] | armhf | 3.4.1 | [zuki.pvr.hdhomerundvr-linux-armhf-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-linux-armhf-leia-3.4.1.7707.zip) |
-| [[images/linux.svg]] | aarch64 | 3.4.1 | [zuki.pvr.hdhomerundvr-linux-aarch64-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-linux-aarch64-leia-3.4.1.7707.zip) |
+| [[images/linux.svg]] | i686 | 3.5.0 | [zuki.pvr.hdhomerundvr-linux-i686-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-linux-i686-leia-3.5.0.7745.zip) |
+| [[images/linux.svg]] | x86_64 | 3.5.0 | [zuki.pvr.hdhomerundvr-linux-x86_64-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-linux-x86_64-leia-3.5.0.7745.zip) |
+| [[images/linux.svg]] | armel | 3.5.0 | [zuki.pvr.hdhomerundvr-linux-armel-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-linux-armel-leia-3.5.0.7745.zip) |
+| [[images/linux.svg]] | armhf | 3.5.0 | [zuki.pvr.hdhomerundvr-linux-armhf-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-linux-armhf-leia-3.5.0.7745.zip) |
+| [[images/linux.svg]] | aarch64 | 3.5.0 | [zuki.pvr.hdhomerundvr-linux-aarch64-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-linux-aarch64-leia-3.5.0.7745.zip) |
 
 ## macOS
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/macos.svg]] | x86_64 | 3.4.1 | [zuki.pvr.hdhomerundvr-osx-x86_64-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-osx-x86_64-leia-3.4.1.7707.zip) |
+| [[images/macos.svg]] | x86_64 | 3.5.0 | [zuki.pvr.hdhomerundvr-osx-x86_64-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-osx-x86_64-leia-3.5.0.7745.zip) |
 
 ## Raspberry Pi <sup>1</sup>
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/raspberrypi.svg]] | armhf | 3.4.1 | [zuki.pvr.hdhomerundvr-raspbian-armhf-leia-3.4.1.7707.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/zuki.pvr.hdhomerundvr-raspbian-armhf-leia-3.4.1.7707.zip) |
+| [[images/raspberrypi.svg]] | armhf | 3.5.0 | [zuki.pvr.hdhomerundvr-raspbian-armhf-leia-3.5.0.7745.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/zuki.pvr.hdhomerundvr-raspbian-armhf-leia-3.5.0.7745.zip) |
 
 ## Universal Windows Platform
 > Windows 10 in S Mode is not supported   
@@ -39,7 +39,7 @@
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/xbox.svg]] | x64 | 3.4.1 | [kodi-18.9-zuki.pvr.hdhomerundvr-x64-3.4.1.7707.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/kodi-18.9-zuki.pvr.hdhomerundvr-x64-3.4.1.7707.appx)<br>[kodi-18.9-zuki.pvr.hdhomerundvr-x64-3.4.1.7707.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.4.1/kodi-18.9-zuki.pvr.hdhomerundvr-x64-3.4.1.7707.cer) |
+| [[images/xbox.svg]] | x64 | 3.5.0 | [kodi-18.9-zuki.pvr.hdhomerundvr-x64-3.5.0.7745.appx](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/kodi-18.9-zuki.pvr.hdhomerundvr-x64-3.5.0.7745.appx)<br>[kodi-18.9-zuki.pvr.hdhomerundvr-x64-3.5.0.7745.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/leia-3.5.0/kodi-18.9-zuki.pvr.hdhomerundvr-x64-3.5.0.7745.cer) |
 
 ***
 
