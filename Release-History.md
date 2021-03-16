@@ -1,3 +1,20 @@
+**v3.5.0 / v4.5.0 (2021.03.16)**
+* Update SQLite database engine to version 3.35.1
+* Update cURL library to version 7.75.0
+* Fix bug that could cause unnecessary triggering of both channel and channel group updates
+* Fix race condition that could cause a "Database is locked" error to be logged during Kodi startup
+* Fix bug preventing timers and timer rules from updating when Kodi Guide 'Future days to display' setting has changed
+* Add new "Radio Channels" settings category and associated options to enable radio channel mapping
+* (Leia) Adjust reported Electronic Program Guide (EPG) original air values based on the system time zone
+* (Matrix) Fix bug preventing Electronic Program Guide (EPG) data from updating when Kodi Guide 'Future days to display' setting has changed
+* (Matrix) Fix bug preventing Electronic Program Guide (EPG) entries from being flagged as new
+* (Matrix) Omit reporting of new indicator for programs of type News/Current Affairs unless a specific season/episode is specified
+* (Matrix) Rename "Append repeat indicators to applicable recording names" Interface option to "Append repeat indicators to Recorded TV episode names"
+* (Matrix) Add new "Append repeat indicators to EPG episode names" Interface option
+    
+[3.5.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.5.0)   
+[4.5.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.5.0)  
+   
 **v4.4.1a (2021.02.19)**
 * (Matrix) Update Univeral Windows (UWP) .MSIX packages for Matrix 19.0
     
@@ -14,7 +31,6 @@
 [3.4.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.4.1)   
 [4.4.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.4.1)  
    
-
 **v3.4.0 (2021.01.30)**
 * Update libhdhomerun library to version 20201023
 * Update SQLite database engine to version 3.34.1
