@@ -31,4 +31,4 @@ In this example, the following channels will be mapped to Radio: 4.4 (OTA), 5.3 
 ### Suppressing the video stream for mapped channels
 The addon provides an option to also suppress the video stream(s) detected on any TV channels mapped as Radio. Enabling this option turns on an MPEG-TS packet filter in the addon that will apply to both Live and Recorded content associated with the mapped channel. This packet filter **does not** modify any Recorded content, it is applied during playback only.
 
-The packet filter monitors the incoming MPEG-TS data and manipulates the Program Map Table (PMT) to invalidate the video Elementary Stream (ES) data, and replaces all packets associated with a video stream with NULL packets.
+The packet filter monitors the incoming MPEG-TS transport stream and manipulates the Program Map Table (PMT) to invalidate the video Elementary Stream (ES) data, and then replaces all packets associated with a detected video stream with NULL packets.
