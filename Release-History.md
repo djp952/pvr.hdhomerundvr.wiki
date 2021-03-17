@@ -4,9 +4,9 @@
 * Fix bug that could cause unnecessary triggering of both channel and channel group updates
 * Fix race condition that could cause a "Database is locked" error to be logged during Kodi startup
 * Fix bug preventing timers and timer rules from updating when Kodi Guide 'Future days to display' setting has changed
+* Fix bug preventing Electronic Program Guide (EPG) data from updating when Kodi Guide 'Future days to display' setting has changed
 * Add new "Radio Channels" settings category and associated options to enable radio channel mapping
 * (Leia) Adjust reported Electronic Program Guide (EPG) original air values based on the system time zone
-* (Matrix) Fix bug preventing Electronic Program Guide (EPG) data from updating when Kodi Guide 'Future days to display' setting has changed
 * (Matrix) Fix bug preventing Electronic Program Guide (EPG) entries from being flagged as new
 * (Matrix) Omit reporting of new indicator for programs of type News/Current Affairs unless a specific season/episode is specified
 * (Matrix) Rename "Append repeat indicators to applicable recording names" Interface option to "Append repeat indicators to Recorded TV episode names"
