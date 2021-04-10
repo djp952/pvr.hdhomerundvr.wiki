@@ -1,3 +1,13 @@
+[**Build 7769 - v3.5.1 / v4.5.1 (2021.04.09)**](https://github.com/djp952/pvr.hdhomerundvr/discussions/79)
+* Update SQLite database engine to version 3.35.4
+* Update cURL library to version 7.76.0
+* Fix bug preventing timer rules assigned a specific channel number to be changed back to 'Any channel'
+* Change how start and end times are reported for Record series timer rules so they show as 'Any day at any time'
+* (Matrix) Apply workaround for Kodi error 'In order to add/update a timer the end date and time...' when editing a Record series rule
+    
+[3.5.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.5.1)   
+[4.5.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.5.1)  
+   
 [**Build 7745 - v3.5.0 / v4.5.0 (2021.03.16)**](https://github.com/djp952/pvr.hdhomerundvr/discussions/76)
 * Update SQLite database engine to version 3.35.1
 * Update cURL library to version 7.75.0
