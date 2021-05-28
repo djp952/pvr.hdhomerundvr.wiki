@@ -1,3 +1,14 @@
+[**Build 7817 - v3.5.2 / v4.5.2 (2021.05.27)**](https://github.com/djp952/pvr.hdhomerundvr/discussions/81)
+* Update SQLite database engine to version 3.35.5
+* Update cURL library to version 7.77.0
+* Prevent recording rule padding values from exceeding specified limits (1 hour for start padding, 3 hours for end padding)
+* Fix bug that incorrectly set recording rule padding values to 30 seconds instead of zero seconds when specified as "0 min" in Kodi
+* (Matrix) Fix "Unable to resolve timer type" errors reported in Kodi log when adding recording rules due to missing timer capabilities flag
+* Apply channel logo image associated with a recording as the icon for that recording when available
+    
+[3.5.2 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.5.2)   
+[4.5.2 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.5.2)  
+   
 [**Build 7769 - v3.5.1 / v4.5.1 (2021.04.09)**](https://github.com/djp952/pvr.hdhomerundvr/discussions/79)
 * Update SQLite database engine to version 3.35.4
 * Update cURL library to version 7.76.0
