@@ -1,4 +1,5 @@
-[**Build 7908 - v3.6.0 / v4.6.0 (2021.08.26)**](https://github.com/djp952/pvr.hdhomerundvr/discussions/83) (Click for Release Notes)
+**Build 7908 - v3.6.0 / v4.6.0 (2021.08.26)**   
+[Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/83)
 * Update SQLite database engine to version 3.36.0
 * Update cURL library to version 7.78.0
 * Fix bug causing full refresh of guide data during startup if there are 'Unknown' channels in the lineup
@@ -10,7 +11,8 @@
 [3.6.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.6.0)   
 [4.6.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.6.0)  
    
-[**Build 7817 - v3.5.2 / v4.5.2 (2021.05.27)**](https://github.com/djp952/pvr.hdhomerundvr/discussions/81) (Click for Release Notes)
+**Build 7817 - v3.5.2 / v4.5.2 (2021.05.27)**   
+[Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/81)
 * Update SQLite database engine to version 3.35.5
 * Update cURL library to version 7.77.0
 * Prevent recording rule padding values from exceeding specified limits (1 hour for start padding, 3 hours for end padding)
@@ -21,7 +23,8 @@
 [3.5.2 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.5.2)   
 [4.5.2 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.5.2)  
    
-[**Build 7769 - v3.5.1 / v4.5.1 (2021.04.09)**](https://github.com/djp952/pvr.hdhomerundvr/discussions/79) (Click for Release Notes)
+**Build 7769 - v3.5.1 / v4.5.1 (2021.04.09)**   
+[Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/79)
 * Update SQLite database engine to version 3.35.4
 * Update cURL library to version 7.76.0
 * Fix bug preventing timer rules assigned a specific channel number to be changed back to 'Any channel'
@@ -31,7 +34,8 @@
 [3.5.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.5.1)   
 [4.5.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.5.1)  
    
-[**Build 7745 - v3.5.0 / v4.5.0 (2021.03.16)**](https://github.com/djp952/pvr.hdhomerundvr/discussions/76) (Click for Release Notes)
+**Build 7745 - v3.5.0 / v4.5.0 (2021.03.16)**   
+[Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/76)
 * Update SQLite database engine to version 3.35.1
 * Update cURL library to version 7.75.0
 * Fix bug that could cause unnecessary triggering of both channel and channel group updates
