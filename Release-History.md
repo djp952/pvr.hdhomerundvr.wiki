@@ -2,7 +2,7 @@
 * Update SQLite database engine to version 3.36.0
 * Update cURL library to version 7.78.0
 * Fix bug causing full refresh of guide data during startup if there are 'Unknown' channels in the lineup
-* Fix bug causing the static PVR connection string 'api.hdhomerun.com' to not appear in the Kodi 'PVR info' overlay
+* (Matrix) Fix bug causing the static PVR connection string 'api.hdhomerun.com' to not appear in the Kodi 'PVR info' overlay
 * (Matrix) Add reporting of Live TV tuner signal status information
 * (Matrix) Add new "Disable reporting of active Live TV tuner signal status" Interface option
 * Remove defunct 'Demo Channels' channel group
