@@ -1,5 +1,5 @@
 **Build 7955 - v3.7.0 / v4.7.0 (2021.10.12)**   
-[Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/84)
+[Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/86)
 * Update cURL library to version 7.79.1
 * Update libxml2 library to version 2.9.11
 * Add support for legacy HDHomeRun tuner devices
