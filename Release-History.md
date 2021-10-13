@@ -1,3 +1,14 @@
+**Build 7955 - v3.7.0 / v4.7.0 (2021.10.12)**   
+[Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/84)
+* Update cURL library to version 7.79.1
+* Update libxml2 library to version 2.9.11
+* Add support for legacy HDHomeRun tuner devices
+* Change timer rule duplicate prevention name 'Record only new episodes' to 'Record new episodes only'
+* Change timer rule duplicate prevention name 'Record only recent episodes' to 'Record current season episodes only'
+
+[3.7.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.7.0)   
+[4.7.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.7.0)  
+   
 **Build 7908 - v3.6.0 / v4.6.0 (2021.08.26)**   
 [Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/83)
 * Update SQLite database engine to version 3.36.0
