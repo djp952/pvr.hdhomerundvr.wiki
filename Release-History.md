@@ -1,4 +1,4 @@
-**Build 7955 - v3.7.0 / v4.7.0 (2021.10.12)**   
+**Build 7955 - v3.7.0 / v4.7.0 (2021.10.12) / v20.7.0 (2022.01.12)**   
 [Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/86)
 * Update cURL library to version 7.79.1
 * Update libxml2 library to version 2.9.11
@@ -8,6 +8,7 @@
 
 [3.7.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.7.0)   
 [4.7.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.7.0)  
+[20.7.0 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-4.7.0)  
    
 **Build 7908 - v3.6.0 / v4.6.0 (2021.08.26)**   
 [Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/83)
