@@ -8,7 +8,7 @@
 
 [3.7.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.7.0)   
 [4.7.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.7.0)  
-[20.7.0 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-4.7.0)  
+[20.7.0 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-20.7.0)  
    
 **Build 7908 - v3.6.0 / v4.6.0 (2021.08.26)**   
 [Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/83)
