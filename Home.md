@@ -2,7 +2,7 @@
 __zuki.pvr.hdhomerundvr__ is an unofficial open source Kodi PVR client add-on designed to compliment the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service). This PVR Client supports streaming and timeshifting of Live TV, playback and management of Recordings, Electronic Program Guide (EPG) listings, and Timer management. 
 
 ***
-**NOTE: As of version 3.0.0 of this add-on, Electronic Program Guide (EPG) data is no longer available to users without a valid subscription to the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service)**   
+**Electronic Program Guide (EPG) data is limited to users with a valid subscription to the SiliconDust HDHomeRun [DVR Service](https://www.silicondust.com/dvr-service)**  
    
 To find potential alternatives to this add-on that may better suit your needs, please visit [Kodi Add-ons](https://kodi.tv/addons)
 ***
@@ -13,6 +13,14 @@ To access all of the features provided by this add-on, the user must have both a
 Legacy HDHomeRun tuners that do not support the HTTP API will not be accessible via this PVR client, even for the purpose of basic Live TV streaming.  [DRM](https://en.wikipedia.org/wiki/Digital_rights_management) protected Live TV streams cannot be streamed via this PVR client and will be filtered out of any Channel listings and/or Electronic Program Guide (EPG) listings in Kodi by default.
    
 Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently supported for any Kodi version.
+
+## PVR client add-on for Kodi 20 "Nexus"
+> :warning: Pre-release; required Kodi version will be a moving target   
+
+[[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/xbox-small.svg]]     
+
+**[[Installation Instructions|Installation on Kodi Nexus (20.x)]]**   
+**[[Downloads|Downloads for Kodi Nexus (20.x)]]**   
 
 ## PVR client add-on for Kodi 19 "Matrix"
 > Kodi Matrix 19.0 or higher required
