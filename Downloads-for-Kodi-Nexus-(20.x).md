@@ -1,5 +1,7 @@
 [[images/kodi-splash-nexus.jpg]]
-
+> Kodi [__nightly__](http://mirrors.kodi.tv/nightlies/) ref 527ee4b5 (2022.01.02) or higher required   
+> :warning: Pre-release -- requirements are subject to change  
+   
 ## Windows
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
