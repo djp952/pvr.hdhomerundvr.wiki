@@ -1,3 +1,14 @@
+**Build 8066 - v3.8.0 / v4.8.0 / v20.8.0 (2021.01.31)**
+* Add dependency on OpenSSL library version 3.0.1
+* Update SQLite database engine to version 3.37.2
+* Update cURL library to version 7.81.0
+* Adapt to HDHomeRun backend API 20220127 TLS v1.2 requirements
+* Change HTTP POST method to multipart/form-data when modifying backend recording rules
+   
+[3.8.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.8.0)   
+[4.8.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.8.0)  
+[20.8.0 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-20.8.0)  
+   
 **Build 7955 - v3.7.0 / v4.7.0 (2021.10.12) | Build 8047 - v20.7.0 (2022.01.12)**   
 [Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/86)
 * [Build 8047 only] Update SQLite database engine to version 3.37.0
@@ -6,7 +17,7 @@
 * Add support for legacy HDHomeRun tuner devices
 * Change timer rule duplicate prevention name 'Record only new episodes' to 'Record new episodes only'
 * Change timer rule duplicate prevention name 'Record only recent episodes' to 'Record current season episodes only'
-
+   
 [3.7.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.7.0)   
 [4.7.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.7.0)  
 [20.7.0 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-20.7.0)  
@@ -20,7 +31,7 @@
 * (Matrix) Add reporting of Live TV tuner signal status information
 * (Matrix) Add new "Disable reporting of active Live TV tuner signal status" Interface option
 * Remove defunct 'Demo Channels' channel group
-    
+   
 [3.6.0 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.6.0)   
 [4.6.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.6.0)  
    
