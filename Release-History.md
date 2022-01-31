@@ -1,4 +1,5 @@
-**Build 8066 - v3.8.0 / v4.8.0 / v20.8.0 (2021.01.31)**
+**Build 8066 - v3.8.0 / v4.8.0 / v20.8.0 (2021.01.31)**   
+[Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/97)   
 * Add dependency on OpenSSL library version 3.0.1
 * Update SQLite database engine to version 3.37.2
 * Update cURL library to version 7.81.0
