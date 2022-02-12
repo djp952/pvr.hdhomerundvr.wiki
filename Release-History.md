@@ -1,3 +1,16 @@
+**Build 8078 - v3.8.1 / v4.8.1 / v20.8.1 (2021.02.12)**    
+- Fix HTTP query error messages reporting the multipart/form-data POST operation method as 'get'
+- Fix bug preventing HTTP device discovery from completing if a device cannot be contacted
+- Fix bug preventing EPG data from being transferred to Kodi if 'Show DRM protected channels in channel lineups' is enabled
+- Add a date/time stamp to the end of messages stored in the error log
+- Add new "Use HTTP proxy server for discovery operations" Advanced option
+- (Matrix / Nexus) Remove "Disable reporting of active Live TV tuner signal status" Interface option
+- (Matrix / Nexus) Trigger an EPG data resend to Kodi when option 'Use backend genre string(s) in Electronic Program Guide (EPG)' has changed
+   
+[3.8.1 for Kodi 18 "Leia" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/leia-3.8.1)   
+[4.8.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.8.1)  
+[20.8.1 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-20.8.1)  
+   
 **Build 8066 - v3.8.0 / v4.8.0 / v20.8.0 (2021.01.31)**   
 [Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/97)   
 * Add dependency on OpenSSL library version 3.0.1
