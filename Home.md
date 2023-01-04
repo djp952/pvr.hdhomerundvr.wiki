@@ -24,7 +24,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 **[[Downloads|Downloads for Kodi Nexus (20.x)]]**   
 
 ## PVR client add-on for Kodi 19 "Matrix"
-> Kodi Matrix 19.0 or higher required
+> Kodi Matrix 19.0 or higher required, 19.4 recommended 
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/xbox-small.svg]]     
 
