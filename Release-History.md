@@ -1,4 +1,5 @@
 **Build 8078 - v3.8.1 / v4.8.1 / v20.8.1 (2021.02.12)**    
+> :warning: Final release for Kodi 18.x "Leia"   
 [Release Notes](https://github.com/djp952/pvr.hdhomerundvr/discussions/107)   
 - Fix HTTP query error messages reporting the multipart/form-data POST operation method as 'get'
 - Fix bug preventing HTTP device discovery from completing if a device cannot be contacted
