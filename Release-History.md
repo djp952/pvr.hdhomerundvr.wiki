@@ -1,3 +1,19 @@
+**Build 8408 - v4.9.0 / v20.9.0 (2023.01.08)**   
+- Remove dependency on OpenSSL library
+- Add dependency on wolfSSL library version 5.5.4
+- Update libhdhomerun library to version 20221202
+- Update SQLite database engine to version 3.40.1
+- Update cURL library to version 7.87.0
+- Update libxml2 library to version 2.10.3
+- Update zlib library to version 1.2.13
+- Add available HDHomeRun ecosystem object counts to 'List discovered devices' PVR Client specific setting
+- Fix bug causing a malformed URL to be sent to the backend when querying legacy tuner device channel lineups
+- Prevent EPG-based "Record" option from appearing for channels that only exist on legacy tuner device(s)
+- Remove Win32 and ARM platform Universal Windows (UWP) MSIX builds
+   
+[4.9.0 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.9.0)  
+[20.9.0 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-20.9.0)  
+   
 **Build 8078 - v3.8.1 / v4.8.1 / v20.8.1 (2022.02.12)**    
 > :warning: Final release for Kodi 18.x "Leia"   
 
