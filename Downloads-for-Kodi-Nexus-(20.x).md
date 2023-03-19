@@ -1,5 +1,4 @@
 [[images/kodi-splash-nexus.jpg]]
-> Kodi Nexus 20.0 or higher required   
    
 ## Windows
 | Platform | Arch | Version | Download |
