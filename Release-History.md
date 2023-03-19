@@ -1,3 +1,9 @@
+**Build 8477 - v4.9.1 / v20.9.1 (2023.03.18)**   
+- Adapt to XMLTV Electronic Program Guide (EPG) schema changes
+   
+[4.9.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.9.1)  
+[20.9.1 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-20.9.1)  
+   
 **Build 8408 - v4.9.0 / v20.9.0 (2023.01.08)**   
 - Remove dependency on OpenSSL library
 - Add dependency on wolfSSL library version 5.5.4
