@@ -15,7 +15,7 @@ Legacy HDHomeRun tuners that do not support the HTTP API will not be accessible 
 Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently supported for any Kodi version.
 
 ## PVR client add-on for Kodi 20 "Nexus"
-> Kodi **Nexus RC2** or higher required   
+> Kodi Nexus 20.0 or higher required, 20.1 recommended
 > :warning: Pre-release -- requirements are subject to change   
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/xbox-small.svg]]     
