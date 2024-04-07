@@ -14,8 +14,16 @@ Legacy HDHomeRun tuners that do not support the HTTP API will not be accessible 
    
 Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently supported for any Kodi version.
 
+## PVR client add-on for Kodi 21 "Omega"
+> Kodi Omega 20.0 or higher required, 20.5   
+
+[[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/xbox-small.svg]]     
+
+**[[Installation Instructions|Installation on Kodi Matrix (19.x)]]**   
+**[[Downloads|Downloads for Kodi Omega (21.x)]]**   
+
 ## PVR client add-on for Kodi 20 "Nexus"
-> Kodi Nexus 20.0 or higher required, 20.1 recommended   
+> Kodi Nexus 20.0 or higher required, 20.5 recommended   
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/xbox-small.svg]]     
 
@@ -23,7 +31,8 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 **[[Downloads|Downloads for Kodi Nexus (20.x)]]**   
 
 ## PVR client add-on for Kodi 19 "Matrix"
-> Kodi Matrix 19.0 or higher required, 19.5 recommended 
+> :warning: End of Life as of Version 4.9.1 (2023.03.18)   
+> Kodi Matrix 19.0 or higher required, 19.5 recommended
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/xbox-small.svg]]     
 
