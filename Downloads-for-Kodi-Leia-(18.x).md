@@ -1,5 +1,8 @@
 [[images/kodi-splash-leia.jpg]]
 
+> [!WARNING]
+> End of life as of Version 3.8.1 (2022.02.12)
+
 ## Windows
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
