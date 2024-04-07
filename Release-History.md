@@ -1,4 +1,17 @@
+**Build 8862 - v20.9.3 / v21.9.3 (2024.04.06)**
+- Update libhdhomerun library to version 20231109
+- Update SQLite database engine to version 3.45.2
+   
+[20.9.3 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-20.9.3)  
+[21.9.3 for Kodi 21 "Omega" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/omega-21.9.3)  
+   
+**Build 8594 - v20.9.2 (2023.07.13)**
+- Remove cURL low speed limit detection options on HTTP streams
+  
+[20.9.2 for Kodi 20 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-20.9.2)  
+   
 **Build 8477 - v4.9.1 / v20.9.1 (2023.03.18)**   
+> :warning: Final release for Kodi 19.x "Matrix"   
 - Adapt to XMLTV Electronic Program Guide (EPG) schema changes
    
 [4.9.1 for Kodi 19 "Matrix" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/matrix-4.9.1)  
