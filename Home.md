@@ -31,8 +31,8 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 **[[Downloads|Downloads for Kodi Nexus (20.x)]]**   
 
 ## PVR client add-on for Kodi 19 "Matrix"
-> :warning: End of Life as of Version 4.9.1 (2023.03.18)   
-> Kodi Matrix 19.0 or higher required, 19.5 recommended
+> [!WARNING]
+> End of Life as of Version 4.9.1 (2023.03.18)   
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/xbox-small.svg]]     
 
@@ -40,8 +40,8 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 **[[Downloads|Downloads for Kodi Matrix (19.x)]]**   
 
 ## PVR client add-on for Kodi 18 "Leia"
-> :warning: End of Life as of Version 3.8.1 (2022.02.12)   
-> Kodi Leia 18.0 or higher required, 18.9 recommended  
+> [!WARNING]
+> End of Life as of Version 3.8.1 (2022.02.12)   
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/raspberrypi-small.svg]] [[images/xbox-small.svg]]   
 
