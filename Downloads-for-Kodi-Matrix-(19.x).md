@@ -1,5 +1,8 @@
 [[images/kodi-splash-matrix.jpg]]
 
+> [!WARNING]
+> End of life as of Version 4.9.1 (2023.03.18)
+
 ## Windows
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
