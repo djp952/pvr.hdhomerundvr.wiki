@@ -1,4 +1,7 @@
 [[images/kodi-splash-nexus.jpg]]
+
+> [!WARNING]
+> End of life as of Version 20.9.3 (2024.04.06)
    
 ## Windows
 | Platform | Arch | Version | Download |
