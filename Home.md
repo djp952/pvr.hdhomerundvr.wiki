@@ -22,8 +22,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 **[[Installation Instructions|Installation on Kodi Matrix (19.x)]]**   
 **[[Downloads|Downloads for Kodi Omega (21.x)]]**   
 
-## PVR client add-on for Kodi 20 "Nexus"
-> Kodi Nexus 20.0 or higher required, 20.5 recommended   
+## PVR client add-on for Kodi 20 "Nexus" 
 > [!WARNING]
 > End of Life as of Version 20.9.3 (2024.04.06)   
 
