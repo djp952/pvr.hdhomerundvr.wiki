@@ -1,3 +1,8 @@
+**Build 9377 - v21.9.5 (2025.09.03)**
+- Adapt to HDHomeRun RECORD 20250815 API changes
+   
+[21.9.5 for Kodi 21 "Omega" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/omega-21.9.5)  
+   
 **Build 8862 - v20.9.3 / v21.9.3 (2024.04.06)**
 - Update libhdhomerun library to version 20231109
 - Update SQLite database engine to version 3.45.2
