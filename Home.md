@@ -24,7 +24,7 @@ Apple iOS (iPhone) and Apple tvOS (Apple TV) platforms are not currently support
 
 ## PVR client add-on for Kodi 20 "Nexus" 
 > [!WARNING]
-> End of Life as of Version 20.9.3 (2024.04.06)   
+> End of Life as of Version 20.9.5 (2025.09.27)   
 
 [[images/windows-small.svg]] [[images/android-small.svg]] [[images/linux-small.svg]] [[images/macos-small.svg]] [[images/xbox-small.svg]]     
 
