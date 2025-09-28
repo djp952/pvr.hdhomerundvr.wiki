@@ -1,34 +1,34 @@
 [[images/kodi-splash-nexus.jpg]]
 
 > [!WARNING]
-> End of life as of Version 20.9.3 (2024.04.06)
+> End of life as of Version 20.9.5 (2025.09.27)
    
 ## Windows
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/windows.svg]] | Win32 | 20.9.3 | [zuki.pvr.hdhomerundvr-windows-win32-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-windows-win32-nexus-20.9.3.8862.zip) |
-| [[images/windows.svg]] | x64 | 20.9.3 | [zuki.pvr.hdhomerundvr-windows-x64-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-windows-x64-nexus-20.9.3.8862.zip) |
+| [[images/windows.svg]] | Win32 | 20.9.5 | [zuki.pvr.hdhomerundvr-windows-win32-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-windows-win32-nexus-20.9.5.9401.zip) |
+| [[images/windows.svg]] | x64 | 20.9.5 | [zuki.pvr.hdhomerundvr-windows-x64-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-windows-x64-nexus-20.9.5.9401.zip) |
 
 ## Android
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/android.svg]] | ARM | 20.9.3 | [zuki.pvr.hdhomerundvr-android-arm-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-android-arm-nexus-20.9.3.8862.zip) |
-| [[images/android.svg]] | ARM64 | 20.9.3 | [zuki.pvr.hdhomerundvr-android-aarch64-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-android-aarch64-nexus-20.9.3.8862.zip) |
-| [[images/android.svg]] | x86 | 20.9.3 | [zuki.pvr.hdhomerundvr-android-x86-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-android-x86-nexus-20.9.3.8862.zip) |
+| [[images/android.svg]] | ARM | 20.9.5 | [zuki.pvr.hdhomerundvr-android-arm-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-android-arm-nexus-20.9.5.9401.zip) |
+| [[images/android.svg]] | ARM64 | 20.9.5 | [zuki.pvr.hdhomerundvr-android-aarch64-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-android-aarch64-nexus-20.9.5.9401.zip) |
+| [[images/android.svg]] | x86 | 20.9.5 | [zuki.pvr.hdhomerundvr-android-x86-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-android-x86-nexus-20.9.5.9401.zip) |
 
 ## GNU Linux
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/linux.svg]] | i686 | 20.9.3 | [zuki.pvr.hdhomerundvr-linux-i686-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-linux-i686-nexus-20.9.3.8862.zip) |
-| [[images/linux.svg]] | x86_64 | 20.9.3 | [zuki.pvr.hdhomerundvr-linux-x86_64-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-linux-x86_64-nexus-20.9.3.8862.zip) |
-| [[images/linux.svg]] | armel | 20.9.3 | [zuki.pvr.hdhomerundvr-linux-armel-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-linux-armel-nexus-20.9.3.8862.zip) |
-| [[images/linux.svg]] | armhf | 20.9.3 | [zuki.pvr.hdhomerundvr-linux-armhf-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-linux-armhf-nexus-20.9.3.8862.zip) |
-| [[images/linux.svg]] | aarch64 | 20.9.3 | [zuki.pvr.hdhomerundvr-linux-aarch64-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-linux-aarch64-nexus-20.9.3.8862.zip) |
+| [[images/linux.svg]] | i686 | 20.9.5 | [zuki.pvr.hdhomerundvr-linux-i686-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-linux-i686-nexus-20.9.5.9401.zip) |
+| [[images/linux.svg]] | x86_64 | 20.9.5 | [zuki.pvr.hdhomerundvr-linux-x86_64-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-linux-x86_64-nexus-20.9.5.9401.zip) |
+| [[images/linux.svg]] | armel | 20.9.5 | [zuki.pvr.hdhomerundvr-linux-armel-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-linux-armel-nexus-20.9.5.9401.zip) |
+| [[images/linux.svg]] | armhf | 20.9.5 | [zuki.pvr.hdhomerundvr-linux-armhf-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-linux-armhf-nexus-20.9.5.9401.zip) |
+| [[images/linux.svg]] | aarch64 | 20.9.5 | [zuki.pvr.hdhomerundvr-linux-aarch64-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-linux-aarch64-nexus-20.9.5.9401.zip) |
 
 ## macOS
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/macos.svg]] | x86_64 | 20.9.3 | [zuki.pvr.hdhomerundvr-osx-x86_64-nexus-20.9.3.8862.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/zuki.pvr.hdhomerundvr-osx-x86_64-nexus-20.9.3.8862.zip) |
+| [[images/macos.svg]] | x86_64 | 20.9.5 | [zuki.pvr.hdhomerundvr-osx-x86_64-nexus-20.9.5.9401.zip](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/zuki.pvr.hdhomerundvr-osx-x86_64-nexus-20.9.5.9401.zip) |
 
 ## Universal Windows Platform
 > Windows 10 / Windows 11 in S Mode is not supported   
@@ -36,7 +36,7 @@
 
 | Platform | Arch | Version | Download |
 | :---: | :---: | :---: | :--- |
-| [[images/xbox.svg]] | x64 | 20.9.3 | [kodi-20.1-zuki.pvr.hdhomerundvr-x64-20.9.3.8862.msix](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/kodi-20.5-zuki.pvr.hdhomerundvr-x64-20.9.3.8862.msix)<br>[kodi-20.1-zuki.pvr.hdhomerundvr-x64-20.9.3.8862.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.3/kodi-20.5-zuki.pvr.hdhomerundvr-x64-20.9.3.8862.cer) |
+| [[images/xbox.svg]] | x64 | 20.9.5 | [kodi-20.1-zuki.pvr.hdhomerundvr-x64-20.9.5.9401.msix](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/kodi-20.5-zuki.pvr.hdhomerundvr-x64-20.9.5.9401.msix)<br>[kodi-20.1-zuki.pvr.hdhomerundvr-x64-20.9.5.9401.cer](https://github.com/djp952/pvr.hdhomerundvr/releases/download/nexus-20.9.5/kodi-20.5-zuki.pvr.hdhomerundvr-x64-20.9.5.9401.cer) |
 
 ***
 
