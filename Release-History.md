@@ -1,6 +1,7 @@
-**Build 9377 - v21.9.5 (2025.09.03)**
+**Build 9401 / 9377 - v20.9.5 / v21.9.5 (2025.09.27 / 2025.09.03)**   
 - Adapt to HDHomeRun RECORD 20250815 API changes
    
+[20.9.5 for Kodi 21 "Nexus" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/nexus-20.9.5)  
 [21.9.5 for Kodi 21 "Omega" platforms](https://github.com/djp952/pvr.hdhomerundvr/releases/tag/omega-21.9.5)  
    
 **Build 8862 - v20.9.3 / v21.9.3 (2024.04.06)**
